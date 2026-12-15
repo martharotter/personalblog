@@ -23,8 +23,8 @@ xmlns:georss="http://www.georss.org/georss" xmlns:geo="http://www.w3.org/2003/01
 	<generator>https://wordpress.org/?v=5.2.5</generator>
 <site xmlns="com-wordpress:feed-additions:1">144031741</site>	<item>
 		<title>Tuesday Newsday: Data News Sites</title>
-		<link>/tuesday-newsday-data-news-sites/</link>
-				<comments>/tuesday-newsday-data-news-sites/#respond</comments>
+		<link>/archive/posts/2011/tuesday-newsday-data-news-sites/</link>
+				<comments>/archive/posts/2011/tuesday-newsday-data-news-sites/#respond</comments>
 				<pubDate>Tue, 20 Dec 2011 18:51:17 +0000</pubDate>
 		<dc:creator><![CDATA[martha]]></dc:creator>
 				<category><![CDATA[News/Magazines]]></category>
@@ -42,7 +42,7 @@ xmlns:georss="http://www.georss.org/georss" xmlns:geo="http://www.w3.org/2003/01
 <p>There is no shortage of people providing data sets today, the only thing to learn is how to narrow it down to the most useful one for you.</p>
 <p>Fingal Open Data is doing a nice job in Ireland encouraging councils to open up their data. Their site <a href="http://data.fingal.ie/">http://data.fingal.ie/</a> provides data in CSV, XML and KML formats, and they’re currently <a title="apps4fingal" href="http://data.fingal.ie/Apps4Fingal/" target="_blank" rel="noopener">running a competition</a> for people to build useful apps given the available data.</p>
 <p>Additionally in Ireland, sites like <a title="The Story: In Search of Transparency" href="http://thestory.ie/">Gavin Sheridan’s The Story</a> and <a title="KildareStreet.com" href="http://www.kildarestreet.com/">John Handelaar’s Kildare Street</a> are excellent resources for presenting data but also learning more about the types of data available in Ireland</p>
-<p>I mentioned <a title="The Guardian's Data Blog" href="http://www.guardian.co.uk/news/datablog" target="_blank" rel="noopener"><em>The Guardian’s</em> Data Blog</a> in <a title="Tuesday Newsday: Newspaper Developer Blogs" href="http://martharotter.com/blog/index.php/2011/11/tuesday-newsday-newspaper-developer-blogs/" target="_blank" rel="noopener">a recent post about news developer blogs</a> as a great example of community building. But clearly it is also one of the best sources in the UK for a wide range of freely available data sets. For each set of data they post, they offer a download of the data and recommend that if you do anything with it, you post it to their Flickr group. They often have additional visualizations and comparisons as well.</p>
+<p>I mentioned <a title="The Guardian's Data Blog" href="http://www.guardian.co.uk/news/datablog" target="_blank" rel="noopener"><em>The Guardian’s</em> Data Blog</a> in <a title="Tuesday Newsday: Newspaper Developer Blogs" href="http://martharotter.com/blog/archive/posts/2011/tuesday-newsday-newspaper-developer-blogs/" target="_blank" rel="noopener">a recent post about news developer blogs</a> as a great example of community building. But clearly it is also one of the best sources in the UK for a wide range of freely available data sets. For each set of data they post, they offer a download of the data and recommend that if you do anything with it, you post it to their Flickr group. They often have additional visualizations and comparisons as well.</p>
 <p><a title="The Guardian Data Blog: Who works the longest hours in Europe" href="http://www.guardian.co.uk/news/datablog/2011/dec/08/europe-working-hours" target="_blank" rel="noopener"><img style="background-image: none; margin: 5px auto; padding-left: 0px; padding-right: 0px; display: block; float: none; padding-top: 0px; border-width: 0px;" title="Example of data provided by The Guardian Data Blog" src="/wp-content/uploads/2011/12/image.png" alt="Example of data provided by The Guardian Data Blog" width="448" height="595" border="0" /></a></p>
 <p>&nbsp;</p>
 <p>There are loads of additional resources for finding data, the trick is knowing how to search for the information you need. Sites like ScraperWiki (<a href="https://scraperwiki.com/">https://scraperwiki.com/</a>), DataSift (<a href="http://datasift.com/">http://datasift.com/</a>), The World Bank (<a href="http://data.worldbank.org/">http://data.worldbank.org/</a>),   BuzzData (<a href="http://buzzdata.com/">http://buzzdata.com/</a>) and more sites are growing and becoming available to the public for research and data mining.</p>
@@ -65,19 +65,19 @@ xmlns:georss="http://www.georss.org/georss" xmlns:geo="http://www.w3.org/2003/01
 <p>Hacks/Hackers: <a href="http://hackshackers.com/">http://hackshackers.com/</a> A grassroots journalism organization on a mission to create a network of journalists and technologists who rethink the future of news and information.</p>
 <p>ProPublica’s Dan Nguyen’s Scraping for Journalism: A Guide for Collecting Data <a href="http://www.propublica.org/nerds/item/doc-dollars-guides-collecting-the-data">http://www.propublica.org/nerds/item/doc-dollars-guides-collecting-the-data</a> – a great introduction to how to grab data that is in maybe less-than-optimal formats.</p>
 <p>Also from Dan Nguyen, The Bastards Book of Ruby <a href="http://ruby.bastardsbook.com/">http://ruby.bastardsbook.com/</a> – an introduction to programming and its practical uses for journalists, researchers, scientists, analysts and anyone else who needs to make sense of data.</p>
-<p>At the Society of News Design conference earlier this year, <a title="SND STL Review" href="http://martharotter.com/blog/index.php/2011/10/snd-stl-review-part-two/">I went to some excellent talks</a> by newsroom app developers who recommended that if you are thinking of going into this area, you need to know either Ruby on Rails or Django/Python, as those seem to be the dominant requested skills for news apps. I also liked this article recently on Poynter about using Backbone to create data news apps: <a href="http://www.poynter.org/how-tos/digital-strategies/147605/how-journalists-can-use-backbone-to-create-data-driven-projects/">http://www.poynter.org/how-tos/digital-strategies/147605/how-journalists-can-use-backbone-to-create-data-driven-projects/</a>. You don’t need to know everything, just pick one and start creating projects.</p>
+<p>At the Society of News Design conference earlier this year, <a title="SND STL Review" href="http://martharotter.com/blog/archive/posts/2011/snd-stl-review-part-two/">I went to some excellent talks</a> by newsroom app developers who recommended that if you are thinking of going into this area, you need to know either Ruby on Rails or Django/Python, as those seem to be the dominant requested skills for news apps. I also liked this article recently on Poynter about using Backbone to create data news apps: <a href="http://www.poynter.org/how-tos/digital-strategies/147605/how-journalists-can-use-backbone-to-create-data-driven-projects/">http://www.poynter.org/how-tos/digital-strategies/147605/how-journalists-can-use-backbone-to-create-data-driven-projects/</a>. You don’t need to know everything, just pick one and start creating projects.</p>
 <p>&nbsp;</p>
 <p>And lastly, from the perfect timing department, here’s Matt Stiles, who is a data journalist from NPR, talking very recently about best practices in building news apps:</p>
 <p><iframe src="https://player.vimeo.com/video/28728286" width="640" height="424" frameborder="0" webkitallowfullscreen mozallowfullscreen allowfullscreen></iframe></p>
 <p><a href="http://vimeo.com/28728286">Data Best Practices</a> from <a href="http://vimeo.com/user7691280">StateImpact</a> on <a href="http://vimeo.com/">Vimeo</a>.</p>
 ]]></content:encoded>
-							<wfw:commentRss>/tuesday-newsday-data-news-sites/feed/</wfw:commentRss>
+							<wfw:commentRss>/archive/posts/2011/tuesday-newsday-data-news-sites/feed/</wfw:commentRss>
 		<slash:comments>0</slash:comments>
 						<post-id xmlns="com-wordpress:feed-additions:1">748</post-id>	</item>
 		<item>
 		<title>Tuesday Newsday: Audio News Apps</title>
-		<link>/tuesday-newsday-audio-news-apps-2/</link>
-				<comments>/tuesday-newsday-audio-news-apps-2/#respond</comments>
+		<link>/archive/posts/2011/tuesday-newsday-audio-news-apps-2/</link>
+				<comments>/archive/posts/2011/tuesday-newsday-audio-news-apps-2/#respond</comments>
 				<pubDate>Wed, 16 Nov 2011 18:30:01 +0000</pubDate>
 		<dc:creator><![CDATA[martha]]></dc:creator>
 				<category><![CDATA[News/Magazines]]></category>
@@ -145,13 +145,13 @@ xmlns:georss="http://www.georss.org/georss" xmlns:geo="http://www.w3.org/2003/01
 </ul>
 <p>And of course I have to mention Tech Radio, where I occasionally join Dusty Rhodes and Niall Kitson to talk about everything tech-related in Ireland: <a href="http://techcentral.ie/pod_casts.aspx">http://techcentral.ie/pod_casts.aspx</a></p>
 ]]></content:encoded>
-							<wfw:commentRss>/tuesday-newsday-audio-news-apps-2/feed/</wfw:commentRss>
+							<wfw:commentRss>/archive/posts/2011/tuesday-newsday-audio-news-apps-2/feed/</wfw:commentRss>
 		<slash:comments>0</slash:comments>
 						<post-id xmlns="com-wordpress:feed-additions:1">712</post-id>	</item>
 		<item>
 		<title>Tuesday Newsday: Facebook News Apps</title>
-		<link>/tuesday-newsday-facebook-news-apps/</link>
-				<comments>/tuesday-newsday-facebook-news-apps/#respond</comments>
+		<link>/archive/posts/2011/tuesday-newsday-facebook-news-apps/</link>
+				<comments>/archive/posts/2011/tuesday-newsday-facebook-news-apps/#respond</comments>
 				<pubDate>Tue, 25 Oct 2011 19:32:19 +0000</pubDate>
 		<dc:creator><![CDATA[martha]]></dc:creator>
 				<category><![CDATA[News/Magazines]]></category>
@@ -208,13 +208,13 @@ xmlns:georss="http://www.georss.org/georss" xmlns:geo="http://www.w3.org/2003/01
 <p><strong>SUMMARY </strong></p>
 <p>Facebook’s huge push at F8 of both their Social Graph and news apps using Facebook mean we will see more and more of these types of apps, especially from media and news companies looking for new audiences. It will be interesting to see statistics on whether the “likes” and application users convert into subscriptions and/or traffic for the sites themselves. In the meantime I’d like to ask the news sites to consider that if the apps are in fact working well, maybe it’s worth taking some of the minimized design from the apps back to their own sites to see if it makes a difference.</p>
 ]]></content:encoded>
-							<wfw:commentRss>/tuesday-newsday-facebook-news-apps/feed/</wfw:commentRss>
+							<wfw:commentRss>/archive/posts/2011/tuesday-newsday-facebook-news-apps/feed/</wfw:commentRss>
 		<slash:comments>0</slash:comments>
 						<post-id xmlns="com-wordpress:feed-additions:1">653</post-id>	</item>
 		<item>
 		<title>Tuesday Newsday: The iOS5 Newsstand</title>
-		<link>/tuesday-newsday-the-ios5-newsstand/</link>
-				<comments>/tuesday-newsday-the-ios5-newsstand/#respond</comments>
+		<link>/archive/posts/2011/tuesday-newsday-the-ios5-newsstand/</link>
+				<comments>/archive/posts/2011/tuesday-newsday-the-ios5-newsstand/#respond</comments>
 				<pubDate>Tue, 18 Oct 2011 16:20:12 +0000</pubDate>
 		<dc:creator><![CDATA[martha]]></dc:creator>
 				<category><![CDATA[News/Magazines]]></category>
@@ -223,7 +223,7 @@ xmlns:georss="http://www.georss.org/georss" xmlns:geo="http://www.w3.org/2003/01
 		<category><![CDATA[Media]]></category>
 		<category><![CDATA[Newspapers]]></category>
 
-		<guid isPermaLink="false">http://martharotter.com/blog/index.php/2011/10/tuesday-newsday-the-ios5-newsstand/</guid>
+		<guid isPermaLink="false">http://martharotter.com/blog/archive/posts/2011/tuesday-newsday-the-ios5-newsstand/</guid>
 				<description><![CDATA[When iOS5 features were shown earlier this year at Apple’s WWDC, Newsstand was one of the most interesting and talked about ideas. Now that iOS5 is live, it’s time to give it a test drive and see if it meets publishers’ expectations. Apple describes Newsstand as “A custom newsstand for all your subscriptions.” Newsstand is [&#8230;]]]></description>
 								<content:encoded><![CDATA[<p><img style="background-image: none; border-right-width: 0px; margin: 5px auto; padding-left: 0px; padding-right: 0px; display: block; float: none; border-top-width: 0px; border-bottom-width: 0px; border-left-width: 0px; padding-top: 0px" title="Apple Newsstand" border="0" alt="Apple Newsstand" src="/wp-content/uploads/2011/10/image31.png" width="447" height="304">When iOS5 features were shown earlier this year at Apple’s WWDC, Newsstand was one of the most interesting and talked about ideas. Now that iOS5 is live, it’s time to give it a test drive and see if it meets publishers’ expectations.</p>
 <p><a title="Apple :: Features that go further" href="http://www.apple.com/ios/features.html" target="_blank">Apple describes Newsstand</a> as “A custom newsstand for all your subscriptions.” Newsstand is more of a wood panel folder than an app on your device. Opening Newsstand on your device will reveal any magazine or newspaper apps you have downloaded. Alerts should tell you when new issues arrive, and a blue banner should go across issues you haven’t yet read. New covers should automatically update in the background. This hasn’t been the case for me, however, my covers only seem to update when I launch the title, prompting a new download and a cover update.<a href="/wp-content/uploads/2011/10/newsstandLandscape.png"><img style="background-image: none; border-right-width: 0px; margin: 5px auto; padding-left: 0px; padding-right: 0px; display: block; float: none; border-top-width: 0px; border-bottom-width: 0px; border-left-width: 0px; padding-top: 0px" title="Newsstand on iPad" border="0" alt="Newsstand on iPad" src="/wp-content/uploads/2011/10/newsstandLandscape_thumb.png" width="540" height="434"></a></p>
@@ -252,13 +252,13 @@ xmlns:georss="http://www.georss.org/georss" xmlns:geo="http://www.w3.org/2003/01
 <p><strong>SUMMARY</strong></p>
 <p>The best thing about Newsstand for publishers is that it puts a reminder on the screen of every iOS device to read, subscribe, check out news and magazines. There are a lot more optimizations Apple can and should make to help publishers sell more subscriptions such as recommendations and a “genius” type of search tool in the Newsstand section of the App Store. With numbers like Future has reported, good things are in store for publishers using Newsstand.</p>
 ]]></content:encoded>
-							<wfw:commentRss>/tuesday-newsday-the-ios5-newsstand/feed/</wfw:commentRss>
+							<wfw:commentRss>/archive/posts/2011/tuesday-newsday-the-ios5-newsstand/feed/</wfw:commentRss>
 		<slash:comments>0</slash:comments>
 						<post-id xmlns="com-wordpress:feed-additions:1">628</post-id>	</item>
 		<item>
 		<title>Tuesday Newsday: Digital-only News</title>
-		<link>/tuesday-newsday-digital-only-news/</link>
-				<comments>/tuesday-newsday-digital-only-news/#respond</comments>
+		<link>/archive/posts/2011/tuesday-newsday-digital-only-news/</link>
+				<comments>/archive/posts/2011/tuesday-newsday-digital-only-news/#respond</comments>
 				<pubDate>Thu, 13 Oct 2011 11:03:26 +0000</pubDate>
 		<dc:creator><![CDATA[martha]]></dc:creator>
 				<category><![CDATA[News/Magazines]]></category>
@@ -301,13 +301,13 @@ xmlns:georss="http://www.georss.org/georss" xmlns:geo="http://www.w3.org/2003/01
 <p><strong>SUMMARY</strong></p>
 <p>The doom and gloom we keep hearing from the print media industry is definitely depressing. I recently went to see Page One: Inside the New York Times and found the idea that people might stop paying for investigative journalism very scary. At the same time it is wonderful to see creative minds building apps like these to try to find new models of generating revenue for news and information.&nbsp; I also love that there is a focus on getting the story from several angles so as to remove bias and get the most correct version. I realize this cannot happen without either exclusive contracts or lack of pay wall, however, so that is a challenge. It will definitely be interesting to see these apps continue to grow.</p>
 ]]></content:encoded>
-							<wfw:commentRss>/tuesday-newsday-digital-only-news/feed/</wfw:commentRss>
+							<wfw:commentRss>/archive/posts/2011/tuesday-newsday-digital-only-news/feed/</wfw:commentRss>
 		<slash:comments>0</slash:comments>
 						<post-id xmlns="com-wordpress:feed-additions:1">569</post-id>	</item>
 		<item>
 		<title>Tuesday Newsday: More Irish News Online</title>
-		<link>/tuesday-newsday-more-irish-news-online/</link>
-				<comments>/tuesday-newsday-more-irish-news-online/#respond</comments>
+		<link>/archive/posts/2011/tuesday-newsday-more-irish-news-online/</link>
+				<comments>/archive/posts/2011/tuesday-newsday-more-irish-news-online/#respond</comments>
 				<pubDate>Wed, 05 Oct 2011 13:27:59 +0000</pubDate>
 		<dc:creator><![CDATA[martha]]></dc:creator>
 				<category><![CDATA[News/Magazines]]></category>
@@ -315,7 +315,7 @@ xmlns:georss="http://www.georss.org/georss" xmlns:geo="http://www.w3.org/2003/01
 		<category><![CDATA[Media]]></category>
 		<category><![CDATA[Newspapers]]></category>
 
-		<guid isPermaLink="false">http://martharotter.com/blog/index.php/2011/10/tuesday-newsday-more-irish-news-online/</guid>
+		<guid isPermaLink="false">http://martharotter.com/blog/archive/posts/2011/tuesday-newsday-more-irish-news-online/</guid>
 				<description><![CDATA[Last week’s look at Irish Newspaper websites and applications was a bit depressing.&#160; So this week, I’m looking at some of the newer and more tech-friendly alternatives: TheJournal.ie and Storyful.&#160; Neither of these news sources have alternative print formats, they are both digital-only. &#160; THEJOURNAL.IE TheJournal.ie is an Irish news website which invites users to [&#8230;]]]></description>
 								<content:encoded><![CDATA[<p>Last week’s look at Irish Newspaper websites and applications was a bit depressing.&nbsp; So this week, I’m looking at some of the newer and more tech-friendly alternatives: TheJournal.ie and Storyful.&nbsp; Neither of these news sources have alternative print formats, they are both digital-only.</p>
 <p>&nbsp;</p>
@@ -357,13 +357,13 @@ xmlns:georss="http://www.georss.org/georss" xmlns:geo="http://www.w3.org/2003/01
 <p>&nbsp;</p>
 <p><a name="taggingFootnote">*</a>Unless you’re talking about The Independent’s random highlighting of words inside articles, which is very bizarre and certainly not helpful. I was reading a food article recently which had two hyperlinks in it: path and tricky. Clicking either word took you to a page where any other articles containing the word path or tricky were listed. Why would that ever be useful? The Independent needs to lose that automatic linking, whatever it is.</p>
 ]]></content:encoded>
-							<wfw:commentRss>/tuesday-newsday-more-irish-news-online/feed/</wfw:commentRss>
+							<wfw:commentRss>/archive/posts/2011/tuesday-newsday-more-irish-news-online/feed/</wfw:commentRss>
 		<slash:comments>0</slash:comments>
 						<post-id xmlns="com-wordpress:feed-additions:1">535</post-id>	</item>
 		<item>
 		<title>Tuesday Newsday: The Irish Newspaper Edition</title>
-		<link>/tuesday-newsday-the-irish-newspaper-edition/</link>
-				<comments>/tuesday-newsday-the-irish-newspaper-edition/#respond</comments>
+		<link>/archive/posts/2011/tuesday-newsday-the-irish-newspaper-edition/</link>
+				<comments>/archive/posts/2011/tuesday-newsday-the-irish-newspaper-edition/#respond</comments>
 				<pubDate>Tue, 27 Sep 2011 14:42:32 +0000</pubDate>
 		<dc:creator><![CDATA[martha]]></dc:creator>
 				<category><![CDATA[News/Magazines]]></category>
@@ -373,7 +373,7 @@ xmlns:georss="http://www.georss.org/georss" xmlns:geo="http://www.w3.org/2003/01
 
 		<guid isPermaLink="false">http://martharotter.com/blog/?p=481</guid>
 				<description><![CDATA[A few weeks ago, I did an analysis of some worldwide news source apps and websites, one of which was The Irish Times. Apparently many people had not seen The Irish Times’ iOS app and I received a lot of feedback from people on the blog, on Twitter and in person expressing disappointment and, in [&#8230;]]]></description>
-								<content:encoded><![CDATA[<p>A few weeks ago, I did <a title="Tuesday Newsday: Worldwide News Sites" href="/index.php/2011/08/tuesday-newsday-worldwide-news-sites/" target="_blank">an analysis of some worldwide news source apps</a> and websites, one of which was <em>The Irish Times</em>. Apparently many people had not seen <em>The Irish Times</em>’ iOS app and I received a lot of feedback from people on the blog, on Twitter and in person expressing disappointment and, in one instance, embarrassment, in local newspapers’ lack of tech savvy and design. </p>
+								<content:encoded><![CDATA[<p>A few weeks ago, I did <a title="Tuesday Newsday: Worldwide News Sites" href="/archive/posts/2011/tuesday-newsday-worldwide-news-sites/" target="_blank">an analysis of some worldwide news source apps</a> and websites, one of which was <em>The Irish Times</em>. Apparently many people had not seen <em>The Irish Times</em>’ iOS app and I received a lot of feedback from people on the blog, on Twitter and in person expressing disappointment and, in one instance, embarrassment, in local newspapers’ lack of tech savvy and design. </p>
 <p><span class="pullquote">I wanted to know if <em>The Irish Times</em> were unique in their approach and who in the Irish newspaper scene was creating the most cutting-edge and user-friendly experiences.</span> Today I’m looking at the other two big, daily Irish broadsheet newspapers, <em>The Irish Independent</em> and <em>The Irish Examiner</em>, and next time I’ll cover some of the newer, digital-only initiatives.</p>
 <p>&nbsp;</p>
 <p><a title="Independent.ie" href="http://independent.ie/" target="_blank"><img style="background-image: none; border-right-width: 0px; margin: 5px auto; padding-left: 0px; padding-right: 0px; display: block; float: none; border-top-width: 0px; border-bottom-width: 0px; border-left-width: 0px; padding-top: 0px" title="Irish Independent front page" border="0" alt="Irish Independent front page" src="/wp-content/uploads/2011/09/image20.png" width="526" height="515"></a></p>
@@ -412,13 +412,13 @@ xmlns:georss="http://www.georss.org/georss" xmlns:geo="http://www.w3.org/2003/01
 <p><strong>WHO ELSE?</strong></p>
 <p>Am I missing someone who is doing something really fantastic with digital news in Ireland? There are a lot of regional newspapers, so I’m going through them all, but if you have seen something great that you enjoy using or hope other news sources adopt, please leave a comment or let me know.</p>
 ]]></content:encoded>
-							<wfw:commentRss>/tuesday-newsday-the-irish-newspaper-edition/feed/</wfw:commentRss>
+							<wfw:commentRss>/archive/posts/2011/tuesday-newsday-the-irish-newspaper-edition/feed/</wfw:commentRss>
 		<slash:comments>0</slash:comments>
 						<post-id xmlns="com-wordpress:feed-additions:1">481</post-id>	</item>
 		<item>
 		<title>Tuesday Newsday: Pay walls, Freemium, Business Class – What Works?</title>
-		<link>/tuesday-newsday-pay-walls-freemium-business-class-what-works/</link>
-				<comments>/tuesday-newsday-pay-walls-freemium-business-class-what-works/#comments</comments>
+		<link>/archive/posts/2011/tuesday-newsday-pay-walls-freemium-business-class-what-works/</link>
+				<comments>/archive/posts/2011/tuesday-newsday-pay-walls-freemium-business-class-what-works/#comments</comments>
 				<pubDate>Tue, 20 Sep 2011 21:05:03 +0000</pubDate>
 		<dc:creator><![CDATA[martha]]></dc:creator>
 				<category><![CDATA[News/Magazines]]></category>
@@ -426,7 +426,7 @@ xmlns:georss="http://www.georss.org/georss" xmlns:geo="http://www.w3.org/2003/01
 		<category><![CDATA[Magazines]]></category>
 		<category><![CDATA[Media]]></category>
 
-		<guid isPermaLink="false">http://martharotter.com/blog/index.php/2011/09/tuesday-newsday-pay-walls-freemium-business-class-what-works/</guid>
+		<guid isPermaLink="false">http://martharotter.com/blog/archive/posts/2011/tuesday-newsday-pay-walls-freemium-business-class-what-works/</guid>
 				<description><![CDATA[There’s backlash against pay walls, dropping ad rates, and a serious amount of competition for viewer eyeballs.&#160; How should online publishers navigate the world of pay walls and premium content, whether we’re talking about tablet publications or web publications? Will people pay for content? Especially given that there is so much available for free? To [&#8230;]]]></description>
 								<content:encoded><![CDATA[<p>There’s backlash against pay walls, dropping ad rates, and a serious amount of competition for viewer eyeballs.&nbsp; How should online publishers navigate the world of pay walls and premium content, whether we’re talking about tablet publications or web publications? Will people pay for content? Especially given that there is so much available for free?</p>
 <p>To investigate the different business models, today I’m looking at a few sites and apps: the <em>Boston Globe</em> premium site, <em>The New York Times’</em> new paywall, and the blended model of<em> The Atlantic</em>.</p>
@@ -462,7 +462,7 @@ xmlns:georss="http://www.georss.org/georss" xmlns:geo="http://www.w3.org/2003/01
 <p>&nbsp;</p>
 <p><strong>BLENDING FREE AND PAID: THE ATLANTIC </strong></p>
 <p><strong>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; <a href="/wp-content/uploads/2011/09/Photo-09-08-2011-14-09-39.png"><img style="background-image: none; border-right-width: 0px; margin: 0px 0px 6px; padding-left: 0px; padding-right: 0px; display: inline; border-top-width: 0px; border-bottom-width: 0px; border-left-width: 0px; padding-top: 0px" title="The Atlantic app on iPad" border="0" alt="The Atlantic app on iPad" src="/wp-content/uploads/2011/09/Photo-09-08-2011-14-09-39_thumb.png" width="353" height="479"></a></strong></p>
-<p>I have <a title="MarthaRotter.com :: Tuesday Newsday: The Atlantic Magazine" href="/index.php/2011/08/tuesday-newsday-the-atlantic-magazine/">blogged previously about the nice job <em>The Atlantic</em> did</a> with their combination free-and-paid content app. Their free, universal iOS app includes their great website content from both <a href="http://theatlantic.com/">http://theatlantic.com/</a> and <a href="http://www.theatlanticwire.com/">http://www.theatlanticwire.com/</a>. But it also includes a magazine section which allows print magazine subscribers to access the same content for free and non-print subscribers to either purchase a digital subscription or buy individual issues via in-app purchase.</p>
+<p>I have <a title="MarthaRotter.com :: Tuesday Newsday: The Atlantic Magazine" href="/archive/posts/2011/tuesday-newsday-the-atlantic-magazine/">blogged previously about the nice job <em>The Atlantic</em> did</a> with their combination free-and-paid content app. Their free, universal iOS app includes their great website content from both <a href="http://theatlantic.com/">http://theatlantic.com/</a> and <a href="http://www.theatlanticwire.com/">http://www.theatlanticwire.com/</a>. But it also includes a magazine section which allows print magazine subscribers to access the same content for free and non-print subscribers to either purchase a digital subscription or buy individual issues via in-app purchase.</p>
 <p>This is a nice blend as it allows the casual reader of <em>The Atlantic</em> to purchase occasional issues, such as the annual Fiction issue, while also giving free access to existing readers.&nbsp; The annual digital subscription is slightly discounted at $21.99 (print subscriptions cost $24.95 or more for outside the US) and looking at their page in the App Store shows that the annual subscription is their top-selling in-app purchase, which is a good sign that people are paying for it.</p>
 <p><a href="/wp-content/uploads/2011/09/Photo-09-08-2011-17-03-45.png"><img style="background-image: none; border-right-width: 0px; margin: 0px 0px 6px; padding-left: 0px; padding-right: 0px; display: inline; border-top-width: 0px; border-bottom-width: 0px; border-left-width: 0px; padding-top: 0px" title="Atlantic Magazine article on iPad" border="0" alt="Atlantic Magazine article on iPad" src="/wp-content/uploads/2011/09/Photo-09-08-2011-17-03-45_thumb.png" width="240" height="329"></a>&nbsp;&nbsp;&nbsp; <a href="/wp-content/uploads/2011/09/Photo-09-08-2011-14-15-49.png"><img style="background-image: none; border-right-width: 0px; margin: 0px 0px 6px; padding-left: 0px; padding-right: 0px; display: inline; border-top-width: 0px; border-bottom-width: 0px; border-left-width: 0px; padding-top: 0px" title="Atlantic web article in iPad app" border="0" alt="Atlantic web article in iPad app" src="/wp-content/uploads/2011/09/Photo-09-08-2011-14-15-49_thumb.png" width="241" height="327"></a></p>
 <p><strong>Will this model work?</strong>&nbsp; I mentioned in my previous blog post that while I think their magazine reading experience is decent, I think they may suffer a bit from people reluctant to spend money just to try out the magazine.&nbsp; Offering one free magazine download to app users might increase the number of people willing to purchase occasional issues or full subscriptions.&nbsp; While <em>The Atlantic</em> already has a large subscriber base, this model would also work for publications with smaller audiences who need to build their subscribers.&nbsp; It works because it allows easy access to content in a well-designed manner, and then also has something to offer the individual who is enjoying the content &amp; still wants more.</p>
@@ -476,13 +476,13 @@ xmlns:georss="http://www.georss.org/georss" xmlns:geo="http://www.w3.org/2003/01
 <p><strong>READ MORE:&nbsp; </strong></p>
 <p>The following articles are also good sources of inspiration for new models and thinking differently about this space: <br />&#8211; <a title="10000 Words :: What Newsrooms can learn from tech startups" href="http://www.mediabistro.com/10000words/what-newsrooms-can-learn-from-tech-startups_b2585" target="_blank">What newsrooms can learn from tech start-ups</a><br />&#8211; <a title="Monday Note :: Innovation in turbulent times" href="http://www.mondaynote.com/2011/08/21/innovation-in-turbulent-times/" target="_blank">Innovation in turbulent times</a> <br />&#8211; <a title="GigaOM :: NYT Labs: Can a newspaper think like a startup?" href="http://gigaom.com/2011/08/08/nyt-labs-can-a-newspaper-think-like-a-startup/" target="_blank">NYT Labs: Can a newspaper think like a start-up?</a></p>
 ]]></content:encoded>
-							<wfw:commentRss>/tuesday-newsday-pay-walls-freemium-business-class-what-works/feed/</wfw:commentRss>
+							<wfw:commentRss>/archive/posts/2011/tuesday-newsday-pay-walls-freemium-business-class-what-works/feed/</wfw:commentRss>
 		<slash:comments>1</slash:comments>
 						<post-id xmlns="com-wordpress:feed-additions:1">478</post-id>	</item>
 		<item>
 		<title>Tuesday Newsday: Two Approaches to Magazine Apps</title>
-		<link>/tuesday-newsday-two-approaches-to-magazine-apps/</link>
-				<comments>/tuesday-newsday-two-approaches-to-magazine-apps/#respond</comments>
+		<link>/archive/posts/2011/tuesday-newsday-two-approaches-to-magazine-apps/</link>
+				<comments>/archive/posts/2011/tuesday-newsday-two-approaches-to-magazine-apps/#respond</comments>
 				<pubDate>Tue, 13 Sep 2011 15:33:04 +0000</pubDate>
 		<dc:creator><![CDATA[martha]]></dc:creator>
 				<category><![CDATA[News/Magazines]]></category>
@@ -490,7 +490,7 @@ xmlns:georss="http://www.georss.org/georss" xmlns:geo="http://www.w3.org/2003/01
 		<category><![CDATA[Magazines]]></category>
 		<category><![CDATA[Media]]></category>
 
-		<guid isPermaLink="false">http://martharotter.com/blog/index.php/2011/09/tuesday-newsday-two-approaches-to-magazine-apps/</guid>
+		<guid isPermaLink="false">http://martharotter.com/blog/archive/posts/2011/tuesday-newsday-two-approaches-to-magazine-apps/</guid>
 				<description><![CDATA[Today I’m looking at two literary institutions and how they approached their app versions: The New Yorker and McSweeney’s.&#160; I call both of them institutions because, while I know the New Yorker has been around far, far longer, both have grown from publishing regular collections of excellent writing to well-known publishing houses with large, fervent [&#8230;]]]></description>
 								<content:encoded><![CDATA[<p>Today I’m looking at two literary institutions and how they approached their app versions: <a title="The New Yorker website" href="http://newyorker.com/" target="_blank">The New Yorker</a> and <a title="McSweeney's website" href="http://www.mcsweeneys.net/" target="_blank">McSweeney’s</a>.&nbsp; I call both of them institutions because, while I know the New Yorker has been around far, far longer, both have grown from publishing regular collections of excellent writing to well-known publishing houses with large, fervent fan bases.</p>
 <p><a title="McSweeney's" href="http://www.mcsweeneys.net/" target="_blank"><img style="background-image: none; border-right-width: 0px; margin: 0px auto 6px; padding-left: 0px; padding-right: 0px; display: block; float: none; border-top-width: 0px; border-bottom-width: 0px; border-left-width: 0px; padding-top: 0px" title="McSweeney's Website" border="0" alt="McSweeney's Website" src="/wp-content/uploads/2011/09/image4.png" width="459" height="335"></a></p>
@@ -531,20 +531,20 @@ xmlns:georss="http://www.georss.org/georss" xmlns:geo="http://www.w3.org/2003/01
 <p>Seth Godin wrote a short, interesting piece a couple of weeks ago called “<a title="Seth Godin :: Should the New Yorker change?" href="http://sethgodin.typepad.com/seths_blog/2011/09/should-the-new-yorker-change.html" target="_blank">Should the New Yorker change</a>?”&nbsp; In it, he says that for the first time, the editors at <em>The New Yorker</em> know which articles are being read and who is reading them.&nbsp; I noticed that in the McSweeney’s app, they also take a lot of feedback from reader activity.&nbsp; The question is, should this dictate what the publishers create and produce?</p>
 <p>It’s one thing when the app is curating content it serves you from many different sources like Zite does.&nbsp; But letting the reader activity and behaviour change what gets written or investigated seems like one step too far somehow.&nbsp; It makes me think of <a title="Eli Pariser :: Beware Online Filter Bubbles" href="http://www.ted.com/talks/eli_pariser_beware_online_filter_bubbles.html" target="_blank">Eli Pariser’s TED talk</a> about filter bubbles, and how so many articles I’ve loved in The New Yorker were interesting to me because I knew nothing about them.&nbsp; If my current knowledgebase and interests dictate what I read and learn about in the future, I suspect I would slowly grow bored of reading. Unthinkable! Reader feedback is great for UI, UX, design, but I rely a lot on great editors, journalists and authors to find unique and interesting stories to tell.</p>
 ]]></content:encoded>
-							<wfw:commentRss>/tuesday-newsday-two-approaches-to-magazine-apps/feed/</wfw:commentRss>
+							<wfw:commentRss>/archive/posts/2011/tuesday-newsday-two-approaches-to-magazine-apps/feed/</wfw:commentRss>
 		<slash:comments>0</slash:comments>
 						<post-id xmlns="com-wordpress:feed-additions:1">420</post-id>	</item>
 		<item>
 		<title>Free eBooks, Audiobooks and More, Courtesy of Your Local Library</title>
-		<link>/free-ebooks-audiobooks-and-more-courtesy-of-your-local-library/</link>
-				<comments>/free-ebooks-audiobooks-and-more-courtesy-of-your-local-library/#respond</comments>
+		<link>/archive/posts/2011/free-ebooks-audiobooks-and-more-courtesy-of-your-local-library/</link>
+				<comments>/archive/posts/2011/free-ebooks-audiobooks-and-more-courtesy-of-your-local-library/#respond</comments>
 				<pubDate>Mon, 12 Sep 2011 12:16:37 +0000</pubDate>
 		<dc:creator><![CDATA[martha]]></dc:creator>
 				<category><![CDATA[Technology]]></category>
 		<category><![CDATA[Apps]]></category>
 		<category><![CDATA[Books]]></category>
 
-		<guid isPermaLink="false">http://martharotter.com/blog/index.php/2011/09/free-ebooks-audiobooks-and-more-courtesy-of-your-local-library/</guid>
+		<guid isPermaLink="false">http://martharotter.com/blog/archive/posts/2011/free-ebooks-audiobooks-and-more-courtesy-of-your-local-library/</guid>
 				<description><![CDATA[I’ve explained how to do this to so many people that I thought it was worth writing a blog post about it. For several months, I’ve been enjoying downloading free audio and eBooks from the Dun Laoghaire library website.&#160; A friend of mine told me about this in the US earlier this year, and I [&#8230;]]]></description>
 								<content:encoded><![CDATA[<p>I’ve explained how to do this to so many people that I thought it was worth writing a blog post about it. For several months, I’ve been enjoying downloading free audio and eBooks from the Dun Laoghaire library website.&nbsp; A friend of mine told me about this in the US earlier this year, and I was incredibly jealous.&nbsp; I was delighted to come back to Dublin and find that my local library has this capability also.</p>
 <p>&nbsp;</p>
@@ -564,7 +564,7 @@ xmlns:georss="http://www.georss.org/georss" xmlns:geo="http://www.w3.org/2003/01
 <p><strong>AVAILABILITY</strong></p>
 <p>I don’t know if every library in Ireland has this capability or if Dun Laoghaire-Rathdown is the only one, <span class="pullquote">but for the amount of free content, it’s worth investigating your local library to see if they offer access to this</span> or similar content.&nbsp; It’s such an amazing resource.&nbsp; I’m embarrassed to say I was a little shocked at how forward-thinking this library system is to offer these services but also things like language lessons, the Dictionary of Irish Biography, and many other interesting and useful resources.&nbsp; So if you are spending a lot of money on eBooks or audiobooks, it’s definitely worth your time to go find your local library’s website and take a look.</p>
 ]]></content:encoded>
-							<wfw:commentRss>/free-ebooks-audiobooks-and-more-courtesy-of-your-local-library/feed/</wfw:commentRss>
+							<wfw:commentRss>/archive/posts/2011/free-ebooks-audiobooks-and-more-courtesy-of-your-local-library/feed/</wfw:commentRss>
 		<slash:comments>0</slash:comments>
 						<post-id xmlns="com-wordpress:feed-additions:1">378</post-id>	</item>
 	</channel>

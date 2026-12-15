@@ -23,8 +23,8 @@ xmlns:georss="http://www.georss.org/georss" xmlns:geo="http://www.w3.org/2003/01
 	<generator>https://wordpress.org/?v=5.2.5</generator>
 <site xmlns="com-wordpress:feed-additions:1">144031741</site>	<item>
 		<title>Tuesday Newsday: Data News Sites</title>
-		<link>/tuesday-newsday-data-news-sites/</link>
-				<comments>/tuesday-newsday-data-news-sites/#respond</comments>
+		<link>/archive/posts/2011/tuesday-newsday-data-news-sites/</link>
+				<comments>/archive/posts/2011/tuesday-newsday-data-news-sites/#respond</comments>
 				<pubDate>Tue, 20 Dec 2011 18:51:17 +0000</pubDate>
 		<dc:creator><![CDATA[martha]]></dc:creator>
 				<category><![CDATA[News/Magazines]]></category>
@@ -42,7 +42,7 @@ xmlns:georss="http://www.georss.org/georss" xmlns:geo="http://www.w3.org/2003/01
 <p>There is no shortage of people providing data sets today, the only thing to learn is how to narrow it down to the most useful one for you.</p>
 <p>Fingal Open Data is doing a nice job in Ireland encouraging councils to open up their data. Their site <a href="http://data.fingal.ie/">http://data.fingal.ie/</a> provides data in CSV, XML and KML formats, and they’re currently <a title="apps4fingal" href="http://data.fingal.ie/Apps4Fingal/" target="_blank" rel="noopener">running a competition</a> for people to build useful apps given the available data.</p>
 <p>Additionally in Ireland, sites like <a title="The Story: In Search of Transparency" href="http://thestory.ie/">Gavin Sheridan’s The Story</a> and <a title="KildareStreet.com" href="http://www.kildarestreet.com/">John Handelaar’s Kildare Street</a> are excellent resources for presenting data but also learning more about the types of data available in Ireland</p>
-<p>I mentioned <a title="The Guardian's Data Blog" href="http://www.guardian.co.uk/news/datablog" target="_blank" rel="noopener"><em>The Guardian’s</em> Data Blog</a> in <a title="Tuesday Newsday: Newspaper Developer Blogs" href="http://martharotter.com/blog/index.php/2011/11/tuesday-newsday-newspaper-developer-blogs/" target="_blank" rel="noopener">a recent post about news developer blogs</a> as a great example of community building. But clearly it is also one of the best sources in the UK for a wide range of freely available data sets. For each set of data they post, they offer a download of the data and recommend that if you do anything with it, you post it to their Flickr group. They often have additional visualizations and comparisons as well.</p>
+<p>I mentioned <a title="The Guardian's Data Blog" href="http://www.guardian.co.uk/news/datablog" target="_blank" rel="noopener"><em>The Guardian’s</em> Data Blog</a> in <a title="Tuesday Newsday: Newspaper Developer Blogs" href="http://martharotter.com/blog/archive/posts/2011/tuesday-newsday-newspaper-developer-blogs/" target="_blank" rel="noopener">a recent post about news developer blogs</a> as a great example of community building. But clearly it is also one of the best sources in the UK for a wide range of freely available data sets. For each set of data they post, they offer a download of the data and recommend that if you do anything with it, you post it to their Flickr group. They often have additional visualizations and comparisons as well.</p>
 <p><a title="The Guardian Data Blog: Who works the longest hours in Europe" href="http://www.guardian.co.uk/news/datablog/2011/dec/08/europe-working-hours" target="_blank" rel="noopener"><img style="background-image: none; margin: 5px auto; padding-left: 0px; padding-right: 0px; display: block; float: none; padding-top: 0px; border-width: 0px;" title="Example of data provided by The Guardian Data Blog" src="/wp-content/uploads/2011/12/image.png" alt="Example of data provided by The Guardian Data Blog" width="448" height="595" border="0" /></a></p>
 <p>&nbsp;</p>
 <p>There are loads of additional resources for finding data, the trick is knowing how to search for the information you need. Sites like ScraperWiki (<a href="https://scraperwiki.com/">https://scraperwiki.com/</a>), DataSift (<a href="http://datasift.com/">http://datasift.com/</a>), The World Bank (<a href="http://data.worldbank.org/">http://data.worldbank.org/</a>),   BuzzData (<a href="http://buzzdata.com/">http://buzzdata.com/</a>) and more sites are growing and becoming available to the public for research and data mining.</p>
@@ -65,19 +65,19 @@ xmlns:georss="http://www.georss.org/georss" xmlns:geo="http://www.w3.org/2003/01
 <p>Hacks/Hackers: <a href="http://hackshackers.com/">http://hackshackers.com/</a> A grassroots journalism organization on a mission to create a network of journalists and technologists who rethink the future of news and information.</p>
 <p>ProPublica’s Dan Nguyen’s Scraping for Journalism: A Guide for Collecting Data <a href="http://www.propublica.org/nerds/item/doc-dollars-guides-collecting-the-data">http://www.propublica.org/nerds/item/doc-dollars-guides-collecting-the-data</a> – a great introduction to how to grab data that is in maybe less-than-optimal formats.</p>
 <p>Also from Dan Nguyen, The Bastards Book of Ruby <a href="http://ruby.bastardsbook.com/">http://ruby.bastardsbook.com/</a> – an introduction to programming and its practical uses for journalists, researchers, scientists, analysts and anyone else who needs to make sense of data.</p>
-<p>At the Society of News Design conference earlier this year, <a title="SND STL Review" href="http://martharotter.com/blog/index.php/2011/10/snd-stl-review-part-two/">I went to some excellent talks</a> by newsroom app developers who recommended that if you are thinking of going into this area, you need to know either Ruby on Rails or Django/Python, as those seem to be the dominant requested skills for news apps. I also liked this article recently on Poynter about using Backbone to create data news apps: <a href="http://www.poynter.org/how-tos/digital-strategies/147605/how-journalists-can-use-backbone-to-create-data-driven-projects/">http://www.poynter.org/how-tos/digital-strategies/147605/how-journalists-can-use-backbone-to-create-data-driven-projects/</a>. You don’t need to know everything, just pick one and start creating projects.</p>
+<p>At the Society of News Design conference earlier this year, <a title="SND STL Review" href="http://martharotter.com/blog/archive/posts/2011/snd-stl-review-part-two/">I went to some excellent talks</a> by newsroom app developers who recommended that if you are thinking of going into this area, you need to know either Ruby on Rails or Django/Python, as those seem to be the dominant requested skills for news apps. I also liked this article recently on Poynter about using Backbone to create data news apps: <a href="http://www.poynter.org/how-tos/digital-strategies/147605/how-journalists-can-use-backbone-to-create-data-driven-projects/">http://www.poynter.org/how-tos/digital-strategies/147605/how-journalists-can-use-backbone-to-create-data-driven-projects/</a>. You don’t need to know everything, just pick one and start creating projects.</p>
 <p>&nbsp;</p>
 <p>And lastly, from the perfect timing department, here’s Matt Stiles, who is a data journalist from NPR, talking very recently about best practices in building news apps:</p>
 <p><iframe src="https://player.vimeo.com/video/28728286" width="640" height="424" frameborder="0" webkitallowfullscreen mozallowfullscreen allowfullscreen></iframe></p>
 <p><a href="http://vimeo.com/28728286">Data Best Practices</a> from <a href="http://vimeo.com/user7691280">StateImpact</a> on <a href="http://vimeo.com/">Vimeo</a>.</p>
 ]]></content:encoded>
-							<wfw:commentRss>/tuesday-newsday-data-news-sites/feed/</wfw:commentRss>
+							<wfw:commentRss>/archive/posts/2011/tuesday-newsday-data-news-sites/feed/</wfw:commentRss>
 		<slash:comments>0</slash:comments>
 						<post-id xmlns="com-wordpress:feed-additions:1">748</post-id>	</item>
 		<item>
 		<title>Visualizing Áras Election, Part Two</title>
-		<link>/visualizing-aras-election-part-two/</link>
-				<comments>/visualizing-aras-election-part-two/#respond</comments>
+		<link>/archive/posts/2011/visualizing-aras-election-part-two/</link>
+				<comments>/archive/posts/2011/visualizing-aras-election-part-two/#respond</comments>
 				<pubDate>Thu, 20 Oct 2011 13:12:54 +0000</pubDate>
 		<dc:creator><![CDATA[martha]]></dc:creator>
 				<category><![CDATA[Technology]]></category>
@@ -99,7 +99,7 @@ xmlns:georss="http://www.georss.org/georss" xmlns:geo="http://www.w3.org/2003/01
 <p>The data sets and visualizations are all linked on <a title="Martha Rotter on Many Eyes" href="http://www-958.ibm.com/software/data/cognos/manyeyes/users/Martha+M+Rotter" target="_blank">my Many Eyes page here</a> in case you’d like to do your own visualization of the data.</p>
 <p>&nbsp;</p>
 <p><strong>IMPROVED TWITTER SENTIMENT</strong></p>
-<p>In my <a title="Visualizing Aras Election Part One" href="/index.php/2011/10/visualizing-aras-election/" target="_blank">last related post</a>, I used <a title="twitrratr" href="http://twitrratr.com/" target="_blank">twitrratr</a> to do a very simple analysis of how people in Ireland were feeling about the election. However it is a very simple application and I wanted to expand on it, using a better sentiment algorithm.&nbsp; </p>
+<p>In my <a title="Visualizing Aras Election Part One" href="/archive/posts/2011/visualizing-aras-election/" target="_blank">last related post</a>, I used <a title="twitrratr" href="http://twitrratr.com/" target="_blank">twitrratr</a> to do a very simple analysis of how people in Ireland were feeling about the election. However it is a very simple application and I wanted to expand on it, using a better sentiment algorithm.&nbsp; </p>
 <p><a title="R Documentation" href="http://www.r-project.org/" target="_blank">R</a> is a statistical computing and graphics generation language and tool. R allows very interesting and complex analysis of language and data. I used two R tools to help source and evaluate the Tweets.&nbsp; First I used <a title="twitteR : R based Twitter client" href="http://cran.r-project.org/web/packages/twitteR/" target="_blank">Jeff Gentry’s twitteR package</a> which has some very easy methods for searching twitter timelines. A search for tweets related to David Norris, for example, might look something like this: </p>
 <blockquote>
 <p><font color="#00ff00" size="2" face="Courier New">norris.tweets = searchTwitter(‘aras11 AND norris OR david OR SenDavidNorris’, n=1500)</font> </p>
@@ -115,13 +115,13 @@ xmlns:georss="http://www.georss.org/georss" xmlns:geo="http://www.w3.org/2003/01
 <p>I’d like to go deeper into the actual published articles, which will take a bit more time but could provide some interesting results.&nbsp; I would also love to look at additional sources such as TheJournal.ie and <em>The Irish Independent</em>.&nbsp; As I have with the previous charts, I’ll continue to update these daily until the election and see if Twitter is able to make a good prediction about the final result.&nbsp; </p>
 <p>After the election I’ll also do a blog post on how to create your own data visualizations from public sources with easy tools that you don’t have to be a programmer to use.</p>
 ]]></content:encoded>
-							<wfw:commentRss>/visualizing-aras-election-part-two/feed/</wfw:commentRss>
+							<wfw:commentRss>/archive/posts/2011/visualizing-aras-election-part-two/feed/</wfw:commentRss>
 		<slash:comments>0</slash:comments>
 						<post-id xmlns="com-wordpress:feed-additions:1">639</post-id>	</item>
 		<item>
 		<title>Visualizing Áras Election</title>
-		<link>/visualizing-aras-election/</link>
-				<comments>/visualizing-aras-election/#comments</comments>
+		<link>/archive/posts/2011/visualizing-aras-election/</link>
+				<comments>/archive/posts/2011/visualizing-aras-election/#comments</comments>
 				<pubDate>Mon, 17 Oct 2011 13:59:25 +0000</pubDate>
 		<dc:creator><![CDATA[martha]]></dc:creator>
 				<category><![CDATA[Technology]]></category>
@@ -167,13 +167,13 @@ xmlns:georss="http://www.georss.org/georss" xmlns:geo="http://www.w3.org/2003/01
 <p><a href="/wp-content/uploads/2011/10/image29.png"><img style="background-image: none; border-right-width: 0px; margin: 5px auto; padding-left: 0px; padding-right: 0px; display: block; float: none; border-top-width: 0px; border-bottom-width: 0px; border-left-width: 0px; padding-top: 0px" title="Many Eyes Word Tree" border="0" alt="Many Eyes Word Tree" src="/wp-content/uploads/2011/10/image29.png" width="540" height="254"></a></p>
 <p><a href="/wp-content/uploads/2011/10/image30.png"><img style="background-image: none; border-right-width: 0px; margin: 5px auto; padding-left: 0px; padding-right: 0px; display: block; float: none; border-top-width: 0px; border-bottom-width: 0px; border-left-width: 0px; padding-top: 0px" title="Many Eyes Word Tree" border="0" alt="Many Eyes Word Tree" src="/wp-content/uploads/2011/10/image30.png" width="540" height="258"></a></p>
 ]]></content:encoded>
-							<wfw:commentRss>/visualizing-aras-election/feed/</wfw:commentRss>
+							<wfw:commentRss>/archive/posts/2011/visualizing-aras-election/feed/</wfw:commentRss>
 		<slash:comments>3</slash:comments>
 						<post-id xmlns="com-wordpress:feed-additions:1">597</post-id>	</item>
 		<item>
 		<title>SND STL Review, Part Two</title>
-		<link>/snd-stl-review-part-two/</link>
-				<comments>/snd-stl-review-part-two/#respond</comments>
+		<link>/archive/posts/2011/snd-stl-review-part-two/</link>
+				<comments>/archive/posts/2011/snd-stl-review-part-two/#respond</comments>
 				<pubDate>Tue, 11 Oct 2011 17:00:00 +0000</pubDate>
 		<dc:creator><![CDATA[martha]]></dc:creator>
 				<category><![CDATA[News/Magazines]]></category>
@@ -182,7 +182,7 @@ xmlns:georss="http://www.georss.org/georss" xmlns:geo="http://www.w3.org/2003/01
 		<category><![CDATA[Events]]></category>
 		<category><![CDATA[Newspapers]]></category>
 
-		<guid isPermaLink="false">http://martharotter.com/blog/index.php/2011/10/snd-stl-review-part-two/</guid>
+		<guid isPermaLink="false">http://martharotter.com/blog/archive/posts/2011/snd-stl-review-part-two/</guid>
 				<description><![CDATA[&#160; CONFERENCE DAY 2 The second day of SND STL had me overwhelmed. I listened to so many great speakers the previous day, learned so much, saw so many excellent demos. And now here I was with another great line-up of sessions to choose from. &#160; Cross-Platform Editing – Teresa Schmedding is the president of [&#8230;]]]></description>
 								<content:encoded><![CDATA[<p><img style="margin: 0px auto 6px; display: block; float: none" title="SND STL Logo" alt="SND STL Logo" src="/wp-content/uploads/2011/10/image3.png"></p>
 <p>&nbsp;</p>
@@ -225,13 +225,13 @@ xmlns:georss="http://www.georss.org/georss" xmlns:geo="http://www.w3.org/2003/01
 <p>I’m very used to attending technology conferences with topics I’m more or less familiar with. It’s been a long time since I have been to an event where I felt that every talk I walked away from had new ideas and new things for me to learn. As I said in the beginning of this post, it’s overwhelming. Although I’ve always been a newspapers and magazine junkie, that’s not what I studied in school. Without a journalism background, I felt out of my element. It’s uncomfortable to be in that position, but I realize we probably don’t do that enough to ourselves. </p>
 <p>SND STL was incredibly well put together and I am so grateful to the organizers for all their hard work and effort.&nbsp; I will definitely be attending SND again in the future, hope to see everyone next year in Cleveland.</p>
 ]]></content:encoded>
-							<wfw:commentRss>/snd-stl-review-part-two/feed/</wfw:commentRss>
+							<wfw:commentRss>/archive/posts/2011/snd-stl-review-part-two/feed/</wfw:commentRss>
 		<slash:comments>0</slash:comments>
 						<post-id xmlns="com-wordpress:feed-additions:1">566</post-id>	</item>
 		<item>
 		<title>SND STL Review, Part One</title>
-		<link>/snd-stl-review-part-one/</link>
-				<comments>/snd-stl-review-part-one/#respond</comments>
+		<link>/archive/posts/2011/snd-stl-review-part-one/</link>
+				<comments>/archive/posts/2011/snd-stl-review-part-one/#respond</comments>
 				<pubDate>Thu, 06 Oct 2011 22:12:36 +0000</pubDate>
 		<dc:creator><![CDATA[martha]]></dc:creator>
 				<category><![CDATA[News/Magazines]]></category>
@@ -240,7 +240,7 @@ xmlns:georss="http://www.georss.org/georss" xmlns:geo="http://www.w3.org/2003/01
 		<category><![CDATA[Events]]></category>
 		<category><![CDATA[Newspapers]]></category>
 
-		<guid isPermaLink="false">http://martharotter.com/blog/index.php/2011/10/snd-stl-review-part-one/</guid>
+		<guid isPermaLink="false">http://martharotter.com/blog/archive/posts/2011/snd-stl-review-part-one/</guid>
 				<description><![CDATA[When your hometown is in the Midwest, you generally don’t expect to get the opportunity to fly there often for amazing, cutting-edge, technology and designy events.&#160; I was surprised that SND, the Society for News Design, was having their annual event in St. Louis, but even more surprised when I looked at the line-up and [&#8230;]]]></description>
 								<content:encoded><![CDATA[<p><img style="background-image: none; border-right-width: 0px; margin: 5px auto; padding-left: 0px; padding-right: 0px; display: block; float: none; border-top-width: 0px; border-bottom-width: 0px; border-left-width: 0px; padding-top: 0px" title="SND STL Logo" border="0" alt="SND STL Logo" src="/wp-content/uploads/2011/10/image3.png" width="289" height="87">When your hometown is in the Midwest, you generally don’t expect to get the opportunity to fly there often for amazing, cutting-edge, technology and designy events.&nbsp; I was surprised that SND, the Society for News Design, was having their annual event in St. Louis, but even more surprised when I looked at the line-up and saw that it was quite a visionary event, with speakers from Zite, Font Bureau and The Boston Globe and incredible folks like Josh Clark, Charles Apple, Dave Gray, and Robin Sloan and Matt Thompson giving talks and speaking on panels. Every time I looked at the schedule I got excited. Plus the SND STL website was one of the best conference sites I’ve ever seen.</p>
 <p><a href="http://sndstl.com/" target="_blank"><img style="background-image: none; border-right-width: 0px; margin: 5px auto; padding-left: 0px; padding-right: 0px; display: block; float: none; border-top-width: 0px; border-bottom-width: 0px; border-left-width: 0px; padding-top: 0px" title="SND STL website" border="0" alt="SND STL website" src="/wp-content/uploads/2011/10/image4.png" width="540" height="292"></a></p>
@@ -273,13 +273,13 @@ xmlns:georss="http://www.georss.org/georss" xmlns:geo="http://www.w3.org/2003/01
 <p><strong>END OF DAY 1</strong></p>
 <p>There were so many great talks, every session was a tough decision but I was quite happy with how much I learned.&nbsp; Links to other speakers plus slides and blogs can be found here: <a href="http://sndstl.com/2011/09/snd-stl-take-aways/">http://sndstl.com/2011/09/snd-stl-take-aways/</a></p>
 ]]></content:encoded>
-							<wfw:commentRss>/snd-stl-review-part-one/feed/</wfw:commentRss>
+							<wfw:commentRss>/archive/posts/2011/snd-stl-review-part-one/feed/</wfw:commentRss>
 		<slash:comments>0</slash:comments>
 						<post-id xmlns="com-wordpress:feed-additions:1">555</post-id>	</item>
 		<item>
 		<title>Fun With Data &#038; Goal-Setting</title>
-		<link>/fun-with-data-goal-setting/</link>
-				<comments>/fun-with-data-goal-setting/#comments</comments>
+		<link>/archive/posts/2011/fun-with-data-goal-setting/</link>
+				<comments>/archive/posts/2011/fun-with-data-goal-setting/#comments</comments>
 				<pubDate>Sat, 27 Aug 2011 00:50:47 +0000</pubDate>
 		<dc:creator><![CDATA[martha]]></dc:creator>
 				<category><![CDATA[Technology]]></category>
@@ -319,7 +319,7 @@ xmlns:georss="http://www.georss.org/georss" xmlns:geo="http://www.w3.org/2003/01
 <p>&nbsp;</p>
 <p><a title="Goals Achieved Not Set" href="/wp-content/uploads/2011/08/image17.png" target="_blank"><img style="background-image: none; border-right-width: 0px; margin: 0px 0px 6px; padding-left: 0px; padding-right: 0px; border-top-width: 0px; border-bottom-width: 0px; border-left-width: 0px; padding-top: 0px" border="0" alt="" src="/blog/wp-content/uploads/2011/08/image17.png" width="548" height="316"></a></p>
 ]]></content:encoded>
-							<wfw:commentRss>/fun-with-data-goal-setting/feed/</wfw:commentRss>
+							<wfw:commentRss>/archive/posts/2011/fun-with-data-goal-setting/feed/</wfw:commentRss>
 		<slash:comments>10</slash:comments>
 						<post-id xmlns="com-wordpress:feed-additions:1">213</post-id>	</item>
 	</channel>

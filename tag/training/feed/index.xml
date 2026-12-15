@@ -23,8 +23,8 @@ xmlns:georss="http://www.georss.org/georss" xmlns:geo="http://www.w3.org/2003/01
 	<generator>https://wordpress.org/?v=5.2.5</generator>
 <site xmlns="com-wordpress:feed-additions:1">144031741</site>	<item>
 		<title>An Introduction to Treesaver</title>
-		<link>/an-introduction-to-treesaver/</link>
-				<comments>/an-introduction-to-treesaver/#comments</comments>
+		<link>/archive/posts/2011/an-introduction-to-treesaver/</link>
+				<comments>/archive/posts/2011/an-introduction-to-treesaver/#comments</comments>
 				<pubDate>Tue, 20 Sep 2011 01:21:20 +0000</pubDate>
 		<dc:creator><![CDATA[martha]]></dc:creator>
 				<category><![CDATA[Technology]]></category>
@@ -36,7 +36,7 @@ xmlns:georss="http://www.georss.org/georss" xmlns:geo="http://www.w3.org/2003/01
 
 		<guid isPermaLink="false">http://martharotter.com/blog/?p=439</guid>
 				<description><![CDATA[In my Content Strategy Forum workshop, we created a short, online magazine called The CS Forum Times.&#160; The magazine used Treesaver to quickly layout the articles and images and make them work well on a variety of browsers and devices.&#160; This is an overview of how we built The CS Forum Times and how you [&#8230;]]]></description>
-								<content:encoded><![CDATA[<p><img style="background-image: none; border-right-width: 0px; margin: 5px 5px 5px 10px; padding-left: 0px; padding-right: 0px; display: inline; float: right; border-top-width: 0px; border-bottom-width: 0px; border-left-width: 0px; padding-top: 0px" title="The CS Forum Times" border="0" alt="The CS Forum Times" align="right" src="/wp-content/uploads/2011/09/image12.png" width="172" height="221">In my <a title="CS Forum Workshop Recap post" href="/cs-forum-2011-my-workshop-slides-content/" target="_blank">Content Strategy Forum workshop</a>, we created a short, online magazine called <em><a title="The CS Forum Times" href="https://martharotter.com/csforum/ts/index.html" target="_blank">The CS Forum Times</a>.&nbsp; </em>The magazine used <a title="treesaver JS" href="http://treesaverjs.com/" target="_blank">Treesaver</a> to quickly layout the articles and images and make them work well on a variety of browsers and devices.&nbsp; This is an overview of how we built <em>The CS Forum Times</em> and how you can do something similar very quickly and easily.&nbsp; The before and after files we used are <a title="CS Forum Workshop Files" href="https://martharotter.com/csforum/" target="_blank">located here</a> for you to download.</p>
+								<content:encoded><![CDATA[<p><img style="background-image: none; border-right-width: 0px; margin: 5px 5px 5px 10px; padding-left: 0px; padding-right: 0px; display: inline; float: right; border-top-width: 0px; border-bottom-width: 0px; border-left-width: 0px; padding-top: 0px" title="The CS Forum Times" border="0" alt="The CS Forum Times" align="right" src="/wp-content/uploads/2011/09/image12.png" width="172" height="221">In my <a title="CS Forum Workshop Recap post" href="/archive/posts/2011/cs-forum-2011-my-workshop-slides-content/" target="_blank">Content Strategy Forum workshop</a>, we created a short, online magazine called <em><a title="The CS Forum Times" href="https://martharotter.com/csforum/ts/index.html" target="_blank">The CS Forum Times</a>.&nbsp; </em>The magazine used <a title="treesaver JS" href="http://treesaverjs.com/" target="_blank">Treesaver</a> to quickly layout the articles and images and make them work well on a variety of browsers and devices.&nbsp; This is an overview of how we built <em>The CS Forum Times</em> and how you can do something similar very quickly and easily.&nbsp; The before and after files we used are <a title="CS Forum Workshop Files" href="https://martharotter.com/csforum/" target="_blank">located here</a> for you to download.</p>
 <p>&nbsp;</p>
 <p><em>To create your own online publication, the simple steps are as follows: </em></p>
 <ol>
@@ -60,7 +60,7 @@ xmlns:georss="http://www.georss.org/georss" xmlns:geo="http://www.w3.org/2003/01
 <p><strong>3) CREATE A NEW HTML FILE FOR EACH ARTICLE</strong></p>
 <p>Now here I’ve helped you out by creating a small boilerplate zip file.&nbsp; Inside the <a title="WorkshopBegin zip file" href="https://martharotter.com/csforum/WorkshopBegin.zip" target="_blank">WorkshopBegin</a> folder you’ll find everything you need for a simple Treesaver magazine.&nbsp; Index.html is a sample cover page.&nbsp; Page1.html is a sample article page.</p>
 <p>The best thing to do is duplicate page1.html for each article you have.&nbsp; So if you have four articles, copy it three times and rename them so you have page1.html, page2.html, etc. Or use better names that make more sense to you.&nbsp; </p>
-<p>Inside page1.html I’ve added two comment tags that look like this: <br /><font color="#9bbb59" face="Courier New">&lt;!&#8211; PASTE CONTENT BELOW THIS LINE –&gt;<br /></font><font color="#9bbb59" face="Courier New">&lt;!&#8211; PASTE CONTENT ABOVE THIS LINE –&gt;<br /></font>Inside those two lines is where you want to paste the content of the article.&nbsp; What are you actually pasting? Lets say we’re including my last blog post: <a href="/cs-forum-2011-my-workshop-slides-content/">/cs-forum-2011-my-workshop-slides-content/</a>.&nbsp; I can copy &amp; paste from the browser, starting with “Last week…” and ending with “…excellent places to start.”&nbsp; Alternately, I can do a “View page source” from my browser to take all the HTML styling with me and save me some time later.&nbsp; So instead I would be starting with whatever comes after <font color="#9bbb59" face="Courier New">“&lt;div class=”entry-content”&gt;</font>”, which is how WordPress tells you the blog post text is starting.&nbsp; That would have me copying starting with “&lt;p&gt;Last week I …” and ending with “…&lt;/a&gt; are excellent places to start.&lt;/p&gt;”</p>
+<p>Inside page1.html I’ve added two comment tags that look like this: <br /><font color="#9bbb59" face="Courier New">&lt;!&#8211; PASTE CONTENT BELOW THIS LINE –&gt;<br /></font><font color="#9bbb59" face="Courier New">&lt;!&#8211; PASTE CONTENT ABOVE THIS LINE –&gt;<br /></font>Inside those two lines is where you want to paste the content of the article.&nbsp; What are you actually pasting? Lets say we’re including my last blog post: <a href="/archive/posts/2011/cs-forum-2011-my-workshop-slides-content/">/archive/posts/2011/cs-forum-2011-my-workshop-slides-content/</a>.&nbsp; I can copy &amp; paste from the browser, starting with “Last week…” and ending with “…excellent places to start.”&nbsp; Alternately, I can do a “View page source” from my browser to take all the HTML styling with me and save me some time later.&nbsp; So instead I would be starting with whatever comes after <font color="#9bbb59" face="Courier New">“&lt;div class=”entry-content”&gt;</font>”, which is how WordPress tells you the blog post text is starting.&nbsp; That would have me copying starting with “&lt;p&gt;Last week I …” and ending with “…&lt;/a&gt; are excellent places to start.&lt;/p&gt;”</p>
 <p>&nbsp;</p>
 <p><strong>4) STYLE USING AN HTML EDITOR</strong></p>
 <p>If you copied HTML content including the tags, you may not have to style it.&nbsp; However it’s more likely that you’ll want to do a bit of styling to create paragraph breaks, make headings stand out, etc.&nbsp; If you use any HTML editor such as <a title="CoffeeCup HTML Editor" href="http://www.coffeecup.com/" target="_blank">CoffeeCup</a>, <a title="BBEdit HTML editor" href="http://www.barebones.com/products/bbedit/" target="_blank">BBEdit</a> or something similar, then go ahead and open your new HTML files there and give them some style.&nbsp; Take it slow at first and check frequently to make sure it’s looking the way you’d expect.</p>
@@ -96,13 +96,13 @@ xmlns:georss="http://www.georss.org/georss" xmlns:geo="http://www.w3.org/2003/01
 <p><strong>SUMMARY</strong></p>
 <p>If you give it a shot, please be sure to let me know how it goes.&nbsp; If you get stuck or confused, e-mail me or check the Google Group discussions for more information.&nbsp; If there are additional pieces that are tricky or could use some more clear instructions, let me know and I’ll do a more in-depth piece on specific sections.&nbsp; Good luck and publish away.</p>
 ]]></content:encoded>
-							<wfw:commentRss>/an-introduction-to-treesaver/feed/</wfw:commentRss>
+							<wfw:commentRss>/archive/posts/2011/an-introduction-to-treesaver/feed/</wfw:commentRss>
 		<slash:comments>2</slash:comments>
 						<post-id xmlns="com-wordpress:feed-additions:1">439</post-id>	</item>
 		<item>
 		<title>CS Forum 2011 :: My Workshop Slides &#038; Content</title>
-		<link>/cs-forum-2011-my-workshop-slides-content/</link>
-				<comments>/cs-forum-2011-my-workshop-slides-content/#comments</comments>
+		<link>/archive/posts/2011/cs-forum-2011-my-workshop-slides-content/</link>
+				<comments>/archive/posts/2011/cs-forum-2011-my-workshop-slides-content/#comments</comments>
 				<pubDate>Wed, 14 Sep 2011 14:56:30 +0000</pubDate>
 		<dc:creator><![CDATA[martha]]></dc:creator>
 				<category><![CDATA[Speaking]]></category>
@@ -118,13 +118,13 @@ xmlns:georss="http://www.georss.org/georss" xmlns:geo="http://www.w3.org/2003/01
 <p>The next blog post I do will be a short intro on how I built <em>The CS Forum Times</em> using Treesaver and will include some of the demos I did in the workshop with altering image sizes, so if you take a look at the starting point and want to know more, that blog post tomorrow will be a good overview.&nbsp; If you’re interested in learning how to do more with Treesaver, <a href="http://treesaverjs.com/">http://treesaverjs.com/</a> &amp; <a href="http://groups.google.com/group/treesaverjs?pli=1">http://groups.google.com/group/treesaverjs?pli=1</a> are excellent places to start.</p>
 <p><script src="http://speakerdeck.com/embed/4e70b1beac44c4000101238a.js?size=preview"></script></p>
 ]]></content:encoded>
-							<wfw:commentRss>/cs-forum-2011-my-workshop-slides-content/feed/</wfw:commentRss>
+							<wfw:commentRss>/archive/posts/2011/cs-forum-2011-my-workshop-slides-content/feed/</wfw:commentRss>
 		<slash:comments>3</slash:comments>
 						<post-id xmlns="com-wordpress:feed-additions:1">423</post-id>	</item>
 		<item>
 		<title>CS Forum: Designing Narrative Content Workshop</title>
-		<link>/cs-forum-designing-narrative-content-workshop/</link>
-				<comments>/cs-forum-designing-narrative-content-workshop/#respond</comments>
+		<link>/archive/posts/2011/cs-forum-designing-narrative-content-workshop/</link>
+				<comments>/archive/posts/2011/cs-forum-designing-narrative-content-workshop/#respond</comments>
 				<pubDate>Tue, 16 Aug 2011 16:19:12 +0000</pubDate>
 		<dc:creator><![CDATA[martha]]></dc:creator>
 				<category><![CDATA[Speaking]]></category>
@@ -133,7 +133,7 @@ xmlns:georss="http://www.georss.org/georss" xmlns:geo="http://www.w3.org/2003/01
 		<category><![CDATA[Media]]></category>
 		<category><![CDATA[Training]]></category>
 
-		<guid isPermaLink="false">http://martharotter.com/blog/index.php/2011/08/cs-forum-designing-narrative-content-workshop/</guid>
+		<guid isPermaLink="false">http://martharotter.com/blog/archive/posts/2011/cs-forum-designing-narrative-content-workshop/</guid>
 				<description><![CDATA[If you’re working in the area of content strategy, writing, developing or designing web sites, marketing or anything in between, you should probably be planning on heading to the Content Strategy Forum in London from September 5th – 7th. CS Forum has excellent speakers including Karen McGrane, Gerry McGovern, Kristina Halvorson, Erin Kissane.  They’ll be [&#8230;]]]></description>
 								<content:encoded><![CDATA[<p>If you’re working in the area of content strategy, writing, developing or designing web sites, marketing or anything in between, you should probably be planning on heading to the <a title="CS Forum :: London" href="http://2011.csforum.eu/" target="_blank">Content Strategy Forum in London</a> from September 5th – 7th.</p>
 <p><a title="CS Forum :: London" href="http://2011.csforum.eu/" target="_blank"><img style="background-image: none; margin: 0px auto 6px; padding-left: 0px; padding-right: 0px; display: block; float: none; padding-top: 0px; border-width: 0px;" title="image" src="/wp-content/uploads/2011/08/image4.png" alt="image" width="246" height="224" border="0" /></a></p>
@@ -150,7 +150,7 @@ xmlns:georss="http://www.georss.org/georss" xmlns:geo="http://www.w3.org/2003/01
 <p><a title="Randall Snare on Twitter" href="http://twitter.com/randallsnare" target="_blank">Randall Snare</a> interviewed me recently about my workshop and views on the field as well as what Indian palm readers predict for my very near future.  You can read that interview here for a bit more insight: <a href="http://blog.csforum.eu/articles/narrative-content-martha-rotter-preview">http://blog.csforum.eu/articles/narrative-content-martha-rotter-preview</a>.</p>
 <p>See you in London in September!  If you haven’t registered for the conference, the workshops or the <a title="BBQ + Wine = Winning" href="http://2011.csforum.eu/parties" target="_blank">excellent barbecue and wine reception</a>, you can still do that here: <a title="Register for CS Forum London" href="http://2011.csforum.eu/register">http://2011.csforum.eu/register</a>.</p>
 ]]></content:encoded>
-							<wfw:commentRss>/cs-forum-designing-narrative-content-workshop/feed/</wfw:commentRss>
+							<wfw:commentRss>/archive/posts/2011/cs-forum-designing-narrative-content-workshop/feed/</wfw:commentRss>
 		<slash:comments>0</slash:comments>
 						<post-id xmlns="com-wordpress:feed-additions:1">153</post-id>	</item>
 	</channel>

@@ -23,8 +23,8 @@ xmlns:georss="http://www.georss.org/georss" xmlns:geo="http://www.w3.org/2003/01
 	<generator>https://wordpress.org/?v=5.2.5</generator>
 <site xmlns="com-wordpress:feed-additions:1">144031741</site>	<item>
 		<title>EdTech 2012 Keynote Slides :: Digital Literacies for Life</title>
-		<link>/edtech-2012-keynote-slides/</link>
-				<comments>/edtech-2012-keynote-slides/#respond</comments>
+		<link>/archive/posts/2012/edtech-2012-keynote-slides/</link>
+				<comments>/archive/posts/2012/edtech-2012-keynote-slides/#respond</comments>
 				<pubDate>Wed, 18 Jul 2012 10:12:55 +0000</pubDate>
 		<dc:creator><![CDATA[martha]]></dc:creator>
 				<category><![CDATA[Speaking]]></category>
@@ -36,13 +36,13 @@ xmlns:georss="http://www.georss.org/georss" xmlns:geo="http://www.w3.org/2003/01
 <p>I&#8217;ve shared my slides below as I&#8217;ve gotten a few requests for them. My thanks to the ILTA committee for inviting me and for putting together such an interesting and energetic conference. I&#8217;m looking forward to using a lot of these techniques in my teaching strategies.</p>
 <p><script async class="speakerdeck-embed" data-id="5006853836af010002023d97" data-ratio="1.2994923857868" src="//speakerdeck.com/assets/embed.js"></script></p>
 ]]></content:encoded>
-							<wfw:commentRss>/edtech-2012-keynote-slides/feed/</wfw:commentRss>
+							<wfw:commentRss>/archive/posts/2012/edtech-2012-keynote-slides/feed/</wfw:commentRss>
 		<slash:comments>0</slash:comments>
 						<post-id xmlns="com-wordpress:feed-additions:1">780</post-id>	</item>
 		<item>
 		<title>Writing Elsewhere Around the Web</title>
-		<link>/writing-elsewhere-around-the-web/</link>
-				<comments>/writing-elsewhere-around-the-web/#respond</comments>
+		<link>/archive/posts/2012/writing-elsewhere-around-the-web/</link>
+				<comments>/archive/posts/2012/writing-elsewhere-around-the-web/#respond</comments>
 				<pubDate>Sat, 17 Mar 2012 18:39:45 +0000</pubDate>
 		<dc:creator><![CDATA[martha]]></dc:creator>
 				<category><![CDATA[Personal]]></category>
@@ -89,13 +89,13 @@ xmlns:georss="http://www.georss.org/georss" xmlns:geo="http://www.w3.org/2003/01
 <p><a title="Information Week :: ON Voicefeed Aims to Modernize Mobile Voicemail" href="http://informationweek.com/video/mobility/smart_phones/232601634" target="_blank" rel="noopener">ON Voicefeed Aims to Modernize Mobile Voicemail</a></p>
 <p><a title="Information Week :: MWC 2012: Waterproof Your Smartphones, Tablets" href="http://informationweek.com/news/galleries/mobility/smart_phones/232601518" target="_blank" rel="noopener">MWC 2012: Waterproof Your Smartphones, Tablets</a></p>
 ]]></content:encoded>
-							<wfw:commentRss>/writing-elsewhere-around-the-web/feed/</wfw:commentRss>
+							<wfw:commentRss>/archive/posts/2012/writing-elsewhere-around-the-web/feed/</wfw:commentRss>
 		<slash:comments>0</slash:comments>
 						<post-id xmlns="com-wordpress:feed-additions:1">777</post-id>	</item>
 		<item>
 		<title>CS Forum 2011 :: My Workshop Slides &#038; Content</title>
-		<link>/cs-forum-2011-my-workshop-slides-content/</link>
-				<comments>/cs-forum-2011-my-workshop-slides-content/#comments</comments>
+		<link>/archive/posts/2011/cs-forum-2011-my-workshop-slides-content/</link>
+				<comments>/archive/posts/2011/cs-forum-2011-my-workshop-slides-content/#comments</comments>
 				<pubDate>Wed, 14 Sep 2011 14:56:30 +0000</pubDate>
 		<dc:creator><![CDATA[martha]]></dc:creator>
 				<category><![CDATA[Speaking]]></category>
@@ -111,13 +111,13 @@ xmlns:georss="http://www.georss.org/georss" xmlns:geo="http://www.w3.org/2003/01
 <p>The next blog post I do will be a short intro on how I built <em>The CS Forum Times</em> using Treesaver and will include some of the demos I did in the workshop with altering image sizes, so if you take a look at the starting point and want to know more, that blog post tomorrow will be a good overview.&nbsp; If you’re interested in learning how to do more with Treesaver, <a href="http://treesaverjs.com/">http://treesaverjs.com/</a> &amp; <a href="http://groups.google.com/group/treesaverjs?pli=1">http://groups.google.com/group/treesaverjs?pli=1</a> are excellent places to start.</p>
 <p><script src="http://speakerdeck.com/embed/4e70b1beac44c4000101238a.js?size=preview"></script></p>
 ]]></content:encoded>
-							<wfw:commentRss>/cs-forum-2011-my-workshop-slides-content/feed/</wfw:commentRss>
+							<wfw:commentRss>/archive/posts/2011/cs-forum-2011-my-workshop-slides-content/feed/</wfw:commentRss>
 		<slash:comments>3</slash:comments>
 						<post-id xmlns="com-wordpress:feed-additions:1">423</post-id>	</item>
 		<item>
 		<title>CS Forum: Designing Narrative Content Workshop</title>
-		<link>/cs-forum-designing-narrative-content-workshop/</link>
-				<comments>/cs-forum-designing-narrative-content-workshop/#respond</comments>
+		<link>/archive/posts/2011/cs-forum-designing-narrative-content-workshop/</link>
+				<comments>/archive/posts/2011/cs-forum-designing-narrative-content-workshop/#respond</comments>
 				<pubDate>Tue, 16 Aug 2011 16:19:12 +0000</pubDate>
 		<dc:creator><![CDATA[martha]]></dc:creator>
 				<category><![CDATA[Speaking]]></category>
@@ -126,7 +126,7 @@ xmlns:georss="http://www.georss.org/georss" xmlns:geo="http://www.w3.org/2003/01
 		<category><![CDATA[Media]]></category>
 		<category><![CDATA[Training]]></category>
 
-		<guid isPermaLink="false">http://martharotter.com/blog/index.php/2011/08/cs-forum-designing-narrative-content-workshop/</guid>
+		<guid isPermaLink="false">http://martharotter.com/blog/archive/posts/2011/cs-forum-designing-narrative-content-workshop/</guid>
 				<description><![CDATA[If you’re working in the area of content strategy, writing, developing or designing web sites, marketing or anything in between, you should probably be planning on heading to the Content Strategy Forum in London from September 5th – 7th. CS Forum has excellent speakers including Karen McGrane, Gerry McGovern, Kristina Halvorson, Erin Kissane.  They’ll be [&#8230;]]]></description>
 								<content:encoded><![CDATA[<p>If you’re working in the area of content strategy, writing, developing or designing web sites, marketing or anything in between, you should probably be planning on heading to the <a title="CS Forum :: London" href="http://2011.csforum.eu/" target="_blank">Content Strategy Forum in London</a> from September 5th – 7th.</p>
 <p><a title="CS Forum :: London" href="http://2011.csforum.eu/" target="_blank"><img style="background-image: none; margin: 0px auto 6px; padding-left: 0px; padding-right: 0px; display: block; float: none; padding-top: 0px; border-width: 0px;" title="image" src="/wp-content/uploads/2011/08/image4.png" alt="image" width="246" height="224" border="0" /></a></p>
@@ -143,7 +143,7 @@ xmlns:georss="http://www.georss.org/georss" xmlns:geo="http://www.w3.org/2003/01
 <p><a title="Randall Snare on Twitter" href="http://twitter.com/randallsnare" target="_blank">Randall Snare</a> interviewed me recently about my workshop and views on the field as well as what Indian palm readers predict for my very near future.  You can read that interview here for a bit more insight: <a href="http://blog.csforum.eu/articles/narrative-content-martha-rotter-preview">http://blog.csforum.eu/articles/narrative-content-martha-rotter-preview</a>.</p>
 <p>See you in London in September!  If you haven’t registered for the conference, the workshops or the <a title="BBQ + Wine = Winning" href="http://2011.csforum.eu/parties" target="_blank">excellent barbecue and wine reception</a>, you can still do that here: <a title="Register for CS Forum London" href="http://2011.csforum.eu/register">http://2011.csforum.eu/register</a>.</p>
 ]]></content:encoded>
-							<wfw:commentRss>/cs-forum-designing-narrative-content-workshop/feed/</wfw:commentRss>
+							<wfw:commentRss>/archive/posts/2011/cs-forum-designing-narrative-content-workshop/feed/</wfw:commentRss>
 		<slash:comments>0</slash:comments>
 						<post-id xmlns="com-wordpress:feed-additions:1">153</post-id>	</item>
 	</channel>

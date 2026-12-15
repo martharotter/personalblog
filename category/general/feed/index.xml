@@ -23,8 +23,8 @@ xmlns:georss="http://www.georss.org/georss" xmlns:geo="http://www.w3.org/2003/01
 	<generator>https://wordpress.org/?v=5.2.5</generator>
 <site xmlns="com-wordpress:feed-additions:1">144031741</site>	<item>
 		<title>New Chapter, New Blog</title>
-		<link>/new-chapter-new-blog/</link>
-				<comments>/new-chapter-new-blog/#respond</comments>
+		<link>/archive/posts/2010/new-chapter-new-blog/</link>
+				<comments>/archive/posts/2010/new-chapter-new-blog/#respond</comments>
 				<pubDate>Wed, 29 Sep 2010 17:33:12 +0000</pubDate>
 		<dc:creator><![CDATA[martha]]></dc:creator>
 				<category><![CDATA[General]]></category>
@@ -35,7 +35,7 @@ xmlns:georss="http://www.georss.org/georss" xmlns:geo="http://www.w3.org/2003/01
 <p>Friday, September 24th, 2010 was my last day at Microsoft after nine-and-a-half years.&nbsp; It’s still hard to believe I was there that long.&nbsp; But now it’s time to do something different, so it seemed appropriate to transfer my blog to a new home and change its focus a bit.&nbsp; I’ll still blog about the things I’m passionate about such as web and mobile technology, just now with a bit wider lens.</p>
 <p>I’m very excited to get back to building and architecting things, so I’m looking forward to creating new projects and blogging about them.&nbsp; Thanks for joining me here.</p>
 ]]></content:encoded>
-							<wfw:commentRss>/new-chapter-new-blog/feed/</wfw:commentRss>
+							<wfw:commentRss>/archive/posts/2010/new-chapter-new-blog/feed/</wfw:commentRss>
 		<slash:comments>0</slash:comments>
 						<post-id xmlns="com-wordpress:feed-additions:1">10</post-id>	</item>
 	</channel>

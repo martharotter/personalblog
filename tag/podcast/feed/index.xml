@@ -23,8 +23,8 @@ xmlns:georss="http://www.georss.org/georss" xmlns:geo="http://www.w3.org/2003/01
 	<generator>https://wordpress.org/?v=5.2.5</generator>
 <site xmlns="com-wordpress:feed-additions:1">144031741</site>	<item>
 		<title>Updated Podcast Recommendations</title>
-		<link>/updated-podcast-recommendations/</link>
-				<comments>/updated-podcast-recommendations/#respond</comments>
+		<link>/archive/posts/2012/updated-podcast-recommendations/</link>
+				<comments>/archive/posts/2012/updated-podcast-recommendations/#respond</comments>
 				<pubDate>Wed, 07 Nov 2012 16:33:34 +0000</pubDate>
 		<dc:creator><![CDATA[martha]]></dc:creator>
 				<category><![CDATA[Technology]]></category>
@@ -84,13 +84,13 @@ xmlns:georss="http://www.georss.org/georss" xmlns:geo="http://www.w3.org/2003/01
 <p><em>Everyday Russian</em></p>
 <p><a href="http://everydayrussianlanguage.com/">http://everydayrussianlanguage.com/</a></p>
 ]]></content:encoded>
-							<wfw:commentRss>/updated-podcast-recommendations/feed/</wfw:commentRss>
+							<wfw:commentRss>/archive/posts/2012/updated-podcast-recommendations/feed/</wfw:commentRss>
 		<slash:comments>0</slash:comments>
 						<post-id xmlns="com-wordpress:feed-additions:1">833</post-id>	</item>
 		<item>
 		<title>What&#8217;s The Big Idea?</title>
-		<link>/whats-the-big-idea/</link>
-				<comments>/whats-the-big-idea/#comments</comments>
+		<link>/archive/posts/2012/whats-the-big-idea/</link>
+				<comments>/archive/posts/2012/whats-the-big-idea/#comments</comments>
 				<pubDate>Wed, 18 Jul 2012 11:09:34 +0000</pubDate>
 		<dc:creator><![CDATA[martha]]></dc:creator>
 				<category><![CDATA[Idea Magazine]]></category>
@@ -107,7 +107,7 @@ xmlns:georss="http://www.georss.org/georss" xmlns:geo="http://www.w3.org/2003/01
 <iframe width="100%" height="166" scrolling="no" frameborder="no" src="https://w.soundcloud.com/player/?url=http%3A%2F%2Fapi.soundcloud.com%2Ftracks%2F52710890&width=false&height=false&auto_play=false&hide_related=false&visual=false&show_comments=false&color=false&show_user=false&show_reposts=false"></iframe>
 <p><a href="http://readidea.com/"><img class="aligncenter size-full wp-image-797" title="The Big Idea :: Idea Magazine podcast" src="/wp-content/uploads/2018/07/podcast-badge-1.png" alt="Logo for The Big Idea podcast" width="460" height="310" /></a></p>
 ]]></content:encoded>
-							<wfw:commentRss>/whats-the-big-idea/feed/</wfw:commentRss>
+							<wfw:commentRss>/archive/posts/2012/whats-the-big-idea/feed/</wfw:commentRss>
 		<slash:comments>1</slash:comments>
 						<post-id xmlns="com-wordpress:feed-additions:1">794</post-id>	</item>
 	</channel>
