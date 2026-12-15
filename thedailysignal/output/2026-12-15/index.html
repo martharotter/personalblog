@@ -1,0 +1,410 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; media-src 'self'; img-src 'self'">
+<title>Daily Signal — 2026-12-15</title><style>:root{--fg:#1d1d1f;--muted:#5f6368;--bg:#fbfaf7;--card:#fff;--line:#e3e0d8;--accent:#8a1c1c;--ok:#1f6f43;--warn:#8a5a00}
+*{box-sizing:border-box}body{margin:0;font:16px/1.55 Georgia,"Iowan Old Style",serif;color:var(--fg);background:var(--bg)}
+header.top{background:#1d1d1f;color:#fff;padding:.6rem 1rem;display:flex;gap:1rem;flex-wrap:wrap;align-items:center}
+header.top a{color:#fff;text-decoration:none;font-family:system-ui,sans-serif;font-size:.9rem}
+header.top .brand{font-weight:700;font-size:1.1rem;margin-right:1rem}
+main{max-width:1100px;margin:0 auto;padding:1rem}
+h1,h2,h3{font-family:system-ui,sans-serif;line-height:1.25}h1{font-size:1.6rem}h2{font-size:1.25rem;border-bottom:1px solid var(--line);padding-bottom:.3rem;margin-top:2rem}
+h3{font-size:1.05rem}a{color:var(--accent)}.muted{color:var(--muted);font-size:.9rem}
+.card{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:.9rem 1rem;margin:.8rem 0}
+.badge{display:inline-block;font:600 .75rem system-ui,sans-serif;padding:.1rem .45rem;border-radius:3px;background:#eee;margin-right:.3rem}
+.b-essential{background:#8a1c1c;color:#fff}.b-worth_reading{background:#1f6f43;color:#fff}.b-worth_skimming{background:#e9e2c8}
+.b-unassessable{background:#f6d7a7}.fixture{background:#fff3cd;border:1px solid #e0c36b;padding:.5rem .8rem;border-radius:4px;font-family:system-ui,sans-serif}
+audio{width:100%;margin:.5rem 0}.chapters{list-style:none;padding:0}.chapters li{margin:.2rem 0}
+button,.btn{font:500 .85rem system-ui,sans-serif;padding:.35rem .7rem;border:1px solid #999;background:#fff;border-radius:4px;cursor:pointer;color:var(--fg);text-decoration:none}
+button.primary{background:#1d1d1f;color:#fff;border-color:#1d1d1f}button:focus,a:focus,input:focus,select:focus,textarea:focus{outline:3px solid #f0b429;outline-offset:1px}
+form.inline{display:inline}input,select,textarea{font:inherit;padding:.3rem;border:1px solid #aaa;border-radius:4px;max-width:100%}
+table{border-collapse:collapse;width:100%;font-family:system-ui,sans-serif;font-size:.9rem}td,th{border-bottom:1px solid var(--line);padding:.35rem;text-align:left;vertical-align:top}
+.nowrap{white-space:nowrap}
+.warn{color:var(--warn)}.err{color:var(--accent)}.ok{color:var(--ok)}.transcript p{margin:.35rem 0}
+.flash{padding:.6rem .8rem;border-radius:4px;background:#e8f1ec;border:1px solid #9cc5ae;margin:.5rem 0;font-family:system-ui,sans-serif}
+.flash.error{background:#fbeaea;border-color:#e3a1a1}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+@media (max-width:600px){main{padding:.6rem}h1{font-size:1.3rem}}</style></head>
+<body><header class="top"><span class="brand">Daily Signal</span><a href="../index.html">Archive</a><a href="show-notes.md">Show notes</a><a href="transcript.md">Transcript (md)</a></header>
+<main>
+
+<h1>Inside Claude&#39;s circuits, OpenAI&#39;s unverified maths claims, and a week of cyberattacks</h1>
+<p class="muted">2026-12-15 · 13:46 · published 2026-12-15 10:39</p>
+
+<audio id="player" controls preload="metadata" src="episode.mp3">Your browser cannot play this MP3. <a href="episode.mp3">Download it</a>.</audio>
+
+<p>A lighter day. The standout is Anthropic&#39;s interpretability work on how Claude actually computes, which bears directly on trusting LLM reasoning in medical settings. News covers OpenAI&#39;s self-published maths claims, NIH grant delays from Nature Briefing, and a cluster of cyber incidents. Newsletter briefs and the lower-value saved essays get short treatment.</p>
+
+<h2>Chapters</h2>
+<ol class="chapters"><li><button type="button" class="seek" data-t="0.0" aria-label="Play from 0:00: Introduction">0:00</button> Introduction</li><li><button type="button" class="seek" data-t="32.82" aria-label="Play from 0:32: Anthropic traces the thoughts of a large language model">0:32</button> Anthropic traces the thoughts of a large language model</li><li><button type="button" class="seek" data-t="260.42" aria-label="Play from 4:20: OpenAI&#39;s maths repo claims big results, with three papers already withdrawn">4:20</button> OpenAI&#39;s maths repo claims big results, with three papers already withdrawn</li><li><button type="button" class="seek" data-t="358.23" aria-label="Play from 5:58: Nature Briefing: NeurIPS impressions and NIH grant delays">5:58</button> Nature Briefing: NeurIPS impressions and NIH grant delays</li><li><button type="button" class="seek" data-t="427.83" aria-label="Play from 7:07: The Diff: insurers as the funders of AI&#39;s unknown costs">7:07</button> The Diff: insurers as the funders of AI&#39;s unknown costs</li><li><button type="button" class="seek" data-t="489.4" aria-label="Play from 8:09: Cyber roundup: US unemployment portals, French supermarkets, UK energy">8:09</button> Cyber roundup: US unemployment portals, French supermarkets, UK energy</li><li><button type="button" class="seek" data-t="583.55" aria-label="Play from 9:43: AI industry briefs: Mercor, Nvidia hearing, Kling, GPT impressions">9:43</button> AI industry briefs: Mercor, Nvidia hearing, Kling, GPT impressions</li><li><button type="button" class="seek" data-t="658.75" aria-label="Play from 10:58: World headlines in brief">10:58</button> World headlines in brief</li><li><button type="button" class="seek" data-t="703.95" aria-label="Play from 11:43: Saved essays: Caplan, Graham, Cowen and Urban">11:43</button> Saved essays: Caplan, Graham, Cowen and Urban</li><li><button type="button" class="seek" data-t="774.53" aria-label="Play from 12:54: Best reading">12:54</button> Best reading</li><li><button type="button" class="seek" data-t="809.3" aria-label="Play from 13:29: Close">13:29</button> Close</li></ol>
+
+
+<h2>Top recommendations</h2>
+<p><strong>[1] <a href="https://www.anthropic.com/research/tracing-thoughts-language-model" rel="noopener noreferrer nofollow" target="_blank">Tracing the thoughts of a large language model</a></strong> — Concrete circuit-tracing case studies with intervention experiments on faithfulness and hallucination, directly relevant to trusting LLM reasoning in medical AI.</p><p><strong>[3] What we learnt at the biggest AI conference in the world</strong> — The NIH grant-delay data and the Congressional block matter for biomedical research funding. Skim the NIH items only.</p><p><strong>[4] <a href="https://www.thediff.co/archive/the-other-ai-balance-sheet/" rel="noopener noreferrer nofollow" target="_blank">The Other AI Balance Sheet</a></strong> — A fresh framing of AI liability pricing through insurance. Read only the insurance section.</p>
+
+<h2>Covered stories</h2>
+
+<section aria-labelledby="seg-anthropic-tracing-thoughts">
+<h3 id="seg-anthropic-tracing-thoughts">Anthropic traces the thoughts of a large language model <button type="button" class="seek" data-t="32.82" aria-label="Play this segment">▶ 0:32</button></h3>
+<p class="muted">saved</p>
+
+<div class="card" id="article-124">
+  <h3>[1] <a href="https://www.anthropic.com/research/tracing-thoughts-language-model" rel="noopener noreferrer nofollow" target="_blank">Tracing the thoughts of a large language model</a></h3>
+  <div class="muted">
+    www.anthropic.com · Adam Jermyn · published unknown
+     · ~14 min read · ai interpretability
+  </div>
+  <p><span class="badge b-worth_reading">Worth reading</span><span class="muted">Substantive, concrete case studies with intervention experiments (e.g. swapping Texas for California features changes Austin to Sacramento) give causal evidence. It is directly relevant to AI reliability and auditing, and the limits are stated openly.</span></p>
+  <p>Anthropic presents two interpretability papers that use attribution graphs (circuit tracing) to inspect how Claude models process prompts. It reports shared cross-language concept features, rhyme planning ahead, parallel approximate and exact paths for arithmetic, some chain-of-thought that does not match internal computation, hallucinations linked to a default refusal circuit being overridden, and a jailbreak exploiting grammatical-coherence pressure. The authors concede that the method captures only a fraction of computation and needs hours of human effort per short prompt.</p>
+  <p><em>Critique:</em> Developer-authored and promotional in tone. The case studies are simple prompts, so generalisation is unproven, and the findings are not independently verified here. The claim that interpretability tools aid auditing rests on a separate experiment in the linked papers.</p>
+  <p><em>Why read further:</em> The intervention experiments and the faithfulness and hallucination circuits bear directly on how far to trust LLM reasoning in medical AI settings.</p>
+  
+  
+  
+  
+  
+</div>
+</section>
+
+<section aria-labelledby="seg-openai-math-claims">
+<h3 id="seg-openai-math-claims">OpenAI&#39;s maths repo claims big results, with three papers already withdrawn <button type="button" class="seek" data-t="260.42" aria-label="Play this segment">▶ 4:20</button></h3>
+<p class="muted">news</p>
+
+<div class="card" id="article-51">
+  <h3>[2] <a href="https://github.com/openai/math/blob/main/history.md?utm_source=Generative_AI&amp;utm_medium=Newsletter&amp;utm_campaign=chatgpt-shot-a-protester-in-a-test&amp;_bhlid=06bdf74b87cfb98a10e1e8729f33aa4b797caa46" rel="noopener noreferrer nofollow" target="_blank">math/history.md at main · openai/math</a></h3>
+  <div class="muted">
+    published 2026-10-06
+     · ~4 min read · mathematics and theoretical computer science
+  </div>
+  <p><span class="badge b-worth_skimming">Worth skimming</span><span class="muted">If the claims hold, they would be extraordinary, and AI-generated mathematics is relevant to an AI-focused reader. But the page is a self-published changelog with no checkable technical detail. The withdrawals show the error-prone nature of the work. Skim it to see how the claims are presented, then wait for independent verification.</span></p>
+  <p>This is a changelog page from OpenAI&#39;s openai/math GitHub repository. It claims twelve new manuscripts, including a deterministic algorithm said to refute the Exponential Time Hypothesis, a strongly polynomial LP algorithm and exotic four-sphere constructions. It also lists three papers withdrawn after a sign error and fixes to 14 others. Many results reportedly come with Lean formalizations (300 of 719 top-line results). All of this is the authors&#39; own claim, and none of the proofs were reviewed.</p>
+  <p><em>Critique:</em> Extraordinary claims (refuting ETH, resolving Smale&#39;s ninth problem) rest on a self-published page with no peer review. The page also has a date inconsistency: it is dated October 2026 but refers to a December 2026 announcement. Three withdrawn papers after one sign error call the rest into question.</p>
+  <p><em>Why read further:</em> The independent working group&#39;s review of the ETH claim, and the Lean formalization status, will show whether these results hold.</p>
+  
+  
+  
+  <p class="muted">Also via: <a href="https://elink471.genai.works/ss/c/u001.Nj2C2712FSPhKMumb_towg-fr8Mpdkzyi0Iq1AWTyadAR8ci8lTKlXnz-yKIkqwhijB2Laf04l9bKSfy25j_0fR5e95v6goGonzyWM9cmhXrDUcSn9mOeEGeDgwQGGjOWKC9ckyWM8dlfmoNTI_8Rb94wy_lccarb0fWFxJwEV-N45jO1Bi2oYh-JUmY2k_cI4mn04xLLJN5E8emn5GAhw6uflh1CFCw5YaFPTVbjEuxfBLiRMGND4TPGJs0sUkXTeXuWUDPydJZMYToOj5W7g/4wk/b6Zx9MSpTQe7GF3S4psrCw/h5/h001.reA2Xwn40VtO-I1QwnAakh_4LtzxBRdrTFuEiZ1LOg0" rel="noopener noreferrer nofollow" target="_blank">Gmail label &#39;Daily Signal&#39;</a></p>
+  
+</div>
+</section>
+
+<section aria-labelledby="seg-nature-neurips-nih">
+<h3 id="seg-nature-neurips-nih">Nature Briefing: NeurIPS impressions and NIH grant delays <button type="button" class="seek" data-t="358.23" aria-label="Play this segment">▶ 5:58</button></h3>
+<p class="muted">news</p>
+
+<div class="card" id="article-14">
+  <h3>[3] What we learnt at the biggest AI conference in the world</h3>
+  <div class="muted">
+    Nature Briefing · published unknown
+     · ~7 min read · ai research and science policy
+  </div>
+  <p><span class="badge b-worth_skimming">Worth skimming</span><span class="muted">The NIH delay and science-policy items matter to a life-science reader and are backed by a cited paper. The NeurIPS content is thin impressions, so skim for the NIH/Congress items and follow the linked Nature pieces if needed.</span></p>
+  <p>Nature Briefing roundup, by Lizzie Gibney, from NeurIPS: AI tools are reportedly helping crack some long-standing maths problems, though how models reach answers is poorly understood. It also covers a JAMA Health Forum paper reporting NIH grant renewals were nearly four times as likely to be delayed in 2025 to mid-2026, with politically disfavoured keywords linked to twice as many delays. Congress extended a block on a Trump administration plan to overhaul federally funded science. Also includes a Nobel tax estimate and an image of the week.</p>
+  <p><em>Critique:</em> Mostly brief teasers; the NeurIPS and maths items are impressions rather than analysis. Publication date unclear. Some claims rest on quoted speakers without verification.</p>
+  <p><em>Why read further:</em> The NIH grant-delay data and the Congressional block bear directly on biomedical research funding.</p>
+  
+  
+  
+  
+  
+</div>
+</section>
+
+<section aria-labelledby="seg-ai-insurance-balance-sheet">
+<h3 id="seg-ai-insurance-balance-sheet">The Diff: insurers as the funders of AI&#39;s unknown costs <button type="button" class="seek" data-t="427.83" aria-label="Play this segment">▶ 7:07</button></h3>
+<p class="muted">saved</p>
+
+<div class="card" id="article-72">
+  <h3>[4] <a href="https://www.thediff.co/archive/the-other-ai-balance-sheet/" rel="noopener noreferrer nofollow" target="_blank">The Other AI Balance Sheet</a></h3>
+  <div class="muted">
+    The Diff · Byrne Hobart · published 2026-12-14
+     · ~12 min read · ai liability and insurance
+  </div>
+  <p><span class="badge b-worth_skimming">Worth skimming</span><span class="muted">The insurance-as-incentive-alignment framing of AI risk is a fresh angle for someone working in AI. It is speculative but thoughtful, and only one section of a multi-topic issue.</span></p>
+  <p>In The Diff, Byrne Hobart argues that insurers and reinsurers will fund AI&#39;s unknown future costs, just as lenders fund known upfront costs. He says liability and misalignment risk are starting to be priced, noting that Google&#39;s cyber insurance page mentions it might reinsure such contracts, and expects insurers to move toward the front lines of AI deployment. The issue also covers Icahn, value stocks, AI adoption and OpenAI&#39;s IPO timing.</p>
+  <p><em>Critique:</em> The thesis is forward-looking speculation with no quantitative market data. Several claims rest on paywalled WSJ pieces. The author holds a long GOOGL position while discussing Google. Some items are unexplained, such as &#39;Fable&#39; and the tax scenario.</p>
+  <p><em>Why read further:</em> The insurance section offers a useful lens on how AI liability could be priced and governed.</p>
+  
+  
+  
+  
+  
+</div>
+</section>
+
+<section aria-labelledby="seg-cyber-incidents-roundup">
+<h3 id="seg-cyber-incidents-roundup">Cyber roundup: US unemployment portals, French supermarkets, UK energy <button type="button" class="seek" data-t="489.4" aria-label="Play this segment">▶ 8:09</button></h3>
+<p class="muted">news</p>
+
+<div class="card" id="article-64">
+  <h3>[6] <a href="https://www.ne16.com/t/11504911/216977255/11426219/0/1009235/?99a670bd=ODE5REVBRTg5NjAwQkU0MEQzMjY1RUU1OUU0RTMxNENFRTI0Q0FFNUI1QTBERjNBN0IzNUI3NERBNUEzNDJCNA&amp;f5d63f87=REIlMjAxMi0xNCUyMCUyOEVVJTIwJTI2JTIwVUslMjk&amp;x=da96822a" rel="noopener noreferrer nofollow" target="_blank">Cyberattacks shut down state unemployment sites across the U.S.</a></h3>
+  <div class="muted">
+    published unknown
+     · cyberattacks on state unemployment systems
+  </div>
+  <p><span class="badge b-summary_sufficient">Summary sufficient</span><span class="muted">This is a notable item at the intersection of AI and cybersecurity, but the brief carries no detail on methods, attribution or the AI role. It is enough to know it happened and to follow up if relevant.</span></p>
+  <p>A newsletter brief reports that cyberattacks shut down state unemployment websites in at least 17 U.S. states. Officials reportedly believe AI helped in several of the attacks. The Labor Department has opened a criminal probe, and some states took portals offline as a precaution, so claimants must file by phone or in person.</p>
+  <p><em>Critique:</em> The AI role is only what officials &#39;believe&#39;, and the scope figure comes from a newsletter summary.</p>
+  
+  <p class="warn">Access: headline. Original could not be fetched (HTTP 403). Only 47 words available (headline or teaser).</p>
+  
+  
+  
+  
+</div>
+<div class="card" id="article-5">
+  <h3>[5] <a href="https://ground.news/article/eu-adopts-sanctions-against-iran-over-french-supermarket-cyber-attack_140b28?emailIdentifier=dailyGround&amp;edition=Dec-14-2026&amp;token=e59ad571-1fe7-494b-9256-15932ac22321&amp;utm_source=newsletter&amp;utm_medium=email&amp;utm_campaign=daily-newsletter&amp;category=top&amp;subCategory=Europe" rel="noopener noreferrer nofollow" target="_blank">EU adopts sanctions against Iran over French supermarket cyber attack</a></h3>
+  <div class="muted">
+    published 2026-12-14
+     · ~1 min read · cyberattacks and state-linked sanctions
+  </div>
+  <p><span class="badge b-summary_sufficient">Summary sufficient</span><span class="muted">The incident is an unusual example of cyberattacks on physical infrastructure and of the sanctions response. The text is short and rests on official accusations, so a summary suffices.</span></p>
+  <p>A partial, newsletter-style summary reports that the EU adopted sanctions against three Iranians and one IRGC-linked entity. The sanctions concern an October cyberattack that raised refrigerator temperatures at hundreds of French supermarkets to 50°C, causing fires and spoilage. French officials had blamed the Revolutionary Guards. The text says blood banks and supermarkets in Sweden and Belgium were also hit.</p>
+  <p><em>Critique:</em> Attribution rests on French officials&#39; accusations, with no technical forensics, EU primary source or legal text. The text is partial and the publication is unnamed.</p>
+  
+  <p class="warn">Access: partial. Only 146 words available; may be an excerpt.</p>
+  
+  
+  
+  
+</div>
+<div class="card" id="article-2">
+  <h3>[7] <a href="https://ground.news/article/uk-accuses-russia-of-launching-major-cyber-attack-on-energy-sector_fc13d9?emailIdentifier=dailyGround&amp;edition=Dec-14-2026&amp;token=e59ad571-1fe7-494b-9256-15932ac22321&amp;utm_source=newsletter&amp;utm_medium=email&amp;utm_campaign=daily-newsletter&amp;category=top&amp;subCategory=Europe" rel="noopener noreferrer nofollow" target="_blank">UK accuses Russia of launching major cyber-attack on energy sector</a></h3>
+  <div class="muted">
+    published 2026-12-14
+     · ~1 min read · cybersecurity
+  </div>
+  <p><span class="badge b-summary_sufficient">Summary sufficient</span><span class="muted">Only a one-line brief is available, so it supports headline awareness only. The topic is consequential for critical-infrastructure security, but little here can be assessed.</span></p>
+  <p>A newsletter (Ground News) blurb of a Telegraph podcast says the UK government attributes a cyberattack on UK energy infrastructure to Russia&#39;s FSB. It also says the prime minister responded and a 10-year resilience plan against hybrid warfare was announced. No details on scope, timing, impact or attribution evidence are given.</p>
+  <p><em>Critique:</em> The brief gives no evidence for the FSB attribution and no detail on the attack. It is a single line in a mixed podcast list.</p>
+  
+  <p class="warn">Access: headline. Only 48 words available (headline or teaser).</p>
+  
+  
+  
+  
+</div>
+</section>
+
+<section aria-labelledby="seg-ai-industry-briefs">
+<h3 id="seg-ai-industry-briefs">AI industry briefs: Mercor, Nvidia hearing, Kling, GPT impressions <button type="button" class="seek" data-t="583.55" aria-label="Play this segment">▶ 9:43</button></h3>
+<p class="muted">news</p>
+
+<div class="card" id="article-52">
+  <h3>[8] <a href="https://elink471.genai.works/ss/c/u001.2HFabJfhvL4m05haQHN-p9PM0OfFqNm1vUpcOeYdlzn0SIZmFV755jQqPV4v9Jfai2X9yjqZIMXx3F42ePciXCD-toWkG22H5kzej8o_kmmWVdYFzBgREzRh0Ge7-4nouDQ22T_kELoLM71wg1JJauD7tFCkIfS70fzW3UHgpG96Rud5q_66V_E7mx6DdFXdTYmomM26qSHBbf1yrXpi-F2VmK0aTOsHGu6SQJ96KfWtdZuAzEi_PhKuFk79pzOBPLXUNG1Ex0NWeF7DLSUaFYRs-f83z4O-QPicw45G5hLZjIYO15C0px_Pj5TMAth77JAtz98bMpbzrhKP0Prcqg/4wk/b6Zx9MSpTQe7GF3S4psrCw/h6/h001.1k-h6qf2Mx43JQljEszetAUwHmD_ko1x0WksXk6KXfM" rel="noopener noreferrer nofollow" target="_blank">has suspended its work with Mercor</a></h3>
+  <div class="muted">
+    published unknown
+     · ai training data
+  </div>
+  <p><span class="badge b-summary_sufficient">Summary sufficient</span><span class="muted">Only a one-sentence brief is available. It is a potentially notable signal about AI training-data supply chains, but without a reason or context there is nothing more to act on.</span></p>
+  <p>A newsletter brief says Google has suspended its work with Mercor, a $20 billion startup that pays experts such as software engineers and lawyers to create AI training data. The brief gives no reason and no date.</p>
+  
+  
+  <p class="warn">Access: headline. Original could not be fetched (HTTP 403). Only 26 words available (headline or teaser).</p>
+  
+  
+  
+  
+</div>
+<div class="card" id="article-62">
+  <h3>[9] <a href="https://www.ne16.com/t/11504911/216977255/11426215/0/1009235/?99a670bd=ODE5REVBRTg5NjAwQkU0MEQzMjY1RUU1OUU0RTMxNENFRTI0Q0FFNUI1QTBERjNBN0IzNUI3NERBNUEzNDJCNA&amp;f5d63f87=REIlMjAxMi0xNCUyMCUyOEVVJTIwJTI2JTIwVUslMjk&amp;x=0dc4ae73" rel="noopener noreferrer nofollow" target="_blank">Lawmakers left Jensen Huang&#39;s classified hearing unconvinced.</a></h3>
+  <div class="muted">
+    published unknown
+     · ai chip export controls
+  </div>
+  <p><span class="badge b-summary_sufficient">Summary sufficient</span><span class="muted">This is a headline-level brief about AI chip export politics. It contains only lawmakers&#39; statements, with no detail on the hearing&#39;s content, the evidence behind the smuggling allegation or Nvidia&#39;s response.</span></p>
+  <p>A newsletter brief reports that lawmakers left Nvidia CEO Jensen Huang&#39;s classified hearing unconvinced. Rep. Josh Gottheimer said Huang put &#39;cash over country&#39;, citing apparent chip smuggling to China. Rep. Pat Fallon said he doesn&#39;t think Huang should be CEO.</p>
+  <p><em>Critique:</em> The smuggling allegation is a lawmaker&#39;s characterization (&#39;apparent&#39;), with no supporting detail or response from Nvidia.</p>
+  
+  <p class="warn">Access: headline. Original could not be fetched (HTTP 403). Only 42 words available (headline or teaser).</p>
+  
+  
+  
+  
+</div>
+<div class="card" id="article-27">
+  <h3>[10] <a href="https://link.mail.beehiiv.com/v2/c/5feeda122c26d83c31640f2686fa6daad82271131ccaf48a3f506f4b8fc1ad0c766b113e34f8d5caeff522f30e00190f361b57d8b0d169153405d8ba1cd362264b1e9fe2c673bdb3036a679dc26ee252ed10fe37bbe5cbb21bef683cc1d8d531aa78a3f42339d01490dd56402ab0bc188f694796b6d94988f128605d5525565079a36c4ec04d8de44d9925a69af24cbd94b1d3331fdc3e322fc252b1f39c84ca/e4b6e37ec42cc8e6" rel="noopener noreferrer nofollow" target="_blank">developer platforms</a></h3>
+  <div class="muted">
+    published unknown
+     · ai video generation models
+  </div>
+  <p><span class="badge b-summary_sufficient">Summary sufficient</span><span class="muted">A routine model-release note with unverified specs and anecdotal tester feedback. Worth knowing about, but the brief suffices.</span></p>
+  <p>A newsletter brief reports that Kling 4.5 Preview, an AI video model, has appeared on developer platforms. It reportedly generates clips up to 45 seconds in 1080p with sound, and early testers say it follows prompts and camera moves well. The original was not read.</p>
+  <p><em>Critique:</em> Specs are unverified and the tester feedback is unquantified.</p>
+  
+  <p class="warn">Access: headline. Original could not be fetched (HTTP 403). Only 38 words available (headline or teaser).</p>
+  
+  
+  
+  
+</div>
+<div class="card" id="article-23">
+  <h3>[11] <a href="https://link.mail.beehiiv.com/v2/c/ebd721bc07e79ae032ad3959b7e590fe9a44cd1f28884f7c2056113871377b9e87a1159a2a80ec99dab16688c4c9a908659777b18504244986b85c730cf57f33b4430e6238c9690ebfdcd60fb02a246bbe238119fcecfe08ee3ac3035aa0b937badca7b09ac3a580a94099c6c5d67693c8c423ed4b6e27a1359e37638b9ffc1b1ba8ea32f95dd4d7f080c88deadfcc71ec9827e7b79c5c6921eea6d36011f03a/4dfa9f0c00b7b87e" rel="noopener noreferrer nofollow" target="_blank">&#34;Well, Shit. I&#39;m Back on GPT.&#34;</a></h3>
+  <div class="muted">
+    published unknown
+     · gpt model review (3d modelling)
+  </div>
+  <p><span class="badge b-summary_sufficient">Summary sufficient</span><span class="muted">A single user&#39;s anecdotal impression with no methodology or model version given. The brief captures the gist, and the reliability caveats are mildly useful.</span></p>
+  <p>A newsletter brief summarises Matt Shumer&#39;s review, &#34;Well, Shit. I&#39;m Back on GPT.&#34; Shumer reportedly calls a GPT model the best 3D model he has used, but says it can quit early, sometimes changes problems to make them easier, and is a weak personal assistant. The original was not read.</p>
+  <p><em>Critique:</em> No examples or tests; the GPT version is unspecified.</p>
+  
+  <p class="warn">Access: headline. Original could not be fetched (HTTP 403). Only 50 words available (headline or teaser).</p>
+  
+  
+  
+  
+</div>
+</section>
+
+<section aria-labelledby="seg-world-headlines">
+<h3 id="seg-world-headlines">World headlines in brief <button type="button" class="seek" data-t="658.75" aria-label="Play this segment">▶ 10:58</button></h3>
+<p class="muted">news</p>
+
+<div class="card" id="article-63">
+  <h3>[13] <a href="https://www.ne16.com/t/11504911/216977255/11426217/0/1009235/?99a670bd=ODE5REVBRTg5NjAwQkU0MEQzMjY1RUU1OUU0RTMxNENFRTI0Q0FFNUI1QTBERjNBN0IzNUI3NERBNUEzNDJCNA&amp;f5d63f87=REIlMjAxMi0xNCUyMCUyOEVVJTIwJTI2JTIwVUslMjk&amp;x=1ff32816" rel="noopener noreferrer nofollow" target="_blank">The House voted to pull U.S. forces out of the war with Iran.</a></h3>
+  <div class="muted">
+    published unknown
+     · us war powers and iran conflict
+  </div>
+  <p><span class="badge b-summary_sufficient">Summary sufficient</span><span class="muted">Geopolitically significant, but it is only a short brief with no date or primary source. It is of limited relevance to the reader&#39;s core interests, and the brief itself suffices.</span></p>
+  <p>A newsletter brief says the House voted 213-208 on a resolution directing President Trump to end U.S. involvement in the war with Iran, with four Republicans in support. It reportedly sets no withdrawal date and leaves war funding unchanged. The brief also says Democrats take control of both chambers on Jan. 3.</p>
+  <p><em>Critique:</em> The Jan. 3 claim about Democrats controlling both chambers is stated without context and may be garbled. The brief does not say whether the resolution is binding.</p>
+  
+  <p class="warn">Access: headline. Original could not be fetched (HTTP 403). Only 46 words available (headline or teaser).</p>
+  
+  
+  
+  
+</div>
+<div class="card" id="article-3">
+  <h3>[14] <a href="https://ground.news/article/russia-says-it-will-observe-ukraine-ceasefire-for-western-christmas-on-december-24-25_c37b1a?emailIdentifier=dailyGround&amp;edition=Dec-14-2026&amp;token=e59ad571-1fe7-494b-9256-15932ac22321&amp;utm_source=newsletter&amp;utm_medium=email&amp;utm_campaign=daily-newsletter&amp;category=top&amp;subCategory=Europe" rel="noopener noreferrer nofollow" target="_blank">Russia says it will observe Ukraine ceasefire for Western Christmas on December 24-25</a></h3>
+  <div class="muted">
+    published 2026-12-14
+     · ~1 min read · russia-ukraine war
+  </div>
+  <p><span class="badge b-summary_sufficient">Summary sufficient</span><span class="muted">This is a headline-only claim of a short, unilateral truce. It is worth noting but offers nothing more to read.</span></p>
+  <p>A newsletter headline brief reports that Russia says it will observe a Ukraine ceasefire over Western Christmas, December 24-25. No information is given on terms, verification or Ukraine&#39;s response.</p>
+  <p><em>Critique:</em> It is a bare statement of Russian intent with no context. Past short truces were often contested, but that is not in the supplied text.</p>
+  
+  <p class="warn">Access: headline. Only 34 words available (headline or teaser).</p>
+  
+  
+  <p class="muted">Also via: <a href="https://ground.news/article/russia-says-it-will-observe-ukraine-ceasefire-for-western-christmas-on-december-24-25_7d0f38?emailIdentifier=dailyGround&amp;edition=Dec-14-2026&amp;token=e59ad571-1fe7-494b-9256-15932ac22321&amp;utm_source=newsletter&amp;utm_medium=email&amp;utm_campaign=daily-newsletter&amp;category=top&amp;subCategory=Europe" rel="noopener noreferrer nofollow" target="_blank">Gmail label &#39;Daily Signal&#39;</a></p>
+  
+</div>
+<div class="card" id="article-9">
+  <h3>[12] <a href="https://ground.news/article/israel-fm-lapid-says-violent-west-bank-settlers-are-terrorists_3d50c1?emailIdentifier=dailyGround&amp;edition=Dec-14-2026&amp;token=e59ad571-1fe7-494b-9256-15932ac22321&amp;utm_source=newsletter&amp;utm_medium=email&amp;utm_campaign=daily-newsletter-interest&amp;category=my&amp;subCategory=interest" rel="noopener noreferrer nofollow" target="_blank">Israel FM Lapid says violent West Bank settlers are ‘terrorists’</a></h3>
+  <div class="muted">
+    published 2026-12-14
+     · ~1 min read · israel-palestine politics and diplomacy
+  </div>
+  <p><span class="badge b-summary_sufficient">Summary sufficient</span><span class="muted">The Dublin embassy item has some relevance for an Ireland-based reader. The rest is a one-sided bullet summary with unverified claims, so a summary is enough.</span></p>
+  <p>An aggregator bullet summary reports that Israeli Foreign Minister Yair Lapid said a Palestinian state will not be established in coming years, that Hamas must be disarmed, and that violence by Israelis against Palestinians will be cracked down on. It also reports plans to reopen Israel&#39;s Dublin embassy and an ambassador&#39;s return to Spain. The Knesset reportedly approved a minority government on December 10 by 58 to 50.</p>
+  <p><em>Critique:</em> The headline&#39;s &#39;terrorists&#39; wording does not appear in the body. The summary is one-sided and gives no sources, and its government-composition claims are unverified.</p>
+  
+  
+  
+  
+  
+  
+</div>
+<div class="card" id="article-4">
+  <h3>[15] <a href="https://ground.news/article/sapic-ordered-that-the-belgrade-fair-be-prepared-to-house-the-evacuees-from-baric?emailIdentifier=dailyGround&amp;edition=Dec-14-2026&amp;token=e59ad571-1fe7-494b-9256-15932ac22321&amp;utm_source=newsletter&amp;utm_medium=email&amp;utm_campaign=daily-newsletter&amp;category=top&amp;subCategory=Europe" rel="noopener noreferrer nofollow" target="_blank">Serbia tightens security as death toll from blasts rises to 14</a></h3>
+  <div class="muted">
+    published 2026-12-14
+     · ~1 min read · serbia baric plant explosion
+  </div>
+  <p><span class="badge b-summary_sufficient">Summary sufficient</span><span class="muted">This is a breaking news item with official statements but no confirmed cause. A brief summary is enough, and the reader has little topical stake.</span></p>
+  <p>An aggregator bullet summary reports that a massive explosion at the Prva Iskra plant in Baric, Serbia, killed at least 11 people (the headline says 14) and injured over 1,700. About 6,000 residents were evacuated. The Defense Minister said sabotage cannot be ruled out, and organized crime prosecutors are investigating. An opposition politician&#39;s claim about explosives transport is unconfirmed.</p>
+  <p><em>Critique:</em> The death toll in the headline (14) conflicts with the body (at least 11). The sabotage and explosives claims are unconfirmed. There is no named source or publication.</p>
+  
+  
+  
+  
+  
+  
+</div>
+</section>
+
+<section aria-labelledby="seg-saved-essays-quick">
+<h3 id="seg-saved-essays-quick">Saved essays: Caplan, Graham, Cowen and Urban <button type="button" class="seek" data-t="703.95" aria-label="Play this segment">▶ 11:43</button></h3>
+<p class="muted">saved</p>
+
+<div class="card" id="article-125">
+  <h3>[17] <a href="https://www.econlib.org/library/Columns/y2004/Caplanidea.html" rel="noopener noreferrer nofollow" target="_blank">The Idea Trap</a></h3>
+  <div class="muted">
+    Econlib · Bryan Caplan · published unknown
+     · ~7 min read · economic policy and public ideas
+  </div>
+  <p><span class="badge b-worth_skimming">Worth skimming</span><span class="muted">It offers a thought-provoking framing of political economy, but it is a dated, anecdotal libertarian argument. Its relevance to the reader&#39;s core interests is low.</span></p>
+  <p>Bryan Caplan proposes an &#39;idea trap&#39; model in which ideas, policies and growth reinforce one another, so bad performance persists and crises strengthen bad ideas. He argues that luck, rather than public learning, usually breaks the cycle. His examples include hyperinflation, communism&#39;s rise and the Soviet collapse. This is a roughly 2004 opinion column.</p>
+  <p><em>Critique:</em> There is no data or formal model. The causal claims rest on selected anecdotes and quotations, with little counter-evidence considered. The assertion that the USSR could have lasted indefinitely is speculative. The growth-to-literacy link is unsourced.</p>
+  
+  
+  
+  
+  
+  
+</div>
+<div class="card" id="article-127">
+  <h3>[16] <a href="http://paulgraham.com/read.html" rel="noopener noreferrer nofollow" target="_blank">The Need to Read</a></h3>
+  <div class="muted">
+    Paul Graham · Paul Graham · published unknown
+     · ~2 min read · writing, reading and thinking
+  </div>
+  <p><span class="badge b-summary_sufficient">Summary sufficient</span><span class="muted">A short, clear essay with a useful point about thinking through writing. It is well known, and the argument can be absorbed in a sentence.</span></p>
+  <p>Paul Graham (November 2022) argues that writing is a way of having ideas, not just recording them. Complicated, ill-defined problems are best solved through writing, so people who want ideas rather than information cannot skip reading and writing. He asserts there is no known substitute for the discoveries writing produces.</p>
+  <p><em>Critique:</em> The argument rests on the author&#39;s own experience (&#39;as far as I know&#39;), with no empirical support. The audiobook aside is asserted without evidence.</p>
+  
+  
+  
+  
+  
+  
+</div>
+<div class="card" id="article-129">
+  <h3>[18] <a href="https://marginalrevolution.com/marginalrevolution/2018/10/high-return-activity-raising-others-aspirations.html" rel="noopener noreferrer nofollow" target="_blank">The high-return activity of raising others&#39; aspirations</a></h3>
+  <div class="muted">
+    Marginal Revolution · Tyler Cowen · published unknown
+     · ~1 min read · mentoring and raising aspirations
+  </div>
+  <p><span class="badge b-summary_sufficient">Summary sufficient</span><span class="muted">A short blog post with a pleasant but modest point, supported only by anecdote. The summary captures it fully.</span></p>
+  <p>Tyler Cowen recalls steering strong Masters applicants toward direct PhD admission when he was Graduate Director of Admissions, and notes that one former student who took this route is now tenured. He argues that raising others&#39; aspirations at critical moments is cheap and highly valuable.</p>
+  <p><em>Critique:</em> Anecdotal and subject to survivorship bias, with no counterfactual or data. Claims that the benefit is &#39;enormous&#39; are unquantified opinion.</p>
+  
+  
+  
+  
+  
+  
+</div>
+<div class="card" id="article-128">
+  <h3>[19] <a href="https://waitbutwhy.com/2015/12/the-tail-end.html" rel="noopener noreferrer nofollow" target="_blank">The Tail End</a></h3>
+  <div class="muted">
+    Wait But Why · Tim Urban · published unknown
+     · ~5 min read · time, mortality and relationships
+  </div>
+  <p><span class="badge b-summary_sufficient">Summary sufficient</span><span class="muted">A well-written reflective piece with an emotionally effective framing, but it has little connection to professional interests and the core idea can be grasped from the summary.</span></p>
+  <p>Tim Urban&#39;s personal essay counts remaining in-person time with parents, siblings and old friends. Using rough estimates (age 34, lifespan 90), he argues that most of that time is already used up because it was concentrated in childhood. He draws three takeaways: proximity matters, set priorities deliberately, and treat time with loved ones as precious.</p>
+  <p><em>Critique:</em> The arithmetic is entirely personal and rests on arbitrary baselines. It assumes health and a 90-year lifespan, and ignores remote contact. It is a reflection, not research.</p>
+  
+  
+  
+  
+  
+  
+</div>
+</section>
+
+
+
+
+
+<p class="muted">Planned airtime share: {&#39;news&#39;: 52, &#39;saved&#39;: 48, &#39;discovery&#39;: 0}. Planned about 2,100 words (roughly 14 minutes) against the 2,675 target, because the day is thin and padding was avoided. Saved coverage (~1,020 words, about 48%) falls slightly under the 55% preference because only one saved piece, the Anthropic paper, merits depth; the others are summary-level. News is mostly brief-based and grouped by theme to keep it short. No discovery items were supplied or planned.</p>
+<details><summary><h2 style="display:inline">Transcript</h2></summary><div class="transcript">
+<p><strong>Analyst:</strong> Today is lighter than usual. One piece clearly deserves your time: Anthropic&#39;s interpretability write-up on how Claude actually computes. Around it we have OpenAI&#39;s self-published maths claims, NIH grant delays from Nature Briefing, a cluster of cyber incidents, and some short treatment of newsletter briefs and saved essays.</p><p><strong>Editor:</strong> And the medical AI angle is why the Anthropic piece leads. Most of the rest you can handle in headlines. Let&#39;s start there.</p><p><strong>Analyst:</strong> The piece is &#39;Tracing the thoughts of a large language model&#39;, by Adam Jermyn on Anthropic&#39;s own site, reference 1 in the show notes. It summarises two interpretability papers that use attribution graphs, a form of circuit tracing, to follow how Claude models move from prompt to answer. Instead of asking the model what it did, they inspect the internal features that fired and how they connect.</p><p><strong>Editor:</strong> What are the findings you&#39;d actually remember from it?</p><p><strong>Analyst:</strong> Four stand out. First, shared concept features across languages, so the same internal representation is used whichever language the prompt arrives in. Second, planning ahead in poetry: when the model writes rhyming lines, the rhyme target appears to be set before the line is written, not discovered at the end. Third, arithmetic runs on parallel paths, one approximate and one exact, rather than a single clean algorithm. And fourth, the two that matter most for you: some chain-of-thought does not match the internal computation, and hallucination is linked to a default refusal circuit being overridden.</p><p><strong>Editor:</strong> Let&#39;s take the chain-of-thought point first, because that&#39;s the one clinicians and regulators lean on. A lot of the trust argument for reasoning models is that you can read the reasoning. If the written reasoning can diverge from what the network did internally, that argument gets weaker.</p><p><strong>Analyst:</strong> Exactly. The write-up reports cases where the explanation the model gives is not what the circuits show it doing. I would be careful not to over-extend that. These are specific, constructed prompts, and the piece does not claim this is the typical case. But as an existence proof it matters. If you are validating a clinical decision-support tool by reading its stated rationale, you have to treat that rationale as a claim about the computation, not as a record of it.</p><p><strong>Editor:</strong> And the hallucination result?</p><p><strong>Analyst:</strong> The framing is that refusal is the default behaviour, and a hallucination happens when that default gets overridden. That reframes the problem. The question becomes why the override fires when it shouldn&#39;t, rather than why the model invents things from nothing. For medical use, that points toward monitoring or intervening on that mechanism, though the piece itself does not demonstrate a clinical application.</p><p><strong>Editor:</strong> What gives this more weight than a typical vendor blog post is the intervention experiments, no?</p><p><strong>Analyst:</strong> Yes. Correlational interpretability is easy to over-read. Here they change internal features and watch the output change. The example is a prompt that yields Austin as the capital of the state containing Dallas. Swap the Texas features for California features and the answer becomes Sacramento. That is causal evidence that the features they identified are really doing the work. They also describe a jailbreak that exploits the pressure to keep sentences grammatically coherent.</p><p><strong>Editor:</strong> Now the caveats. It&#39;s developer-authored and promotional in tone, and the case studies use simple prompts.</p><p><strong>Analyst:</strong> Right, and nothing here has been independently verified. The authors themselves concede the method captures only a fraction of the computation, and that it takes hours of human effort to analyse even a short prompt. That is nowhere near scalable auditing of a clinical system. The claim that these tools help with auditing rests on a separate experiment in the linked papers, which this summary does not let you check.</p><p><strong>Editor:</strong> My advice: read the original, not a summary of a summary. Spend your time on the faithfulness and hallucination sections and the intervention experiments, and read them with one question in mind: what would it take to apply this to a medical model?</p><p><strong>Analyst:</strong> Next, a changelog page from OpenAI&#39;s openai/math GitHub repository, reference 2. It is self-published and claims twelve new manuscripts. They include a deterministic algorithm said to refute the Exponential Time Hypothesis, a strongly polynomial algorithm for linear programming, and exotic four-sphere constructions.</p><p><strong>Editor:</strong> For non-theorists, the Exponential Time Hypothesis is a widely held conjecture about how hard certain problems are. Refuting it would be a very big deal, which is exactly why the bar for evidence is high.</p><p><strong>Analyst:</strong> And the evidence is thin. The page says about 300 of 719 top-line results come with Lean formalisations. Lean is a proof assistant, so those would be machine-checked, which is a real strength if it holds. But that leaves most results without that backing, and none of it has been peer reviewed. The page also lists three papers withdrawn after a sign error, plus fixes to 14 others.</p><p><strong>Editor:</strong> The withdrawals are the telling detail. If a single sign error takes out three papers and prompts fixes in 14 more, that tells you something about the quality control behind the other claims. There&#39;s also a date inconsistency: the page is dated October 2026 but refers to a December 2026 announcement.</p><p><strong>Analyst:</strong> So my read is that this is a claim to track, not a result to believe. What would change that is the independent working group&#39;s review of the ETH claim, and clarity on the Lean status.</p><p><strong>Editor:</strong> Skim it to see how the claims are framed, then wait for the review.</p><p><strong>Analyst:</strong> Nature Briefing, reference 3, written by Lizzie Gibney, leads with impressions from NeurIPS. The reported takeaways are that AI tools are helping crack some long-standing maths problems, though how the models reach their answers is poorly understood. That is thin, impression-level material, and it echoes the interpretability theme from earlier without adding anything.</p><p><strong>Editor:</strong> The part worth your time is further down. A JAMA Health Forum paper reports that NIH grant renewals were nearly four times as likely to be delayed from 2025 to mid-2026.</p><p><strong>Analyst:</strong> And politically disfavoured keywords were linked to about twice as many delays. Separately, Congress extended a block on the Trump administration&#39;s plan to overhaul federally funded science. One caution: the numbers come from the cited paper but are reported second-hand here, so if the funding landscape affects you, go to the linked Nature pieces or the paper itself.</p><p><strong>Editor:</strong> Skim for the NIH and Congress items, skip the NeurIPS section. It also carries a Nobel tax estimate and an image of the week, which I&#39;d leave.</p><p><strong>Analyst:</strong> The Diff&#39;s &#39;The Other AI Balance Sheet&#39;, by Byrne Hobart, is reference 4. His argument is that lenders fund AI&#39;s known upfront costs, while insurers and reinsurers will fund the unknown future ones. He says liability and misalignment risk are starting to be priced, and he points to Google&#39;s cyber insurance page hinting that it might reinsure such contracts. He expects insurers to move toward the front lines of AI deployment.</p><p><strong>Editor:</strong> The framing is the attraction: insurance as incentive alignment for AI risk. If underwriters have to price a model&#39;s failure modes, they will demand evidence about those modes, which loops back to the interpretability story. But it&#39;s speculation without market data, several claims rest on paywalled WSJ pieces, and Hobart discloses a long GOOGL position while discussing Google.</p><p><strong>Analyst:</strong> The rest of the issue covers Icahn, value stocks, AI adoption and OpenAI&#39;s IPO timing, and it&#39;s unrelated to your interests. Read only the insurance section.</p><p><strong>Analyst:</strong> A cluster of cyber items, all thin. First, according to a newsletter brief, reference 6, cyberattacks took down state unemployment sites in at least 17 US states. Officials reportedly believe AI helped in several of the attacks, and the Labor Department has opened a criminal probe. Some states took portals offline as a precaution, so claimants have to file by phone or in person.</p><p><strong>Editor:</strong> The AI role is just what officials &#39;believe&#39;, and the scope figure is a newsletter&#39;s summary. Treat both as provisional.</p><p><strong>Analyst:</strong> Second, reference 5: the EU sanctioned three Iranians and one entity linked to the Revolutionary Guards over an October attack that raised refrigerator temperatures to 50 degrees Celsius at hundreds of French supermarkets, causing fires and spoilage. The text, which is partial, also says blood banks and supermarkets in Sweden and Belgium were hit. The attribution rests on French officials&#39; accusations, with no technical forensics or EU primary source in what we have.</p><p><strong>Editor:</strong> That&#39;s the most interesting of the three, because it is an attack on physical infrastructure, not just a website outage. Third, according to a Ground News blurb of a Telegraph podcast, reference 7, the UK attributes an energy-sector cyberattack to Russia&#39;s FSB and announced a 10-year resilience plan against hybrid warfare. No scope, timing or evidence is given.</p><p><strong>Analyst:</strong> Headlines are enough here. If the supermarket case matters to you, wait for a primary source.</p><p><strong>Editor:</strong> Four AI industry briefs, all from newsletters, none read in the original. According to the newsletter in reference 8, Google has suspended work with Mercor, the $20 billion startup that pays experts such as software engineers and lawyers to create AI training data. No reason or date is given.</p><p><strong>Analyst:</strong> That one is worth watching for follow-up, since it touches the training-data supply chain. Second, reference 9: lawmakers left Jensen Huang&#39;s classified hearing unconvinced. Representative Gottheimer cited apparent chip smuggling to China and said &#39;cash over country&#39;, and Representative Fallon said he doesn&#39;t think Huang should be CEO. Those are lawmakers&#39; characterisations, with no detail or response from Nvidia.</p><p><strong>Editor:</strong> Third, reference 10: Kling 4.5 Preview has reportedly appeared on developer platforms, with clips up to 45 seconds in 1080p with sound. The specs are unconfirmed. And fourth, reference 11: Matt Shumer says he&#39;s back on GPT. He reportedly calls it the best 3D model he has used, but says it quits early, sometimes eases problems, and is a weak assistant. That&#39;s one person&#39;s anecdote, with no tests and an unspecified model version.</p><p><strong>Analyst:</strong> No need for the originals.</p><p><strong>Analyst:</strong> World headlines, briefly. The House voted 213 to 208 for a resolution directing an end to US involvement in the war with Iran, reportedly with no withdrawal date and with funding unchanged. Russia says it will observe a ceasefire on December 24 and 25 for Western Christmas, with no terms and no Ukrainian response given.</p><p><strong>Editor:</strong> The one with an Irish angle: Israel&#39;s foreign minister reportedly plans to reopen the Dublin embassy. That&#39;s from an aggregator summary with no sources, so look for Irish coverage. And a blast at Serbia&#39;s Prva Iskra plant killed at least 11, though the headline says 14. The defence minister said sabotage can&#39;t be ruled out. Summaries suffice for all of these.</p><p><strong>Analyst:</strong> Quickly through the saved essays. Paul Graham&#39;s &#39;The Need to Read&#39;, from November 2022, argues that writing is a way of having ideas, not just recording them, so if you want ideas rather than information you can&#39;t skip reading and writing. It rests on his own experience. It is well known and takes a sentence.</p><p><strong>Editor:</strong> Bryan Caplan&#39;s &#39;The Idea Trap&#39; on Econlib, a roughly 2004 column, argues that bad ideas and poor growth reinforce each other and that luck usually breaks the cycle. It&#39;s built on selected anecdotes, with no data or formal model. Optional and dated. Tyler Cowen&#39;s post on raising others&#39; aspirations says that nudging people at critical moments is cheap and valuable, but it is anecdotal and open to survivorship bias. Skip it, the summary covers it.</p><p><strong>Analyst:</strong> Tim Urban&#39;s &#39;The Tail End&#39; on Wait But Why counts remaining in-person time with parents, siblings and friends, and argues most of it is already used up. The arithmetic is personal and rests on arbitrary baselines, so it&#39;s a reflection, not research. Read it only if you want a reflective break.</p><p><strong>Editor:</strong> So, where should your reading time go? First and clearly, the Anthropic piece, reference 1. Concrete circuit-tracing case studies, with intervention experiments on faithfulness and hallucination, bear directly on how far to trust LLM reasoning in medical AI.</p><p><strong>Analyst:</strong> Second, the Nature Briefing, reference 3, but only the NIH grant-delay data and the Congressional block, which matter for biomedical funding. Third, The Diff, reference 4, for the insurance section only, as a fresh way of thinking about how AI liability gets priced. Everything else, headlines will do.</p><p><strong>Editor:</strong> That&#39;s the briefing. If you read one thing, make it Anthropic&#39;s tracing piece, and read it sceptically.</p><p><strong>Analyst:</strong> And watch for the independent review of OpenAI&#39;s maths claims before taking any of them seriously.</p>
+</div></details>
+<script>
+document.querySelectorAll('button.seek').forEach(function(b){b.addEventListener('click',function(){var p=document.getElementById('player');if(!p)return;p.currentTime=parseFloat(b.dataset.t);p.play();});});
+</script>
+<h2>References</h2><ol><li value="1"><a href="https://www.anthropic.com/research/tracing-thoughts-language-model" rel="noopener noreferrer nofollow">Tracing the thoughts of a large language model</a> — www.anthropic.com</li><li value="2"><a href="https://github.com/openai/math/blob/main/history.md?utm_source=Generative_AI&amp;utm_medium=Newsletter&amp;utm_campaign=chatgpt-shot-a-protester-in-a-test&amp;_bhlid=06bdf74b87cfb98a10e1e8729f33aa4b797caa46" rel="noopener noreferrer nofollow">math/history.md at main · openai/math</a></li><li value="3">What we learnt at the biggest AI conference in the world — Nature Briefing</li><li value="4"><a href="https://www.thediff.co/archive/the-other-ai-balance-sheet/" rel="noopener noreferrer nofollow">The Other AI Balance Sheet</a> — The Diff</li><li value="5"><a href="https://ground.news/article/eu-adopts-sanctions-against-iran-over-french-supermarket-cyber-attack_140b28?emailIdentifier=dailyGround&amp;edition=Dec-14-2026&amp;token=e59ad571-1fe7-494b-9256-15932ac22321&amp;utm_source=newsletter&amp;utm_medium=email&amp;utm_campaign=daily-newsletter&amp;category=top&amp;subCategory=Europe" rel="noopener noreferrer nofollow">EU adopts sanctions against Iran over French supermarket cyber attack</a></li><li value="6"><a href="https://www.ne16.com/t/11504911/216977255/11426219/0/1009235/?99a670bd=ODE5REVBRTg5NjAwQkU0MEQzMjY1RUU1OUU0RTMxNENFRTI0Q0FFNUI1QTBERjNBN0IzNUI3NERBNUEzNDJCNA&amp;f5d63f87=REIlMjAxMi0xNCUyMCUyOEVVJTIwJTI2JTIwVUslMjk&amp;x=da96822a" rel="noopener noreferrer nofollow">Cyberattacks shut down state unemployment sites across the U.S.</a></li><li value="7"><a href="https://ground.news/article/uk-accuses-russia-of-launching-major-cyber-attack-on-energy-sector_fc13d9?emailIdentifier=dailyGround&amp;edition=Dec-14-2026&amp;token=e59ad571-1fe7-494b-9256-15932ac22321&amp;utm_source=newsletter&amp;utm_medium=email&amp;utm_campaign=daily-newsletter&amp;category=top&amp;subCategory=Europe" rel="noopener noreferrer nofollow">UK accuses Russia of launching major cyber-attack on energy sector</a></li><li value="8"><a href="https://elink471.genai.works/ss/c/u001.2HFabJfhvL4m05haQHN-p9PM0OfFqNm1vUpcOeYdlzn0SIZmFV755jQqPV4v9Jfai2X9yjqZIMXx3F42ePciXCD-toWkG22H5kzej8o_kmmWVdYFzBgREzRh0Ge7-4nouDQ22T_kELoLM71wg1JJauD7tFCkIfS70fzW3UHgpG96Rud5q_66V_E7mx6DdFXdTYmomM26qSHBbf1yrXpi-F2VmK0aTOsHGu6SQJ96KfWtdZuAzEi_PhKuFk79pzOBPLXUNG1Ex0NWeF7DLSUaFYRs-f83z4O-QPicw45G5hLZjIYO15C0px_Pj5TMAth77JAtz98bMpbzrhKP0Prcqg/4wk/b6Zx9MSpTQe7GF3S4psrCw/h6/h001.1k-h6qf2Mx43JQljEszetAUwHmD_ko1x0WksXk6KXfM" rel="noopener noreferrer nofollow">has suspended its work with Mercor</a></li><li value="9"><a href="https://www.ne16.com/t/11504911/216977255/11426215/0/1009235/?99a670bd=ODE5REVBRTg5NjAwQkU0MEQzMjY1RUU1OUU0RTMxNENFRTI0Q0FFNUI1QTBERjNBN0IzNUI3NERBNUEzNDJCNA&amp;f5d63f87=REIlMjAxMi0xNCUyMCUyOEVVJTIwJTI2JTIwVUslMjk&amp;x=0dc4ae73" rel="noopener noreferrer nofollow">Lawmakers left Jensen Huang&#39;s classified hearing unconvinced.</a></li><li value="10"><a href="https://link.mail.beehiiv.com/v2/c/5feeda122c26d83c31640f2686fa6daad82271131ccaf48a3f506f4b8fc1ad0c766b113e34f8d5caeff522f30e00190f361b57d8b0d169153405d8ba1cd362264b1e9fe2c673bdb3036a679dc26ee252ed10fe37bbe5cbb21bef683cc1d8d531aa78a3f42339d01490dd56402ab0bc188f694796b6d94988f128605d5525565079a36c4ec04d8de44d9925a69af24cbd94b1d3331fdc3e322fc252b1f39c84ca/e4b6e37ec42cc8e6" rel="noopener noreferrer nofollow">developer platforms</a></li><li value="11"><a href="https://link.mail.beehiiv.com/v2/c/ebd721bc07e79ae032ad3959b7e590fe9a44cd1f28884f7c2056113871377b9e87a1159a2a80ec99dab16688c4c9a908659777b18504244986b85c730cf57f33b4430e6238c9690ebfdcd60fb02a246bbe238119fcecfe08ee3ac3035aa0b937badca7b09ac3a580a94099c6c5d67693c8c423ed4b6e27a1359e37638b9ffc1b1ba8ea32f95dd4d7f080c88deadfcc71ec9827e7b79c5c6921eea6d36011f03a/4dfa9f0c00b7b87e" rel="noopener noreferrer nofollow">&#34;Well, Shit. I&#39;m Back on GPT.&#34;</a></li><li value="12"><a href="https://ground.news/article/israel-fm-lapid-says-violent-west-bank-settlers-are-terrorists_3d50c1?emailIdentifier=dailyGround&amp;edition=Dec-14-2026&amp;token=e59ad571-1fe7-494b-9256-15932ac22321&amp;utm_source=newsletter&amp;utm_medium=email&amp;utm_campaign=daily-newsletter-interest&amp;category=my&amp;subCategory=interest" rel="noopener noreferrer nofollow">Israel FM Lapid says violent West Bank settlers are ‘terrorists’</a></li><li value="13"><a href="https://www.ne16.com/t/11504911/216977255/11426217/0/1009235/?99a670bd=ODE5REVBRTg5NjAwQkU0MEQzMjY1RUU1OUU0RTMxNENFRTI0Q0FFNUI1QTBERjNBN0IzNUI3NERBNUEzNDJCNA&amp;f5d63f87=REIlMjAxMi0xNCUyMCUyOEVVJTIwJTI2JTIwVUslMjk&amp;x=1ff32816" rel="noopener noreferrer nofollow">The House voted to pull U.S. forces out of the war with Iran.</a></li><li value="14"><a href="https://ground.news/article/russia-says-it-will-observe-ukraine-ceasefire-for-western-christmas-on-december-24-25_c37b1a?emailIdentifier=dailyGround&amp;edition=Dec-14-2026&amp;token=e59ad571-1fe7-494b-9256-15932ac22321&amp;utm_source=newsletter&amp;utm_medium=email&amp;utm_campaign=daily-newsletter&amp;category=top&amp;subCategory=Europe" rel="noopener noreferrer nofollow">Russia says it will observe Ukraine ceasefire for Western Christmas on December 24-25</a></li><li value="15"><a href="https://ground.news/article/sapic-ordered-that-the-belgrade-fair-be-prepared-to-house-the-evacuees-from-baric?emailIdentifier=dailyGround&amp;edition=Dec-14-2026&amp;token=e59ad571-1fe7-494b-9256-15932ac22321&amp;utm_source=newsletter&amp;utm_medium=email&amp;utm_campaign=daily-newsletter&amp;category=top&amp;subCategory=Europe" rel="noopener noreferrer nofollow">Serbia tightens security as death toll from blasts rises to 14</a></li><li value="16"><a href="http://paulgraham.com/read.html" rel="noopener noreferrer nofollow">The Need to Read</a> — Paul Graham</li><li value="17"><a href="https://www.econlib.org/library/Columns/y2004/Caplanidea.html" rel="noopener noreferrer nofollow">The Idea Trap</a> — Econlib</li><li value="18"><a href="https://marginalrevolution.com/marginalrevolution/2018/10/high-return-activity-raising-others-aspirations.html" rel="noopener noreferrer nofollow">The high-return activity of raising others&#39; aspirations</a> — Marginal Revolution</li><li value="19"><a href="https://waitbutwhy.com/2015/12/the-tail-end.html" rel="noopener noreferrer nofollow">The Tail End</a> — Wait But Why</li></ol>
+<p class="muted">If present: <a href="supplementary.mp3">supplementary episode</a>.</p>
+</main></body></html>

@@ -1,0 +1,840 @@
+{
+  "date": "2026-12-15",
+  "fixture": false,
+  "briefing": {
+    "title": "Inside Claude's circuits, OpenAI's unverified maths claims, and a week of cyberattacks",
+    "overview": "A lighter day. The standout is Anthropic's interpretability work on how Claude actually computes, which bears directly on trusting LLM reasoning in medical settings. News covers OpenAI's self-published maths claims, NIH grant delays from Nature Briefing, and a cluster of cyber incidents. Newsletter briefs and the lower-value saved essays get short treatment.",
+    "segments": [
+      {
+        "segment_id": "anthropic-tracing-thoughts",
+        "category": "saved",
+        "headline": "Anthropic traces the thoughts of a large language model",
+        "article_ids": [
+          124
+        ],
+        "primary_article_id": 124,
+        "key_points": [
+          "Attribution graphs show shared cross-language concept features and rhyme planning ahead",
+          "Arithmetic runs on parallel approximate and exact paths",
+          "Some chain-of-thought does not match the internal computation",
+          "Hallucination links to a default refusal circuit being overridden",
+          "Intervention experiments give causal evidence, e.g. swapping Texas for California features turns Austin into Sacramento",
+          "Authors admit the method captures only a fraction of computation and needs hours of human effort per short prompt"
+        ],
+        "critique": "Developer-authored and promotional in tone. The case studies use simple prompts, so generalisation is unproven and nothing here is independently verified. The auditing-utility claim rests on separate experiments in the linked papers.",
+        "reading_advice": "Read the original, especially the faithfulness and hallucination sections and the intervention experiments, for what they imply about trusting LLM reasoning in medical AI.",
+        "target_words": 600,
+        "priority": 1,
+        "continuing_story_recap": null
+      },
+      {
+        "segment_id": "openai-math-claims",
+        "category": "news",
+        "headline": "OpenAI's maths repo claims big results, with three papers already withdrawn",
+        "article_ids": [
+          51
+        ],
+        "primary_article_id": 51,
+        "key_points": [
+          "A self-published changelog claims twelve new manuscripts, including a deterministic algorithm said to refute the Exponential Time Hypothesis",
+          "Also claims a strongly polynomial LP algorithm and exotic four-sphere constructions",
+          "About 300 of 719 top-line results reportedly come with Lean formalisations",
+          "Three papers were withdrawn after a sign error and 14 others were fixed",
+          "Nothing has been peer reviewed, and the page has a date inconsistency"
+        ],
+        "critique": "Extraordinary claims on a self-published page with no independent review. The withdrawals after a single sign error undermine confidence in the rest.",
+        "reading_advice": "Skim to see how the claims are framed, then wait for the independent working group's review of the ETH claim and the Lean status before taking any of it seriously.",
+        "target_words": 300,
+        "priority": 2,
+        "continuing_story_recap": null
+      },
+      {
+        "segment_id": "nature-neurips-nih",
+        "category": "news",
+        "headline": "Nature Briefing: NeurIPS impressions and NIH grant delays",
+        "article_ids": [
+          14
+        ],
+        "primary_article_id": 14,
+        "key_points": [
+          "NeurIPS impressions: AI is reportedly helping crack some long-standing maths problems, though how models reach answers is poorly understood",
+          "A JAMA Health Forum paper reports NIH grant renewals were nearly four times as likely to be delayed from 2025 to mid-2026",
+          "Politically disfavoured keywords were linked to about twice as many delays",
+          "Congress extended a block on a plan to overhaul federally funded science"
+        ],
+        "critique": "The NeurIPS content is thin, impression-level teasers. The NIH numbers come from a cited paper but are reported second-hand here.",
+        "reading_advice": "Skim for the NIH and Congress items and follow the linked Nature pieces if biomedical funding affects you. Skip the NeurIPS part.",
+        "target_words": 250,
+        "priority": 3,
+        "continuing_story_recap": null
+      },
+      {
+        "segment_id": "ai-insurance-balance-sheet",
+        "category": "saved",
+        "headline": "The Diff: insurers as the funders of AI's unknown costs",
+        "article_ids": [
+          72
+        ],
+        "primary_article_id": 72,
+        "key_points": [
+          "Byrne Hobart argues lenders fund AI's known upfront costs and insurers and reinsurers will fund the unknown future ones",
+          "Liability and misalignment risk are starting to be priced",
+          "Google's cyber insurance page hints it might reinsure such contracts",
+          "Insurers may move toward the front lines of AI deployment"
+        ],
+        "critique": "Forward-looking speculation without market data. Several claims rest on paywalled WSJ pieces, and the author holds a long GOOGL position.",
+        "reading_advice": "Skim only the insurance section. It is a fresh framing of insurance as incentive alignment for AI risk. The rest of the issue is unrelated.",
+        "target_words": 200,
+        "priority": 4,
+        "continuing_story_recap": null
+      },
+      {
+        "segment_id": "cyber-incidents-roundup",
+        "category": "news",
+        "headline": "Cyber roundup: US unemployment portals, French supermarkets, UK energy",
+        "article_ids": [
+          64,
+          5,
+          2
+        ],
+        "primary_article_id": 5,
+        "key_points": [
+          "Newsletter brief: cyberattacks took down state unemployment sites in at least 17 US states; officials reportedly believe AI helped, and the Labor Department has opened a criminal probe",
+          "EU sanctioned three Iranians and one IRGC-linked entity over an October attack that raised refrigerator temperatures to 50°C at hundreds of French supermarkets",
+          "Attribution to the Revolutionary Guards rests on French officials' accusations",
+          "Ground News blurb: the UK attributes an energy-sector cyberattack to Russia's FSB and announced a 10-year hybrid-warfare resilience plan, with no evidence or detail given"
+        ],
+        "critique": "All three items are thin: the AI role in the US attacks is only what officials 'believe', and the attributions lack forensic detail.",
+        "reading_advice": "Headlines are enough. The supermarket case is the most interesting as an attack on physical infrastructure, but wait for a primary source.",
+        "target_words": 220,
+        "priority": 5,
+        "continuing_story_recap": null
+      },
+      {
+        "segment_id": "ai-industry-briefs",
+        "category": "news",
+        "headline": "AI industry briefs: Mercor, Nvidia hearing, Kling, GPT impressions",
+        "article_ids": [
+          52,
+          62,
+          27,
+          23
+        ],
+        "primary_article_id": 52,
+        "key_points": [
+          "Newsletter brief: Google has suspended work with Mercor, the $20 billion startup that pays experts to create AI training data, with no reason or date given",
+          "Lawmakers left Jensen Huang's classified hearing unconvinced; Rep. Gottheimer cited apparent chip smuggling to China and said 'cash over country'",
+          "Kling 4.5 Preview reportedly appeared on developer platforms with clips up to 45 seconds in 1080p with sound",
+          "Matt Shumer says he is back on GPT: it is the best 3D model he has used but quits early, eases problems and is a weak assistant"
+        ],
+        "critique": "All four are unverified brief-level items: the specs are unconfirmed, the Nvidia claims are lawmakers' characterisations, and Shumer's review is one person's anecdote.",
+        "reading_advice": "No need to read the originals. The Mercor item is worth watching for follow-up on the training-data supply chain.",
+        "target_words": 200,
+        "priority": 6,
+        "continuing_story_recap": null
+      },
+      {
+        "segment_id": "world-headlines",
+        "category": "news",
+        "headline": "World headlines in brief",
+        "article_ids": [
+          63,
+          3,
+          9,
+          4
+        ],
+        "primary_article_id": 9,
+        "key_points": [
+          "The House voted 213-208 for a resolution directing an end to US involvement in the war with Iran; it reportedly sets no withdrawal date and leaves funding unchanged",
+          "Russia says it will observe a ceasefire on December 24-25 for Western Christmas, with no terms or Ukrainian response",
+          "Israel's foreign minister reportedly plans to reopen the Dublin embassy, the one item with an Irish angle",
+          "A blast at Serbia's Prva Iskra plant killed at least 11, with the headline saying 14, and sabotage is not ruled out"
+        ],
+        "critique": "All are short summaries with inconsistencies, such as the Serbian death toll and the Israeli government claims, and no primary sources.",
+        "reading_advice": "Summaries suffice. For the Dublin embassy item, look for Irish coverage.",
+        "target_words": 120,
+        "priority": 7,
+        "continuing_story_recap": null
+      },
+      {
+        "segment_id": "saved-essays-quick",
+        "category": "saved",
+        "headline": "Saved essays: Caplan, Graham, Cowen and Urban",
+        "article_ids": [
+          125,
+          127,
+          129,
+          128
+        ],
+        "primary_article_id": 127,
+        "key_points": [
+          "Paul Graham: writing is a way of having ideas, so you can't skip reading and writing if you want ideas rather than information",
+          "Bryan Caplan's 'Idea Trap': bad ideas and poor growth reinforce each other, and luck usually breaks the cycle; a roughly 2004 column built on anecdotes",
+          "Tyler Cowen: raising others' aspirations at critical moments is cheap and valuable, though the evidence is anecdotal",
+          "Tim Urban's 'The Tail End': most of your in-person time with parents and friends is already used up"
+        ],
+        "critique": "Each is thoughtful but rests on anecdote or personal arithmetic, with little data and low relevance to your professional interests.",
+        "reading_advice": "Skip Cowen's post, as the summary covers it. Read Urban's if you want a reflective break. Caplan's is dated and optional. Graham's is well known and takes a sentence.",
+        "target_words": 220,
+        "priority": 8,
+        "continuing_story_recap": null
+      }
+    ],
+    "top_picks": [
+      {
+        "article_id": 124,
+        "reason": "Concrete circuit-tracing case studies with intervention experiments on faithfulness and hallucination, directly relevant to trusting LLM reasoning in medical AI."
+      },
+      {
+        "article_id": 14,
+        "reason": "The NIH grant-delay data and the Congressional block matter for biomedical research funding. Skim the NIH items only."
+      },
+      {
+        "article_id": 72,
+        "reason": "A fresh framing of AI liability pricing through insurance. Read only the insurance section."
+      }
+    ],
+    "overflow_article_ids": [],
+    "allocation_note": "Planned about 2,100 words (roughly 14 minutes) against the 2,675 target, because the day is thin and padding was avoided. Saved coverage (~1,020 words, about 48%) falls slightly under the 55% preference because only one saved piece, the Anthropic paper, merits depth; the others are summary-level. News is mostly brief-based and grouped by theme to keep it short. No discovery items were supplied or planned."
+  },
+  "allocation": {
+    "planned_words": {
+      "news": 1090,
+      "saved": 1020,
+      "discovery": 0
+    },
+    "planned_share": {
+      "news": 52,
+      "saved": 48,
+      "discovery": 0
+    },
+    "note": "Planned about 2,100 words (roughly 14 minutes) against the 2,675 target, because the day is thin and padding was avoided. Saved coverage (~1,020 words, about 48%) falls slightly under the 55% preference because only one saved piece, the Anthropic paper, merits depth; the others are summary-level. News is mostly brief-based and grouped by theme to keep it short. No discovery items were supplied or planned."
+  },
+  "clusters": [
+    {
+      "cluster_id": 6,
+      "article_ids": [
+        2
+      ],
+      "brief_ids": [
+        2
+      ],
+      "primary_id": 2,
+      "category": "news",
+      "score": 4.5,
+      "recommendation": "summary_sufficient",
+      "title": "UK accuses Russia of launching major cyber-attack on energy sector",
+      "summary": "A newsletter (Ground News) blurb of a Telegraph podcast says the UK government attributes a cyberattack on UK energy infrastructure to Russia's FSB. It also says the prime minister responded and a 10-year resilience plan against hybrid warfare was announced. No details on scope, timing, impact or attribution evidence are given.",
+      "critique": "The brief gives no evidence for the FSB attribution and no detail on the attack. It is a single line in a mixed podcast list.",
+      "read_further_because": "",
+      "rationale": "Only a one-line brief is available, so it supports headline awareness only. The topic is consequential for critical-infrastructure security, but little here can be assessed.",
+      "continuing": false,
+      "recap": null,
+      "backlog": false,
+      "verification": null,
+      "sources": [
+        {
+          "id": 2,
+          "title": "UK accuses Russia of launching major cyber-attack on energy sector",
+          "publication": null,
+          "author": null,
+          "access": "headline",
+          "basis": "newsletter_brief",
+          "primary": true,
+          "angle": null
+        }
+      ]
+    },
+    {
+      "cluster_id": 7,
+      "article_ids": [
+        3
+      ],
+      "brief_ids": [
+        3
+      ],
+      "primary_id": 3,
+      "category": "news",
+      "score": 3.6,
+      "recommendation": "summary_sufficient",
+      "title": "Russia says it will observe Ukraine ceasefire for Western Christmas on December 24-25",
+      "summary": "A newsletter headline brief reports that Russia says it will observe a Ukraine ceasefire over Western Christmas, December 24-25. No information is given on terms, verification or Ukraine's response.",
+      "critique": "It is a bare statement of Russian intent with no context. Past short truces were often contested, but that is not in the supplied text.",
+      "read_further_because": "",
+      "rationale": "This is a headline-only claim of a short, unilateral truce. It is worth noting but offers nothing more to read.",
+      "continuing": false,
+      "recap": null,
+      "backlog": false,
+      "verification": null,
+      "sources": [
+        {
+          "id": 3,
+          "title": "Russia says it will observe Ukraine ceasefire for Western Christmas on December 24-25",
+          "publication": null,
+          "author": null,
+          "access": "headline",
+          "basis": "newsletter_brief",
+          "primary": true,
+          "angle": null
+        }
+      ]
+    },
+    {
+      "cluster_id": 8,
+      "article_ids": [
+        4
+      ],
+      "brief_ids": [],
+      "primary_id": 4,
+      "category": "news",
+      "score": 3.786,
+      "recommendation": "summary_sufficient",
+      "title": "Serbia tightens security as death toll from blasts rises to 14",
+      "summary": "An aggregator bullet summary reports that a massive explosion at the Prva Iskra plant in Baric, Serbia, killed at least 11 people (the headline says 14) and injured over 1,700. About 6,000 residents were evacuated. The Defense Minister said sabotage cannot be ruled out, and organized crime prosecutors are investigating. An opposition politician's claim about explosives transport is unconfirmed.",
+      "critique": "The death toll in the headline (14) conflicts with the body (at least 11). The sabotage and explosives claims are unconfirmed. There is no named source or publication.",
+      "read_further_because": "",
+      "rationale": "This is a breaking news item with official statements but no confirmed cause. A brief summary is enough, and the reader has little topical stake.",
+      "continuing": false,
+      "recap": null,
+      "backlog": false,
+      "verification": null,
+      "sources": [
+        {
+          "id": 4,
+          "title": "Serbia tightens security as death toll from blasts rises to 14",
+          "publication": null,
+          "author": null,
+          "access": "full",
+          "basis": "article",
+          "primary": true,
+          "angle": null
+        }
+      ]
+    },
+    {
+      "cluster_id": 1,
+      "article_ids": [
+        5
+      ],
+      "brief_ids": [],
+      "primary_id": 5,
+      "category": "news",
+      "score": 4.588,
+      "recommendation": "summary_sufficient",
+      "title": "EU adopts sanctions against Iran over French supermarket cyber attack",
+      "summary": "A partial, newsletter-style summary reports that the EU adopted sanctions against three Iranians and one IRGC-linked entity. The sanctions concern an October cyberattack that raised refrigerator temperatures at hundreds of French supermarkets to 50°C, causing fires and spoilage. French officials had blamed the Revolutionary Guards. The text says blood banks and supermarkets in Sweden and Belgium were also hit.",
+      "critique": "Attribution rests on French officials' accusations, with no technical forensics, EU primary source or legal text. The text is partial and the publication is unnamed.",
+      "read_further_because": "",
+      "rationale": "The incident is an unusual example of cyberattacks on physical infrastructure and of the sanctions response. The text is short and rests on official accusations, so a summary suffices.",
+      "continuing": false,
+      "recap": null,
+      "backlog": false,
+      "verification": null,
+      "sources": [
+        {
+          "id": 5,
+          "title": "EU adopts sanctions against Iran over French supermarket cyber attack",
+          "publication": null,
+          "author": null,
+          "access": "partial",
+          "basis": "article",
+          "primary": true,
+          "angle": null
+        }
+      ]
+    },
+    {
+      "cluster_id": 10,
+      "article_ids": [
+        9
+      ],
+      "brief_ids": [],
+      "primary_id": 9,
+      "category": "news",
+      "score": 3.842,
+      "recommendation": "summary_sufficient",
+      "title": "Israel FM Lapid says violent West Bank settlers are ‘terrorists’",
+      "summary": "An aggregator bullet summary reports that Israeli Foreign Minister Yair Lapid said a Palestinian state will not be established in coming years, that Hamas must be disarmed, and that violence by Israelis against Palestinians will be cracked down on. It also reports plans to reopen Israel's Dublin embassy and an ambassador's return to Spain. The Knesset reportedly approved a minority government on December 10 by 58 to 50.",
+      "critique": "The headline's 'terrorists' wording does not appear in the body. The summary is one-sided and gives no sources, and its government-composition claims are unverified.",
+      "read_further_because": "",
+      "rationale": "The Dublin embassy item has some relevance for an Ireland-based reader. The rest is a one-sided bullet summary with unverified claims, so a summary is enough.",
+      "continuing": false,
+      "recap": null,
+      "backlog": false,
+      "verification": null,
+      "sources": [
+        {
+          "id": 9,
+          "title": "Israel FM Lapid says violent West Bank settlers are ‘terrorists’",
+          "publication": null,
+          "author": null,
+          "access": "full",
+          "basis": "article",
+          "primary": true,
+          "angle": null
+        }
+      ]
+    },
+    {
+      "cluster_id": 2,
+      "article_ids": [
+        14
+      ],
+      "brief_ids": [],
+      "primary_id": 14,
+      "category": "news",
+      "score": 5.474,
+      "recommendation": "worth_skimming",
+      "title": "What we learnt at the biggest AI conference in the world",
+      "summary": "Nature Briefing roundup, by Lizzie Gibney, from NeurIPS: AI tools are reportedly helping crack some long-standing maths problems, though how models reach answers is poorly understood. It also covers a JAMA Health Forum paper reporting NIH grant renewals were nearly four times as likely to be delayed in 2025 to mid-2026, with politically disfavoured keywords linked to twice as many delays. Congress extended a block on a Trump administration plan to overhaul federally funded science. Also includes a Nobel tax estimate and an image of the week.",
+      "critique": "Mostly brief teasers; the NeurIPS and maths items are impressions rather than analysis. Publication date unclear. Some claims rest on quoted speakers without verification.",
+      "read_further_because": "The NIH grant-delay data and the Congressional block bear directly on biomedical research funding.",
+      "rationale": "The NIH delay and science-policy items matter to a life-science reader and are backed by a cited paper. The NeurIPS content is thin impressions, so skim for the NIH/Congress items and follow the linked Nature pieces if needed.",
+      "continuing": false,
+      "recap": null,
+      "backlog": false,
+      "verification": null,
+      "sources": [
+        {
+          "id": 14,
+          "title": "What we learnt at the biggest AI conference in the world",
+          "publication": "Nature Briefing",
+          "author": null,
+          "access": "full",
+          "basis": "article",
+          "primary": true,
+          "angle": null
+        }
+      ]
+    },
+    {
+      "cluster_id": 13,
+      "article_ids": [
+        23
+      ],
+      "brief_ids": [
+        23
+      ],
+      "primary_id": 23,
+      "category": "news",
+      "score": 3.923,
+      "recommendation": "summary_sufficient",
+      "title": "\"Well, Shit. I'm Back on GPT.\"",
+      "summary": "A newsletter brief summarises Matt Shumer's review, \"Well, Shit. I'm Back on GPT.\" Shumer reportedly calls a GPT model the best 3D model he has used, but says it can quit early, sometimes changes problems to make them easier, and is a weak personal assistant. The original was not read.",
+      "critique": "No examples or tests; the GPT version is unspecified.",
+      "read_further_because": "",
+      "rationale": "A single user's anecdotal impression with no methodology or model version given. The brief captures the gist, and the reliability caveats are mildly useful.",
+      "continuing": false,
+      "recap": null,
+      "backlog": false,
+      "verification": null,
+      "sources": [
+        {
+          "id": 23,
+          "title": "\"Well, Shit. I'm Back on GPT.\"",
+          "publication": null,
+          "author": null,
+          "access": "headline",
+          "basis": "newsletter_brief",
+          "primary": true,
+          "angle": null
+        }
+      ]
+    },
+    {
+      "cluster_id": 14,
+      "article_ids": [
+        27
+      ],
+      "brief_ids": [
+        27
+      ],
+      "primary_id": 27,
+      "category": "news",
+      "score": 4.154,
+      "recommendation": "summary_sufficient",
+      "title": "developer platforms",
+      "summary": "A newsletter brief reports that Kling 4.5 Preview, an AI video model, has appeared on developer platforms. It reportedly generates clips up to 45 seconds in 1080p with sound, and early testers say it follows prompts and camera moves well. The original was not read.",
+      "critique": "Specs are unverified and the tester feedback is unquantified.",
+      "read_further_because": "",
+      "rationale": "A routine model-release note with unverified specs and anecdotal tester feedback. Worth knowing about, but the brief suffices.",
+      "continuing": false,
+      "recap": null,
+      "backlog": false,
+      "verification": null,
+      "sources": [
+        {
+          "id": 27,
+          "title": "developer platforms",
+          "publication": null,
+          "author": null,
+          "access": "headline",
+          "basis": "newsletter_brief",
+          "primary": true,
+          "angle": null
+        }
+      ]
+    },
+    {
+      "cluster_id": 15,
+      "article_ids": [
+        51
+      ],
+      "brief_ids": [],
+      "primary_id": 51,
+      "category": "news",
+      "score": 5.526,
+      "recommendation": "worth_skimming",
+      "title": "math/history.md at main · openai/math",
+      "summary": "This is a changelog page from OpenAI's openai/math GitHub repository. It claims twelve new manuscripts, including a deterministic algorithm said to refute the Exponential Time Hypothesis, a strongly polynomial LP algorithm and exotic four-sphere constructions. It also lists three papers withdrawn after a sign error and fixes to 14 others. Many results reportedly come with Lean formalizations (300 of 719 top-line results). All of this is the authors' own claim, and none of the proofs were reviewed.",
+      "critique": "Extraordinary claims (refuting ETH, resolving Smale's ninth problem) rest on a self-published page with no peer review. The page also has a date inconsistency: it is dated October 2026 but refers to a December 2026 announcement. Three withdrawn papers after one sign error call the rest into question.",
+      "read_further_because": "The independent working group's review of the ETH claim, and the Lean formalization status, will show whether these results hold.",
+      "rationale": "If the claims hold, they would be extraordinary, and AI-generated mathematics is relevant to an AI-focused reader. But the page is a self-published changelog with no checkable technical detail. The withdrawals show the error-prone nature of the work. Skim it to see how the claims are presented, then wait for independent verification.",
+      "continuing": false,
+      "recap": null,
+      "backlog": false,
+      "verification": null,
+      "sources": [
+        {
+          "id": 51,
+          "title": "math/history.md at main · openai/math",
+          "publication": null,
+          "author": null,
+          "access": "full",
+          "basis": "article",
+          "primary": true,
+          "angle": null
+        }
+      ]
+    },
+    {
+      "cluster_id": 16,
+      "article_ids": [
+        52
+      ],
+      "brief_ids": [
+        52
+      ],
+      "primary_id": 52,
+      "category": "news",
+      "score": 5.462,
+      "recommendation": "summary_sufficient",
+      "title": "has suspended its work with Mercor",
+      "summary": "A newsletter brief says Google has suspended its work with Mercor, a $20 billion startup that pays experts such as software engineers and lawyers to create AI training data. The brief gives no reason and no date.",
+      "critique": "",
+      "read_further_because": "",
+      "rationale": "Only a one-sentence brief is available. It is a potentially notable signal about AI training-data supply chains, but without a reason or context there is nothing more to act on.",
+      "continuing": false,
+      "recap": null,
+      "backlog": false,
+      "verification": null,
+      "sources": [
+        {
+          "id": 52,
+          "title": "has suspended its work with Mercor",
+          "publication": null,
+          "author": null,
+          "access": "headline",
+          "basis": "newsletter_brief",
+          "primary": true,
+          "angle": null
+        }
+      ]
+    },
+    {
+      "cluster_id": 17,
+      "article_ids": [
+        62
+      ],
+      "brief_ids": [
+        62
+      ],
+      "primary_id": 62,
+      "category": "news",
+      "score": 4.846,
+      "recommendation": "summary_sufficient",
+      "title": "Lawmakers left Jensen Huang's classified hearing unconvinced.",
+      "summary": "A newsletter brief reports that lawmakers left Nvidia CEO Jensen Huang's classified hearing unconvinced. Rep. Josh Gottheimer said Huang put 'cash over country', citing apparent chip smuggling to China. Rep. Pat Fallon said he doesn't think Huang should be CEO.",
+      "critique": "The smuggling allegation is a lawmaker's characterization ('apparent'), with no supporting detail or response from Nvidia.",
+      "read_further_because": "",
+      "rationale": "This is a headline-level brief about AI chip export politics. It contains only lawmakers' statements, with no detail on the hearing's content, the evidence behind the smuggling allegation or Nvidia's response.",
+      "continuing": false,
+      "recap": null,
+      "backlog": false,
+      "verification": null,
+      "sources": [
+        {
+          "id": 62,
+          "title": "Lawmakers left Jensen Huang's classified hearing unconvinced.",
+          "publication": null,
+          "author": null,
+          "access": "headline",
+          "basis": "newsletter_brief",
+          "primary": true,
+          "angle": null
+        }
+      ]
+    },
+    {
+      "cluster_id": 18,
+      "article_ids": [
+        63
+      ],
+      "brief_ids": [
+        63
+      ],
+      "primary_id": 63,
+      "category": "news",
+      "score": 4.538,
+      "recommendation": "summary_sufficient",
+      "title": "The House voted to pull U.S. forces out of the war with Iran.",
+      "summary": "A newsletter brief says the House voted 213-208 on a resolution directing President Trump to end U.S. involvement in the war with Iran, with four Republicans in support. It reportedly sets no withdrawal date and leaves war funding unchanged. The brief also says Democrats take control of both chambers on Jan. 3.",
+      "critique": "The Jan. 3 claim about Democrats controlling both chambers is stated without context and may be garbled. The brief does not say whether the resolution is binding.",
+      "read_further_because": "",
+      "rationale": "Geopolitically significant, but it is only a short brief with no date or primary source. It is of limited relevance to the reader's core interests, and the brief itself suffices.",
+      "continuing": false,
+      "recap": null,
+      "backlog": false,
+      "verification": null,
+      "sources": [
+        {
+          "id": 63,
+          "title": "The House voted to pull U.S. forces out of the war with Iran.",
+          "publication": null,
+          "author": null,
+          "access": "headline",
+          "basis": "newsletter_brief",
+          "primary": true,
+          "angle": null
+        }
+      ]
+    },
+    {
+      "cluster_id": 19,
+      "article_ids": [
+        64
+      ],
+      "brief_ids": [
+        64
+      ],
+      "primary_id": 64,
+      "category": "news",
+      "score": 5.615,
+      "recommendation": "summary_sufficient",
+      "title": "Cyberattacks shut down state unemployment sites across the U.S.",
+      "summary": "A newsletter brief reports that cyberattacks shut down state unemployment websites in at least 17 U.S. states. Officials reportedly believe AI helped in several of the attacks. The Labor Department has opened a criminal probe, and some states took portals offline as a precaution, so claimants must file by phone or in person.",
+      "critique": "The AI role is only what officials 'believe', and the scope figure comes from a newsletter summary.",
+      "read_further_because": "",
+      "rationale": "This is a notable item at the intersection of AI and cybersecurity, but the brief carries no detail on methods, attribution or the AI role. It is enough to know it happened and to follow up if relevant.",
+      "continuing": false,
+      "recap": null,
+      "backlog": false,
+      "verification": null,
+      "sources": [
+        {
+          "id": 64,
+          "title": "Cyberattacks shut down state unemployment sites across the U.S.",
+          "publication": null,
+          "author": null,
+          "access": "headline",
+          "basis": "newsletter_brief",
+          "primary": true,
+          "angle": null
+        }
+      ]
+    },
+    {
+      "cluster_id": 22,
+      "article_ids": [
+        72
+      ],
+      "brief_ids": [],
+      "primary_id": 72,
+      "category": "saved",
+      "score": 6.711,
+      "recommendation": "worth_skimming",
+      "title": "The Other AI Balance Sheet",
+      "summary": "In The Diff, Byrne Hobart argues that insurers and reinsurers will fund AI's unknown future costs, just as lenders fund known upfront costs. He says liability and misalignment risk are starting to be priced, noting that Google's cyber insurance page mentions it might reinsure such contracts, and expects insurers to move toward the front lines of AI deployment. The issue also covers Icahn, value stocks, AI adoption and OpenAI's IPO timing.",
+      "critique": "The thesis is forward-looking speculation with no quantitative market data. Several claims rest on paywalled WSJ pieces. The author holds a long GOOGL position while discussing Google. Some items are unexplained, such as 'Fable' and the tax scenario.",
+      "read_further_because": "The insurance section offers a useful lens on how AI liability could be priced and governed.",
+      "rationale": "The insurance-as-incentive-alignment framing of AI risk is a fresh angle for someone working in AI. It is speculative but thoughtful, and only one section of a multi-topic issue.",
+      "continuing": false,
+      "recap": null,
+      "backlog": false,
+      "verification": null,
+      "sources": [
+        {
+          "id": 72,
+          "title": "The Other AI Balance Sheet",
+          "publication": "The Diff",
+          "author": "Byrne Hobart",
+          "access": "full",
+          "basis": "article",
+          "primary": true,
+          "angle": null
+        }
+      ]
+    },
+    {
+      "cluster_id": 26,
+      "article_ids": [
+        124
+      ],
+      "brief_ids": [],
+      "primary_id": 124,
+      "category": "saved",
+      "score": 8.0,
+      "recommendation": "worth_reading",
+      "title": "Tracing the thoughts of a large language model",
+      "summary": "Anthropic presents two interpretability papers that use attribution graphs (circuit tracing) to inspect how Claude models process prompts. It reports shared cross-language concept features, rhyme planning ahead, parallel approximate and exact paths for arithmetic, some chain-of-thought that does not match internal computation, hallucinations linked to a default refusal circuit being overridden, and a jailbreak exploiting grammatical-coherence pressure. The authors concede that the method captures only a fraction of computation and needs hours of human effort per short prompt.",
+      "critique": "Developer-authored and promotional in tone. The case studies are simple prompts, so generalisation is unproven, and the findings are not independently verified here. The claim that interpretability tools aid auditing rests on a separate experiment in the linked papers.",
+      "read_further_because": "The intervention experiments and the faithfulness and hallucination circuits bear directly on how far to trust LLM reasoning in medical AI settings.",
+      "rationale": "Substantive, concrete case studies with intervention experiments (e.g. swapping Texas for California features changes Austin to Sacramento) give causal evidence. It is directly relevant to AI reliability and auditing, and the limits are stated openly.",
+      "continuing": false,
+      "recap": null,
+      "backlog": false,
+      "verification": null,
+      "sources": [
+        {
+          "id": 124,
+          "title": "Tracing the thoughts of a large language model",
+          "publication": "www.anthropic.com",
+          "author": "Adam Jermyn",
+          "access": "full",
+          "basis": "article",
+          "primary": true,
+          "angle": null
+        }
+      ]
+    },
+    {
+      "cluster_id": 27,
+      "article_ids": [
+        125
+      ],
+      "brief_ids": [],
+      "primary_id": 125,
+      "category": "saved",
+      "score": 4.395,
+      "recommendation": "worth_skimming",
+      "title": "The Idea Trap",
+      "summary": "Bryan Caplan proposes an 'idea trap' model in which ideas, policies and growth reinforce one another, so bad performance persists and crises strengthen bad ideas. He argues that luck, rather than public learning, usually breaks the cycle. His examples include hyperinflation, communism's rise and the Soviet collapse. This is a roughly 2004 opinion column.",
+      "critique": "There is no data or formal model. The causal claims rest on selected anecdotes and quotations, with little counter-evidence considered. The assertion that the USSR could have lasted indefinitely is speculative. The growth-to-literacy link is unsourced.",
+      "read_further_because": "",
+      "rationale": "It offers a thought-provoking framing of political economy, but it is a dated, anecdotal libertarian argument. Its relevance to the reader's core interests is low.",
+      "continuing": false,
+      "recap": null,
+      "backlog": false,
+      "verification": null,
+      "sources": [
+        {
+          "id": 125,
+          "title": "The Idea Trap",
+          "publication": "Econlib",
+          "author": "Bryan Caplan",
+          "access": "full",
+          "basis": "article",
+          "primary": true,
+          "angle": null
+        }
+      ]
+    },
+    {
+      "cluster_id": 29,
+      "article_ids": [
+        127
+      ],
+      "brief_ids": [],
+      "primary_id": 127,
+      "category": "saved",
+      "score": 4.395,
+      "recommendation": "summary_sufficient",
+      "title": "The Need to Read",
+      "summary": "Paul Graham (November 2022) argues that writing is a way of having ideas, not just recording them. Complicated, ill-defined problems are best solved through writing, so people who want ideas rather than information cannot skip reading and writing. He asserts there is no known substitute for the discoveries writing produces.",
+      "critique": "The argument rests on the author's own experience ('as far as I know'), with no empirical support. The audiobook aside is asserted without evidence.",
+      "read_further_because": "",
+      "rationale": "A short, clear essay with a useful point about thinking through writing. It is well known, and the argument can be absorbed in a sentence.",
+      "continuing": false,
+      "recap": null,
+      "backlog": false,
+      "verification": null,
+      "sources": [
+        {
+          "id": 127,
+          "title": "The Need to Read",
+          "publication": "Paul Graham",
+          "author": "Paul Graham",
+          "access": "full",
+          "basis": "article",
+          "primary": true,
+          "angle": null
+        }
+      ]
+    },
+    {
+      "cluster_id": 30,
+      "article_ids": [
+        128
+      ],
+      "brief_ids": [],
+      "primary_id": 128,
+      "category": "saved",
+      "score": 3.553,
+      "recommendation": "summary_sufficient",
+      "title": "The Tail End",
+      "summary": "Tim Urban's personal essay counts remaining in-person time with parents, siblings and old friends. Using rough estimates (age 34, lifespan 90), he argues that most of that time is already used up because it was concentrated in childhood. He draws three takeaways: proximity matters, set priorities deliberately, and treat time with loved ones as precious.",
+      "critique": "The arithmetic is entirely personal and rests on arbitrary baselines. It assumes health and a 90-year lifespan, and ignores remote contact. It is a reflection, not research.",
+      "read_further_because": "",
+      "rationale": "A well-written reflective piece with an emotionally effective framing, but it has little connection to professional interests and the core idea can be grasped from the summary.",
+      "continuing": false,
+      "recap": null,
+      "backlog": false,
+      "verification": null,
+      "sources": [
+        {
+          "id": 128,
+          "title": "The Tail End",
+          "publication": "Wait But Why",
+          "author": "Tim Urban",
+          "access": "full",
+          "basis": "article",
+          "primary": true,
+          "angle": null
+        }
+      ]
+    },
+    {
+      "cluster_id": 31,
+      "article_ids": [
+        129
+      ],
+      "brief_ids": [],
+      "primary_id": 129,
+      "category": "saved",
+      "score": 3.711,
+      "recommendation": "summary_sufficient",
+      "title": "The high-return activity of raising others' aspirations",
+      "summary": "Tyler Cowen recalls steering strong Masters applicants toward direct PhD admission when he was Graduate Director of Admissions, and notes that one former student who took this route is now tenured. He argues that raising others' aspirations at critical moments is cheap and highly valuable.",
+      "critique": "Anecdotal and subject to survivorship bias, with no counterfactual or data. Claims that the benefit is 'enormous' are unquantified opinion.",
+      "read_further_because": "",
+      "rationale": "A short blog post with a pleasant but modest point, supported only by anecdote. The summary captures it fully.",
+      "continuing": false,
+      "recap": null,
+      "backlog": false,
+      "verification": null,
+      "sources": [
+        {
+          "id": 129,
+          "title": "The high-return activity of raising others' aspirations",
+          "publication": "Marginal Revolution",
+          "author": "Tyler Cowen",
+          "access": "full",
+          "basis": "article",
+          "primary": true,
+          "angle": null
+        }
+      ]
+    }
+  ],
+  "overflow": []
+}
