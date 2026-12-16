@@ -1,0 +1,116 @@
+{
+  "date": "2026-12-16",
+  "run_id": 7,
+  "episode_id": 2,
+  "fixture": false,
+  "duration_seconds": 726.28,
+  "chapters": [
+    {
+      "segment_id": "intro",
+      "title": "Introduction",
+      "start": 0.0,
+      "ts": "0:00"
+    },
+    {
+      "segment_id": "astrazeneca-rhythm",
+      "title": "AstraZeneca to pay up to $11.2 billion for rare-obesity specialist Rhythm",
+      "start": 41.28,
+      "ts": "0:41"
+    },
+    {
+      "segment_id": "kriss-childs-play",
+      "title": "Sam Kriss in Harper's: Cluely, 'agentic' culture and an emerging overclass",
+      "start": 133.17,
+      "ts": "2:13"
+    },
+    {
+      "segment_id": "fed-hawks",
+      "title": "Two Fed officials signal more rate hikes",
+      "start": 270.89,
+      "ts": "4:30"
+    },
+    {
+      "segment_id": "openai-chinese-ad-agencies",
+      "title": "OpenAI courts Chinese advertisers for ChatGPT ads",
+      "start": 363.91,
+      "ts": "6:03"
+    },
+    {
+      "segment_id": "indigo-microsoft-outage",
+      "title": "Microsoft cloud storage failure grounds IndiGo systems",
+      "start": 405.72,
+      "ts": "6:45"
+    },
+    {
+      "segment_id": "oil-shocks-iran",
+      "title": "Iran war hits oil supply and Chinese demand",
+      "start": 454.28,
+      "ts": "7:34"
+    },
+    {
+      "segment_id": "cowen-talented-women",
+      "title": "Tyler Cowen on where very talented women ended up",
+      "start": 513.43,
+      "ts": "8:33"
+    },
+    {
+      "segment_id": "shirriff-cells",
+      "title": "Ken Shirriff: cells are very fast and crowded places",
+      "start": 575.78,
+      "ts": "9:35"
+    },
+    {
+      "segment_id": "stellantis-idling",
+      "title": "Stellantis idles nine North American plants",
+      "start": 618.15,
+      "ts": "10:18"
+    },
+    {
+      "segment_id": "arctic-sea-ice",
+      "title": "Arctic winter sea ice at record low again",
+      "start": 645.57,
+      "ts": "10:45"
+    },
+    {
+      "segment_id": "picks",
+      "title": "Best reading",
+      "start": 667.78,
+      "ts": "11:07"
+    },
+    {
+      "segment_id": "outro",
+      "title": "Close",
+      "start": 715.31,
+      "ts": "11:55"
+    }
+  ],
+  "tts": "gemini:gemini-3.8-flash-lite-tts",
+  "voices": {
+    "analyst": "Kore",
+    "editor": "Charon"
+  },
+  "music": {
+    "intro": "original generated chime (CC0)",
+    "outro": "original generated chime (CC0)"
+  },
+  "loudness": {
+    "measured_input_lufs": "-18.35",
+    "target_lufs": -16.0,
+    "true_peak_target": -1.0
+  },
+  "dropped_segments": [],
+  "files": [
+    "daily-briefing.md",
+    "editorial.json",
+    "episode.mp3",
+    "script.json",
+    "show-notes.md",
+    "transcript.md",
+    "manifest.json",
+    "index.html"
+  ],
+  "models": {
+    "compose": "anthropic:claude-sonnet-5-5",
+    "script": "anthropic:claude-sonnet-5-5"
+  }
+}

@@ -1,0 +1,773 @@
+{
+  "date": "2026-12-16",
+  "fixture": false,
+  "briefing": {
+    "title": "Briefing: AstraZeneca's obesity deal, a Fed hawk chorus, and Sam Kriss on Silicon Valley",
+    "overview": "A slow, thin day: most news arrives as unverified newsletter briefs. The headline is AstraZeneca's reported $11.2 billion purchase of Rhythm Pharmaceuticals. Other items cover OpenAI's ad sales, a Microsoft outage at IndiGo, hawkish Fed signals, and oil-market shocks tied to Iran. Of the saved reading, only Sam Kriss's Harper's essay on Cluely and Silicon Valley is worth real time.",
+    "segments": [
+      {
+        "segment_id": "astrazeneca-rhythm",
+        "category": "news",
+        "headline": "AstraZeneca to pay up to $11.2 billion for rare-obesity specialist Rhythm",
+        "article_ids": [
+          206
+        ],
+        "primary_article_id": 206,
+        "key_points": [
+          "The deal value of up to $11.2 billion is confirmed by Reuters, CNBC and the Guardian.",
+          "The newsletter brief says $128 a share, a 48% premium. Those figures could not be verified.",
+          "Imcivree is reportedly on pace for about $370 million a year, which is also unverified.",
+          "AstraZeneca reportedly expects the business to exceed $5 billion in yearly sales. That is a second-hand projection.",
+          "The brief gives no rationale, closing conditions or regulatory detail."
+        ],
+        "critique": "Deal size is solid. The per-share price, the premium, the sales run rate and the $5 billion projection come only from the brief and are unconfirmed.",
+        "reading_advice": "Read the Reuters or CNBC coverage if you want the strategic rationale. The brief alone is not enough.",
+        "target_words": 170,
+        "priority": 1,
+        "continuing_story_recap": null
+      },
+      {
+        "segment_id": "kriss-childs-play",
+        "category": "saved",
+        "headline": "Sam Kriss in Harper's: Cluely, 'agentic' culture and an emerging overclass",
+        "article_ids": [
+          237
+        ],
+        "primary_article_id": 237,
+        "key_points": [
+          "Kriss visits San Francisco and Cluely, Roy Lee's AI overlay for cheating in Zoom meetings and interviews.",
+          "He argues the 'highly agentic' culture points to a permanent overclass and a useless underclass.",
+          "He ties this to rationalist AI-doom thinking such as 'AI 2027'.",
+          "The essay runs about 9,400 words, and the supplied text cuts off before the rationalist section ends."
+        ],
+        "critique": "Vivid but impressionistic and satirical. Anecdotes such as the Planning Commission expulsion are unsourced, and none of the checkable claims could be verified. The overclass thesis is asserted, not demonstrated.",
+        "reading_advice": "Skim if you want cultural context on the AI startup milieu. Read in full only if you enjoy Kriss's style. It offers no technical insight.",
+        "target_words": 260,
+        "priority": 2,
+        "continuing_story_recap": null
+      },
+      {
+        "segment_id": "fed-hawks",
+        "category": "news",
+        "headline": "Two Fed officials signal more rate hikes",
+        "article_ids": [
+          203,
+          231
+        ],
+        "primary_article_id": 203,
+        "key_points": [
+          "The newsletter brief says NY Fed President John Williams expects more hikes in 2027. It quotes him calling inflation 'much too high' and says AI-goods demand is outrunning supply.",
+          "A separate brief says St. Louis Fed's Alberto Musalem expects a few more hikes this spring and calls core inflation near 3.5% 'simply too high'.",
+          "The same brief says the Fed raised rates a quarter point last week, its second increase since September.",
+          "Checks found that Williams expects 2027 hikes. The 3.75% figure, the quote and the January odds were not confirmed."
+        ],
+        "critique": "Both briefs are undated and thinly sourced. Timelines are muddled (2027 versus this spring). Verification suggests Williams said AI demand 'could' fuel inflation, which is weaker than the brief implies.",
+        "reading_advice": "Treat as directional only. Check the Fed's own statements before relying on any number.",
+        "target_words": 170,
+        "priority": 3,
+        "continuing_story_recap": null
+      },
+      {
+        "segment_id": "openai-chinese-ad-agencies",
+        "category": "news",
+        "headline": "OpenAI courts Chinese advertisers for ChatGPT ads",
+        "article_ids": [
+          205
+        ],
+        "primary_article_id": 205,
+        "key_points": [
+          "Per a newsletter brief, OpenAI confirmed it works with Chinese ad agencies to show ChatGPT users outside China ads from brands such as Trip.com and TCL.",
+          "Meta and Google have long used such agencies, and China was reportedly 11% of Meta's 2024 sales.",
+          "There are no deal terms or scale."
+        ],
+        "critique": "A modest monetisation signal. The Meta figure is unverified context.",
+        "reading_advice": "The brief is enough.",
+        "target_words": 90,
+        "priority": 4,
+        "continuing_story_recap": null
+      },
+      {
+        "segment_id": "indigo-microsoft-outage",
+        "category": "news",
+        "headline": "Microsoft cloud storage failure grounds IndiGo systems",
+        "article_ids": [
+          230
+        ],
+        "primary_article_id": 230,
+        "key_points": [
+          "A newsletter brief says a Microsoft cloud storage failure on Sunday knocked out IndiGo's booking and check-in.",
+          "Over 51,000 passengers were reportedly disrupted on Monday.",
+          "Microsoft says service is restored and has ruled out a cyberattack.",
+          "The 'one in eight flights' headline is unexplained, and no root cause is given."
+        ],
+        "critique": "A useful cloud-concentration example, but the brief is undated and has no technical detail.",
+        "reading_advice": "Wait for a post-incident report before drawing engineering lessons.",
+        "target_words": 100,
+        "priority": 5,
+        "continuing_story_recap": null
+      },
+      {
+        "segment_id": "oil-shocks-iran",
+        "category": "news",
+        "headline": "Iran war hits oil supply and Chinese demand",
+        "article_ids": [
+          232,
+          218
+        ],
+        "primary_article_id": 232,
+        "key_points": [
+          "Saudi Arabia told OPEC it pumped 9.3 million barrels a day in November, down from about 10.6 million in October, a drop of roughly 12%. Bloomberg and others confirm this, framed as a result of Iranian tanker attacks.",
+          "The brief says Iran has extended strikes to waters off the UAE. That is unconfirmed.",
+          "A separate brief says Sinopec expects China's oil demand to fall a record 8%, with gasoline down 9.5%, linked to the Iran war. No methodology is given."
+        ],
+        "critique": "The Saudi numbers are well supported, but the causal link is outlets' framing. The Sinopec forecast comes from a headline-level brief.",
+        "reading_advice": "Only tangential to your interests. The summary is enough.",
+        "target_words": 150,
+        "priority": 6,
+        "continuing_story_recap": null
+      },
+      {
+        "segment_id": "cowen-talented-women",
+        "category": "saved",
+        "headline": "Tyler Cowen on where very talented women ended up",
+        "article_ids": [
+          236
+        ],
+        "primary_article_id": 236,
+        "key_points": [
+          "The post quotes NBER paper w36123, which uses Norwegian and Swedish data.",
+          "In 1970, women in many occupations exceeded men in cognitive ability by about 0.2σ, which the authors attribute to larger barriers in demanding jobs. The gap was gone by 2020.",
+          "Falling barriers mostly redistributed gains toward high-ability women rather than raising aggregate output much.",
+          "Cowen adds almost no commentary."
+        ],
+        "critique": "Link-post resting on the abstract alone. Ability is proxied by male relatives' conscription scores, so the method can't be judged.",
+        "reading_advice": "Skim the abstract at most. It sits far from your core interests.",
+        "target_words": 110,
+        "priority": 7,
+        "continuing_story_recap": null
+      },
+      {
+        "segment_id": "shirriff-cells",
+        "category": "saved",
+        "headline": "Ken Shirriff: cells are very fast and crowded places",
+        "article_ids": [
+          239
+        ],
+        "primary_article_id": 239,
+        "key_points": [
+          "The 2011 post summarises Molecular Biology of the Cell and the 'Inner Life of a Cell' animation.",
+          "Small molecules diffuse and collide extremely fast in a crowded cell.",
+          "Kinesin steps about 100 times a second, and ATP synthase spins at up to 700 rev/s."
+        ],
+        "critique": "Written by a non-specialist from a dated textbook, with approximate figures and mixed units. Some links may be dead.",
+        "reading_advice": "Skip the original. It is basic for your background, and the summary carries the key facts.",
+        "target_words": 90,
+        "priority": 8,
+        "continuing_story_recap": null
+      },
+      {
+        "segment_id": "stellantis-idling",
+        "category": "news",
+        "headline": "Stellantis idles nine North American plants",
+        "article_ids": [
+          233
+        ],
+        "primary_article_id": 233,
+        "key_points": [
+          "A newsletter brief says nine plants in the US, Canada and Mexico will idle for up to eight weeks from January to clear unsold cars.",
+          "Jeep inventory was reportedly about twice the industry norm, and the stock is down about 70% this year.",
+          "The inventory and stock claims are unattributed."
+        ],
+        "critique": "No detail on models or financial impact.",
+        "reading_advice": "The brief is enough.",
+        "target_words": 70,
+        "priority": 9,
+        "continuing_story_recap": null
+      },
+      {
+        "segment_id": "arctic-sea-ice",
+        "category": "news",
+        "headline": "Arctic winter sea ice at record low again",
+        "article_ids": [
+          217
+        ],
+        "primary_article_id": 217,
+        "key_points": [
+          "A newsletter brief says the 21st annual Arctic report, from the American Geophysical Union and university partners, shows record-low winter sea ice for a second consecutive year.",
+          "The brief gives no figures or methods."
+        ],
+        "critique": "There is no data in the brief, so scale cannot be judged.",
+        "reading_advice": "Look up the report itself if you want numbers.",
+        "target_words": 60,
+        "priority": 10,
+        "continuing_story_recap": null
+      }
+    ],
+    "top_picks": [
+      {
+        "article_id": 237,
+        "reason": "The only saved piece with real depth: a sharp, if impressionistic, critique of AI-era startup culture. Treat the anecdotes with caution."
+      }
+    ],
+    "overflow_article_ids": [
+      221
+    ],
+    "allocation_note": "This is a thin day: eleven of the fourteen items are unverified newsletter briefs, and none of the saved items warrants a full read. I planned about 1,400 words (roughly 10 minutes) rather than padding to 2,675. Saved items get under their usual 50% share because two are low-value for this reader, and news runs higher. There are no discovery items. The US military confidence survey is left in overflow because the brief gives no methodology."
+  },
+  "allocation": {
+    "planned_words": {
+      "news": 810,
+      "saved": 460,
+      "discovery": 0
+    },
+    "planned_share": {
+      "news": 64,
+      "saved": 36,
+      "discovery": 0
+    },
+    "note": "This is a thin day: eleven of the fourteen items are unverified newsletter briefs, and none of the saved items warrants a full read. I planned about 1,400 words (roughly 10 minutes) rather than padding to 2,675. Saved items get under their usual 50% share because two are low-value for this reader, and news runs higher. There are no discovery items. The US military confidence survey is left in overflow because the brief gives no methodology."
+  },
+  "clusters": [
+    {
+      "cluster_id": 68,
+      "article_ids": [
+        203
+      ],
+      "brief_ids": [
+        203
+      ],
+      "primary_id": 203,
+      "category": "news",
+      "score": 4.308,
+      "recommendation": "summary_sufficient",
+      "title": "The New York Fed's leader expects more rate hikes in 2027.",
+      "summary": "Per a newsletter brief, NY Fed President John Williams called 3.75% inflation 'much too high'. He reportedly said demand for AI goods now outruns supply and is a lasting driver of prices. He expects more rate hikes, and traders reportedly see strong odds of another increase in January. The original article was not read.",
+      "critique": "The headline's '2027' timing and the January odds are not clearly reconciled in the brief, and no primary quotes or data are given. Verify before relying on it.",
+      "read_further_because": "",
+      "rationale": "The link between AI demand and inflation is of some interest, but the brief is thin and the timeline is ambiguous. The summary captures the gist.",
+      "continuing": false,
+      "recap": null,
+      "backlog": false,
+      "verification": {
+        "findings": [
+          {
+            "claim": "John Williams called 3.75% inflation 'much too high.'",
+            "status": "unresolved",
+            "evidence_urls": [],
+            "note": "The snippets confirm Williams expects more rate hikes in 2027, but none contains the 'much too high' quote or a 3.75% inflation figure. The 3.75% figure may be confused with a rate level (a headline URL mentions 4.00 to 4.25)."
+          },
+          {
+            "claim": "Demand for AI goods now outruns supply and has become a lasting driver of prices.",
+            "status": "unresolved",
+            "evidence_urls": [
+              "https://chipdispatch.com/articles/4-00-to-4-25-ny-fed-s-williams-sees-more-hikes",
+              "https://qz.com/ny-fed-williams-rate-hikes-ai-inflation-121526"
+            ],
+            "note": "Snippets say Williams cites AI-driven demand and supply constraints as something that 'could' fuel inflation. That is weaker than the claim that it is now a lasting price driver, and the snippets do not show he said this."
+          },
+          {
+            "claim": "Traders see strong odds of another rate increase in January.",
+            "status": "unresolved",
+            "evidence_urls": [],
+            "note": "None of the snippets mentions market pricing or January odds. They cover only FOMC projections for 2027 hikes."
+          }
+        ],
+        "reception": null
+      },
+      "sources": [
+        {
+          "id": 203,
+          "title": "The New York Fed's leader expects more rate hikes in 2027.",
+          "publication": null,
+          "author": null,
+          "access": "headline",
+          "basis": "newsletter_brief",
+          "primary": true,
+          "angle": null
+        }
+      ]
+    },
+    {
+      "cluster_id": 70,
+      "article_ids": [
+        205
+      ],
+      "brief_ids": [
+        205
+      ],
+      "primary_id": 205,
+      "category": "news",
+      "score": 5.0,
+      "recommendation": "summary_sufficient",
+      "title": "OpenAI is turning to Chinese brands to grow its ad sales.",
+      "summary": "Per a newsletter brief, OpenAI confirmed it works with Chinese ad agencies to show ChatGPT users outside China ads from brands such as Trip.com and TCL. The brief notes Meta and Google have long used such agencies, and that China made up 11% of Meta's 2024 sales. The original was not read.",
+      "critique": "No deal terms, scale or regulatory context; the Meta figure is unverified context.",
+      "read_further_because": "",
+      "rationale": "A modest signal about ChatGPT's advertising monetisation, relevant to AI business, but the brief gives no scale or deal detail.",
+      "continuing": false,
+      "recap": null,
+      "backlog": false,
+      "verification": null,
+      "sources": [
+        {
+          "id": 205,
+          "title": "OpenAI is turning to Chinese brands to grow its ad sales.",
+          "publication": null,
+          "author": null,
+          "access": "headline",
+          "basis": "newsletter_brief",
+          "primary": true,
+          "angle": null
+        }
+      ]
+    },
+    {
+      "cluster_id": 71,
+      "article_ids": [
+        206
+      ],
+      "brief_ids": [
+        206
+      ],
+      "primary_id": 206,
+      "category": "news",
+      "score": 6.308,
+      "recommendation": "summary_sufficient",
+      "title": "AstraZeneca is paying up to $11.2 billion for rare obesity drugs.",
+      "summary": "A newsletter brief reports AstraZeneca is paying up to $11.2 billion for Rhythm Pharmaceuticals at $128 a share, a 48% premium. Rhythm's drug Imcivree is reportedly on pace for about $370 million a year. AstraZeneca reportedly expects the business to exceed $5 billion in yearly sales. The original was not read.",
+      "critique": "The $5 billion projection is second-hand ('reportedly') and no regulatory or closing detail is given.",
+      "read_further_because": "",
+      "rationale": "A sizable biotech M&A deal in rare obesity, relevant to biotech interests, but the brief lacks rationale, conditions and sourcing.",
+      "continuing": false,
+      "recap": null,
+      "backlog": false,
+      "verification": {
+        "findings": [
+          {
+            "claim": "AstraZeneca will pay up to $11.2 billion for Rhythm Pharmaceuticals",
+            "status": "supported",
+            "evidence_urls": [
+              "https://www.reuters.com/legal/litigation/astrazeneca-agrees-acquire-obesity-drugmaker-rhythm-112-billion-2026-12-15/",
+              "https://www.cnbc.com/2026/12/15/astrazeneca-to-buy-obesity-drugmaker-rhythm.html",
+              "https://www.theguardian.com/business/2026/dec/15/astrazeneca-buy-us-obesity-drugmaker-rhythm-pharmaceuticals"
+            ],
+            "note": "Reuters, CNBC, the Guardian, Pharmaceutical Technology and Quartz all report a deal worth up to $11.2 billion."
+          },
+          {
+            "claim": "The offer is $128 a share, a 48% premium",
+            "status": "unresolved",
+            "evidence_urls": [],
+            "note": "The supplied excerpts do not give a per-share price or a premium."
+          },
+          {
+            "claim": "Imcivree is on pace for about $370 million a year",
+            "status": "unresolved",
+            "evidence_urls": [],
+            "note": "None of the supplied excerpts mention Imcivree sales or a run rate."
+          }
+        ],
+        "reception": null
+      },
+      "sources": [
+        {
+          "id": 206,
+          "title": "AstraZeneca is paying up to $11.2 billion for rare obesity drugs.",
+          "publication": null,
+          "author": null,
+          "access": "headline",
+          "basis": "newsletter_brief",
+          "primary": true,
+          "angle": null
+        }
+      ]
+    },
+    {
+      "cluster_id": 75,
+      "article_ids": [
+        217
+      ],
+      "brief_ids": [
+        217
+      ],
+      "primary_id": 217,
+      "category": "news",
+      "score": 3.846,
+      "recommendation": "summary_sufficient",
+      "title": "Arctic Winter Sea Ice Hits Record Low for Second Year Running",
+      "summary": "A newsletter brief says the American Geophysical Union and university partners published their 21st annual Arctic report. It reports record-low winter sea ice for a second consecutive year. No figures or methods are given, and the supplied text is mostly aggregator boilerplate.",
+      "critique": "No numbers, methods or comparison values are in the brief.",
+      "read_further_because": "",
+      "rationale": "A notable climate-science headline, but the brief has no data. It is peripheral to the reader's main interests, so the summary is enough.",
+      "continuing": false,
+      "recap": null,
+      "backlog": false,
+      "verification": null,
+      "sources": [
+        {
+          "id": 217,
+          "title": "Arctic Winter Sea Ice Hits Record Low for Second Year Running",
+          "publication": null,
+          "author": null,
+          "access": "headline",
+          "basis": "newsletter_brief",
+          "primary": true,
+          "angle": null
+        }
+      ]
+    },
+    {
+      "cluster_id": 76,
+      "article_ids": [
+        218
+      ],
+      "brief_ids": [
+        218
+      ],
+      "primary_id": 218,
+      "category": "news",
+      "score": 4.308,
+      "recommendation": "summary_sufficient",
+      "title": "China's Oil Demand Seen Falling 8% in Record Drop, Sinopec Says",
+      "summary": "A newsletter brief reports that Sinopec expects China's oil demand to fall 8% in a record drop, with gasoline use down 9.5%. Sinopec reportedly links the decline to the war involving Iran. The original article was not read, and the brief gives no methodology.",
+      "critique": "The forecast has no methodology or context in the brief. The causal link to the Iran war is asserted without explanation.",
+      "read_further_because": "",
+      "rationale": "A potentially significant energy and economics signal, but the brief is headline-level with no supporting detail. It is only tangential to the reader's interests.",
+      "continuing": false,
+      "recap": null,
+      "backlog": false,
+      "verification": null,
+      "sources": [
+        {
+          "id": 218,
+          "title": "China's Oil Demand Seen Falling 8% in Record Drop, Sinopec Says",
+          "publication": null,
+          "author": null,
+          "access": "headline",
+          "basis": "newsletter_brief",
+          "primary": true,
+          "angle": null
+        }
+      ]
+    },
+    {
+      "cluster_id": 79,
+      "article_ids": [
+        221
+      ],
+      "brief_ids": [
+        221
+      ],
+      "primary_id": 221,
+      "category": "news",
+      "score": 3.538,
+      "recommendation": "summary_sufficient",
+      "title": "Confidence in US military slips amid Iran war: Survey",
+      "summary": "A newsletter brief reports a survey finding that the share of respondents with a great deal of trust in the US military fell from 70% in 2018 to 41%. The brief says the military still ranks highest among the institutions surveyed, and places this against an Iran war. Sponsor, sample and methodology are not given.",
+      "critique": "The survey sponsor, sample size, fieldwork dates and the comparison institutions are not stated, so the 'still highest' claim cannot be checked.",
+      "read_further_because": "",
+      "rationale": "Marginal fit with the reader's interests (international affairs weight is low). The brief gives one headline statistic and no methodology, so the figures cannot be judged beyond what is reported.",
+      "continuing": false,
+      "recap": null,
+      "backlog": false,
+      "verification": null,
+      "sources": [
+        {
+          "id": 221,
+          "title": "Confidence in US military slips amid Iran war: Survey",
+          "publication": null,
+          "author": null,
+          "access": "headline",
+          "basis": "newsletter_brief",
+          "primary": true,
+          "angle": null
+        }
+      ]
+    },
+    {
+      "cluster_id": 80,
+      "article_ids": [
+        230
+      ],
+      "brief_ids": [
+        230
+      ],
+      "primary_id": 230,
+      "category": "news",
+      "score": 4.769,
+      "recommendation": "summary_sufficient",
+      "title": "A Microsoft outage wiped out one in eight IndiGo flights.",
+      "summary": "A newsletter brief says a Microsoft cloud storage failure on Sunday knocked out IndiGo's booking and check-in systems. It reports that over 51,000 passengers were disrupted on Monday. Microsoft says service is restored and has ruled out a cyberattack.",
+      "critique": "The headline's 'one in eight flights' figure is not explained in the brief. No technical cause is given, and the date and source are unknown.",
+      "read_further_because": "",
+      "rationale": "A useful illustration of cloud concentration risk for software and IT resilience, but the brief gives no root cause or technical detail. The date is unknown.",
+      "continuing": false,
+      "recap": null,
+      "backlog": false,
+      "verification": null,
+      "sources": [
+        {
+          "id": 230,
+          "title": "A Microsoft outage wiped out one in eight IndiGo flights.",
+          "publication": null,
+          "author": null,
+          "access": "headline",
+          "basis": "newsletter_brief",
+          "primary": true,
+          "angle": null
+        }
+      ]
+    },
+    {
+      "cluster_id": 81,
+      "article_ids": [
+        231
+      ],
+      "brief_ids": [
+        231
+      ],
+      "primary_id": 231,
+      "category": "news",
+      "score": 3.769,
+      "recommendation": "summary_sufficient",
+      "title": "A top Fed official expects a few more rate hikes this spring.",
+      "summary": "A newsletter brief reports that St. Louis Fed President Alberto Musalem expects a few more rate hikes this spring. He called core inflation near 3.5% 'simply too high'. The Fed reportedly raised rates a quarter point last week, its second increase since September.",
+      "critique": "The brief is undated and unsourced, so the timing of 'last week' and 'this spring' cannot be placed. The claims are not verified against Fed decisions.",
+      "read_further_because": "",
+      "rationale": "Macro news with modest relevance to the reader's economics interest. The brief carries a quote and a few facts, nothing more.",
+      "continuing": false,
+      "recap": null,
+      "backlog": false,
+      "verification": null,
+      "sources": [
+        {
+          "id": 231,
+          "title": "A top Fed official expects a few more rate hikes this spring.",
+          "publication": null,
+          "author": null,
+          "access": "headline",
+          "basis": "newsletter_brief",
+          "primary": true,
+          "angle": null
+        }
+      ]
+    },
+    {
+      "cluster_id": 82,
+      "article_ids": [
+        232
+      ],
+      "brief_ids": [
+        232
+      ],
+      "primary_id": 232,
+      "category": "news",
+      "score": 4.308,
+      "recommendation": "summary_sufficient",
+      "title": "Saudi Arabia's oil output fell 12% amid Iran's tanker attacks.",
+      "summary": "A newsletter brief reports that Saudi Arabia told OPEC it pumped 9.3 million barrels a day in November, down from 10.6 million in October, about 12%. The brief attributes the fall to Iranian tanker attacks and says Iran has extended strikes to waters off the UAE.",
+      "critique": "The causal link to Iranian attacks is asserted without evidence. No OPEC document or independent source is cited, and the date is unknown.",
+      "read_further_because": "",
+      "rationale": "Geopolitically significant energy news, but it rests on a single undated brief. It has low topical fit with the reader's interests beyond a macro-economic angle.",
+      "continuing": false,
+      "recap": null,
+      "backlog": false,
+      "verification": {
+        "findings": [
+          {
+            "claim": "Saudi Arabia told OPEC it pumped 9.3 million barrels a day in November, down from 10.6 million in October.",
+            "status": "supported",
+            "evidence_urls": [
+              "https://unbiasedheadlines.com/article/saudi-arabia-reports-12-drop-in-november-crude-output-as-iranian-tanker-attacks",
+              "https://qz.com/saudi-arabia-crude-output-falls-iran-tanker-attacks-121426"
+            ],
+            "note": "Source 2 gives 9.3 million b/d in November versus October's 10.563 million (about 10.6 million). Source 0 confirms 9.3 million b/d for November."
+          },
+          {
+            "claim": "Saudi oil output fell 12% amid Iran's tanker attacks.",
+            "status": "supported",
+            "evidence_urls": [
+              "https://www.bloomberg.com/news/articles/2026-12-14/saudis-tell-opec-that-crude-production-retreated-12-last-month",
+              "https://qz.com/saudi-arabia-crude-output-falls-iran-tanker-attacks-121426",
+              "https://briev.ai/story/saudi-crude-production-slips-12-in-november-amid-heightened-cbd652d8"
+            ],
+            "note": "Bloomberg and others report a 12% drop in November amid a resurgence of Iranian tanker attacks. Source 2 says 'nearly 12%'. The causal link is the outlets' framing, not independently shown."
+          },
+          {
+            "claim": "Iran has extended its strikes to waters off the United Arab Emirates.",
+            "status": "unresolved",
+            "evidence_urls": [],
+            "note": "The supplied snippets mention Iranian tanker attacks but say nothing about the UAE or where the strikes occurred."
+          }
+        ],
+        "reception": null
+      },
+      "sources": [
+        {
+          "id": 232,
+          "title": "Saudi Arabia's oil output fell 12% amid Iran's tanker attacks.",
+          "publication": null,
+          "author": null,
+          "access": "headline",
+          "basis": "newsletter_brief",
+          "primary": true,
+          "angle": null
+        }
+      ]
+    },
+    {
+      "cluster_id": 83,
+      "article_ids": [
+        233
+      ],
+      "brief_ids": [
+        233
+      ],
+      "primary_id": 233,
+      "category": "news",
+      "score": 3.692,
+      "recommendation": "summary_sufficient",
+      "title": "Stellantis will idle nine plants to work off its unsold cars.",
+      "summary": "A newsletter brief says Stellantis will idle nine plants in the US, Canada and Mexico for up to eight weeks from January to clear unsold cars. It adds that Jeep inventory was about twice the industry norm last month and that the stock is down about 70% this year.",
+      "critique": "The inventory comparison and the 70% stock decline are unattributed. There is no detail on plants, models or financial impact.",
+      "read_further_because": "",
+      "rationale": "Business news on an industry the reader does not follow closely. The brief suffices for the gist.",
+      "continuing": false,
+      "recap": null,
+      "backlog": false,
+      "verification": null,
+      "sources": [
+        {
+          "id": 233,
+          "title": "Stellantis will idle nine plants to work off its unsold cars.",
+          "publication": null,
+          "author": null,
+          "access": "headline",
+          "basis": "newsletter_brief",
+          "primary": true,
+          "angle": null
+        }
+      ]
+    },
+    {
+      "cluster_id": 85,
+      "article_ids": [
+        236
+      ],
+      "brief_ids": [],
+      "primary_id": 236,
+      "category": "saved",
+      "score": 5.132,
+      "recommendation": "worth_skimming",
+      "title": "Where do the very talented women end up?",
+      "summary": "Tyler Cowen quotes the abstract of NBER paper w36123, which uses Norwegian and Swedish data. The paper reports that in 1970 women in many occupations exceeded men in cognitive ability by about 0.2σ. The authors attribute this to larger gender barriers in the most demanding jobs, and the gap was gone by 2020. They report that falling barriers mostly redistributed gains toward high-ability women rather than raising aggregate output much. Cowen adds little beyond saying it fits his intuitions.",
+      "critique": "Link-post with minimal commentary. Ability is proxied by male relatives' conscription scores, and the claims rest on the abstract alone, so the method cannot be assessed.",
+      "read_further_because": "",
+      "rationale": "A short, clear link-post that points to an interesting labour-economics paper. Only the abstract is available, and it has little to do with the reader's core interests. A skim of the abstract is enough.",
+      "continuing": false,
+      "recap": null,
+      "backlog": false,
+      "verification": null,
+      "sources": [
+        {
+          "id": 236,
+          "title": "Where do the very talented women end up?",
+          "publication": "Marginal Revolution",
+          "author": "Tyler Cowen",
+          "access": "full",
+          "basis": "article",
+          "primary": true,
+          "angle": null
+        }
+      ]
+    },
+    {
+      "cluster_id": 86,
+      "article_ids": [
+        237
+      ],
+      "brief_ids": [],
+      "primary_id": 237,
+      "category": "saved",
+      "score": 6.132,
+      "recommendation": "worth_skimming",
+      "title": "Child’s Play, by Sam Kriss",
+      "summary": "Sam Kriss's long Harper's essay visits San Francisco and the startup Cluely, founded by Roy Lee, whose AI overlay helps users cheat in Zoom meetings and interviews. Kriss uses Lee and the 'highly agentic' culture to argue for an emerging split between a permanent overclass and a useless underclass. He links this to rationalist AI-doom thinking such as 'AI 2027'. The supplied text is cut off before the rationalist section concludes.",
+      "critique": "Largely impressionistic and satirical. Specific claims such as the Planning Commission expulsion and the Amazon and Columbia anecdotes are unsourced in the text. The overclass/underclass thesis is asserted rather than demonstrated.",
+      "read_further_because": "Sharp cultural critique of Silicon Valley's agentic and AI-doom milieu, if you want that perspective.",
+      "rationale": "A literary, opinionated take on AI-era startup culture, with vivid reporting on Cluely. It is useful for cultural context but not for technical or practical insight. At 9,400 words it merits a skim, or a read if you enjoy Kriss's style.",
+      "continuing": false,
+      "recap": null,
+      "backlog": false,
+      "verification": {
+        "findings": [
+          {
+            "claim": "Cluely is a glitchy interface for ChatGPT and other AI models, used in Zoom meetings and sales calls.",
+            "status": "unresolved",
+            "evidence_urls": [],
+            "note": "The search results only cover the Child's Play horror film franchise. None mention Cluely."
+          },
+          {
+            "claim": "Cluely and Roy Lee were chased out of San Francisco by the Planning Commission.",
+            "status": "unresolved",
+            "evidence_urls": [],
+            "note": "The results contain nothing about Cluely, Roy Lee, or the San Francisco Planning Commission."
+          },
+          {
+            "claim": "Silicon Valley investors put $120 million into the Juicero smart juicer.",
+            "status": "unresolved",
+            "evidence_urls": [],
+            "note": "The results do not mention Juicero or its funding. They only cover the Child's Play films."
+          }
+        ],
+        "reception": null
+      },
+      "sources": [
+        {
+          "id": 237,
+          "title": "Child’s Play, by Sam Kriss",
+          "publication": "Harper's Magazine",
+          "author": "Sam Kriss",
+          "access": "full",
+          "basis": "article",
+          "primary": true,
+          "angle": null
+        }
+      ]
+    },
+    {
+      "cluster_id": 88,
+      "article_ids": [
+        239
+      ],
+      "brief_ids": [],
+      "primary_id": 239,
+      "category": "saved",
+      "score": 5.395,
+      "recommendation": "summary_sufficient",
+      "title": "Cells are very fast and crowded places",
+      "summary": "Ken Shirriff's 2011 blog post summarises points from Molecular Biology of the Cell and the 'Inner Life of a Cell' animation. It describes cells as crowded, with small molecules diffusing and colliding extremely fast. It also cites kinesin stepping at about 100 steps per second and ATP synthase spinning at up to 700 rev/s. The figures are attributed to the textbook and cited papers, and the author is a non-specialist presenting his own learning.",
+      "critique": "Written by a non-specialist from a textbook of the period, with approximate figures and analogies in mixed units. Some of the cited links may be dead.",
+      "read_further_because": "",
+      "rationale": "A clear, engaging explainer, but it is old and basic for someone with a life-sciences background. The key facts, that cells are crowded and molecular motion is fast, can be absorbed from the summary.",
+      "continuing": false,
+      "recap": null,
+      "backlog": false,
+      "verification": null,
+      "sources": [
+        {
+          "id": 239,
+          "title": "Cells are very fast and crowded places",
+          "publication": "Ken Shirriff's blog",
+          "author": "Ken Shirriff",
+          "access": "full",
+          "basis": "article",
+          "primary": true,
+          "angle": null
+        }
+      ]
+    }
+  ],
+  "overflow": [
+    221
+  ]
+}
