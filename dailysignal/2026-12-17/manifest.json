@@ -1,0 +1,110 @@
+{
+  "date": "2026-12-17",
+  "run_id": 8,
+  "episode_id": 3,
+  "fixture": false,
+  "duration_seconds": 788.6,
+  "chapters": [
+    {
+      "segment_id": "intro",
+      "title": "Introduction",
+      "start": 0.0,
+      "ts": "0:00"
+    },
+    {
+      "segment_id": "anthropic-agent-scaling",
+      "title": "Anthropic: 43,000 agents and the 'team scaling factor'",
+      "start": 41.13,
+      "ts": "0:41"
+    },
+    {
+      "segment_id": "baker-blacklight-rng",
+      "title": "AI screen flags about 500 papers, including a Baker Nature paper, for random-number-like data",
+      "start": 172.7,
+      "ts": "2:52"
+    },
+    {
+      "segment_id": "deepmind-ai-in-science",
+      "title": "Google DeepMind's 'AI in science: early insights'",
+      "start": 284.73,
+      "ts": "4:44"
+    },
+    {
+      "segment_id": "state-ags-frontier-ai",
+      "title": "State attorneys general say existing law already covers frontier AI",
+      "start": 363.45,
+      "ts": "6:03"
+    },
+    {
+      "segment_id": "agent-dossiers-privacy",
+      "title": "AI agents build personal dossiers in four hours for about $16",
+      "start": 445.08,
+      "ts": "7:25"
+    },
+    {
+      "segment_id": "medical-imaging-ai-governance",
+      "title": "A governance framework for medical imaging AI in Australia",
+      "start": 511.16,
+      "ts": "8:31"
+    },
+    {
+      "segment_id": "anthropic-recruitment-operation",
+      "title": "Anthropic disrupts a deceptive Russian recruitment operation",
+      "start": 567.6,
+      "ts": "9:27"
+    },
+    {
+      "segment_id": "quick-hits-news",
+      "title": "Quick hits: AI forecasts, FDA-style AI agency, bank cyber threats",
+      "start": 623.96,
+      "ts": "10:23"
+    },
+    {
+      "segment_id": "ukraine-and-opinion-saved",
+      "title": "Saved: Applebaum on Trump and Putin; Cowen's Isaacson conversation",
+      "start": 689.07,
+      "ts": "11:29"
+    },
+    {
+      "segment_id": "picks",
+      "title": "Best reading",
+      "start": 728.67,
+      "ts": "12:08"
+    },
+    {
+      "segment_id": "outro",
+      "title": "Close",
+      "start": 777.73,
+      "ts": "12:57"
+    }
+  ],
+  "tts": "gemini:gemini-3.8-flash-lite-tts",
+  "voices": {
+    "analyst": "Kore",
+    "editor": "Charon"
+  },
+  "music": {
+    "intro": "original generated chime (CC0)",
+    "outro": "original generated chime (CC0)"
+  },
+  "loudness": {
+    "measured_input_lufs": "-18.29",
+    "target_lufs": -16.0,
+    "true_peak_target": -1.0
+  },
+  "dropped_segments": [],
+  "files": [
+    "daily-briefing.md",
+    "editorial.json",
+    "episode.mp3",
+    "script.json",
+    "show-notes.md",
+    "transcript.md",
+    "manifest.json",
+    "index.html"
+  ],
+  "models": {
+    "compose": "anthropic:claude-sonnet-5-5",
+    "script": "anthropic:claude-sonnet-5-5"
+  }
+}

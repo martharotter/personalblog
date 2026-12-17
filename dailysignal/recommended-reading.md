@@ -1,7 +1,11 @@
 # Recommended reading
 
-## Unread (8)
+## Unread (12)
 
+- 2026-12-17 · [AI finds errors in Nobel winner David Baker's Nature paper, flags fraud in over 500 other research - India Today](<https://www.indiatoday.in/science/story/ai-finds-errors-in-nobel-winner-david-bakers-nature-paper-flags-fraud-in-over-500-other-research-3062268-2026-12-16>) — Worth reading · indiatoday.in
+- 2026-12-17 · [AI in science: early insights](<https://marginalrevolution.com/marginalrevolution/2026/12/ai-in-science-early-insights.html>) — Worth skimming · Marginal Revolution
+- 2026-12-17 · [Evidence from scaling agents at Anthropic](<https://www.anthropic.com/institute/scaling-agents?utm_source=Generative_AI&utm_medium=Newsletter&utm_campaign=ai-just-infiltrated-a-major-war&_bhlid=a4b411cc0889de199a0e60e474a6afd675706492>) — Worth reading
+- 2026-12-17 · [State AGs say they don’t need new laws to rein in frontier AI \| TechCrunch](<https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/>) — Worth reading · techcrunch.com
 - 2026-12-16 · [Child’s Play, by Sam Kriss](<https://harpers.org/archive/2026/03/childs-play-sam-kriss-ai-startup-roy-lee/>) — Worth skimming · Harper's Magazine
 - 2026-12-15 · [Tracing the thoughts of a large language model](<https://www.anthropic.com/research/tracing-thoughts-language-model>) — Worth reading · www.anthropic.com
 - 2026-12-15 · [The Other AI Balance Sheet](<https://www.thediff.co/archive/the-other-ai-balance-sheet/>) — Worth skimming · The Diff

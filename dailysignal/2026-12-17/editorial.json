@@ -1,0 +1,801 @@
+{
+  "date": "2026-12-17",
+  "fixture": false,
+  "briefing": {
+    "title": "AI integrity, agent scaling and the legal push on frontier AI",
+    "overview": "A lighter day for the reader's core domains. Lead with Anthropic's agent-scaling report, the Baker/Blacklight research-integrity story and Google DeepMind's AI-in-science paper. Then cover the state AG lawsuit, agent privacy risks and medical imaging AI governance. Newsletter briefs and lower-value items get a sentence each or are left out.",
+    "segments": [
+      {
+        "segment_id": "anthropic-agent-scaling",
+        "category": "news",
+        "headline": "Anthropic: 43,000 agents and the 'team scaling factor'",
+        "article_ids": [
+          280
+        ],
+        "primary_article_id": 280,
+        "key_points": [
+          "About 43,000 concurrent agents in October 2026 against about 5,300 employees, per Anthropic's own page (verified against the primary).",
+          "Agents reportedly author over 90% of merged code; only a secondary source supports this.",
+          "Larger teams reach performance levels faster: a 100-agent team hit 95% of its final score about 10 times faster than a 10-agent team. This is not independently checkable.",
+          "Early antibody-design and microscopy tests are relevant to life sciences but are not validated lab outcomes."
+        ],
+        "critique": "All figures are measured internally with no replication. Claude itself estimates work durations, and the author concedes volume overstates productivity. The post is promotional.",
+        "reading_advice": "Worth reading for the team scaling factor method and the antibody-design test, with scepticism about the self-reported metrics.",
+        "target_words": 450,
+        "priority": 1,
+        "continuing_story_recap": null
+      },
+      {
+        "segment_id": "baker-blacklight-rng",
+        "category": "discovery",
+        "headline": "AI screen flags about 500 papers, including a Baker Nature paper, for random-number-like data",
+        "article_ids": [
+          301
+        ],
+        "primary_article_id": 301,
+        "key_points": [
+          "Blacklight reportedly scanned over a million papers and flagged about 500 whose numbers match pseudorandom generator output.",
+          "A May 2026 Nature paper co-authored by David Baker is among them. Baker apologised and shared interim remeasured data. Whether he has opened an investigation is unconfirmed.",
+          "Ole Kiehn reportedly acknowledged a random number generator overwrote original data in his paper, and Dan Elton independently found similar anomalies.",
+          "The headline says 'fraud', but the article says the patterns do not establish misconduct."
+        ],
+        "critique": "The methodology is unpublished and no primary report is linked. Coverage is mostly Indian and tech outlets, with no independent expert reaction.",
+        "reading_advice": "Read for the story, but wait for Blacklight to publish its method before drawing conclusions about structural biology or protein design data.",
+        "target_words": 420,
+        "priority": 2,
+        "continuing_story_recap": null
+      },
+      {
+        "segment_id": "deepmind-ai-in-science",
+        "category": "saved",
+        "headline": "Google DeepMind's 'AI in science: early insights'",
+        "article_ids": [
+          290
+        ],
+        "primary_article_id": 290,
+        "key_points": [
+          "Draws on about 1 million Gemini interactions, 185,000+ agent trajectories, 22,000+ specialised tools and a survey of 1,600+ scientists.",
+          "Reports broad adoption across tasks and subfields. The Google blog puts it at 54% of scientific tasks.",
+          "Bottlenecks are reportedly shifting downstream toward verification.",
+          "The 8-hours-a-week saving is self-reported and could not be verified."
+        ],
+        "critique": "The data come from Google's own products and the productivity gains are self-reported. Tyler Cowen's post adds nothing beyond the abstract.",
+        "reading_advice": "Skim the full paper, not the blog post, focusing on task-level breakdowns and the verification-bottleneck discussion.",
+        "target_words": 300,
+        "priority": 3,
+        "continuing_story_recap": null
+      },
+      {
+        "segment_id": "state-ags-frontier-ai",
+        "category": "discovery",
+        "headline": "State attorneys general say existing law already covers frontier AI",
+        "article_ids": [
+          299
+        ],
+        "primary_article_id": 299,
+        "key_points": [
+          "Bipartisan state AGs have sued major US and Chinese AI firms, invoking public nuisance, negligence, abnormally dangerous activity and COPPA.",
+          "They seek a halt to new high-risk AI development and release until independently verified safe, plus evaluators and incident disclosure.",
+          "Verification could confirm that this is the AGs' stated position, but not the full defendant list or the bipartisan makeup.",
+          "Allegations are unproven and Anthropic disputes them."
+        ],
+        "critique": "This is a report on allegations, not an assessment of whether the untested legal theories will succeed. Most named firms had not commented.",
+        "reading_advice": "Worth reading for the legal theory, which could shape liability for AI products, including health applications.",
+        "target_words": 340,
+        "priority": 4,
+        "continuing_story_recap": null
+      },
+      {
+        "segment_id": "agent-dossiers-privacy",
+        "category": "discovery",
+        "headline": "AI agents build personal dossiers in four hours for about $16",
+        "article_ids": [
+          300
+        ],
+        "primary_article_id": 300,
+        "key_points": [
+          "A pre-print from ETH Zürich, Cedar Research and METR reports agents building dossiers on volunteers from public sources.",
+          "Agents cost roughly US$16 per dossier, against private investigators averaging US$72 an hour.",
+          "Almost all dossiers contained an error, and 13% of 366 wrong claims could cause major harm."
+        ],
+        "critique": "The pre-print is unnamed and not peer-reviewed. The sample is small and the cost comparison is the authors' own.",
+        "reading_advice": "Skim the CBC piece, and find the pre-print if agent privacy matters to your health-data work.",
+        "target_words": 280,
+        "priority": 5,
+        "continuing_story_recap": null
+      },
+      {
+        "segment_id": "medical-imaging-ai-governance",
+        "category": "discovery",
+        "headline": "A governance framework for medical imaging AI in Australia",
+        "article_ids": [
+          296
+        ],
+        "primary_article_id": 296,
+        "key_points": [
+          "The PLOS Digital Health study reviewed 156 documents from 2018 to 2025.",
+          "The non-binding framework links ethics, lifecycle checkpoints and Australian regulation, including TGA SaMD rules.",
+          "It is untested and no pilot results are reported."
+        ],
+        "critique": "It is a conceptual framework with no clinical evaluation and limited transferability beyond Australia.",
+        "reading_advice": "Skim it only if you want a comparison point against the EU AI Act and MDR.",
+        "target_words": 220,
+        "priority": 6,
+        "continuing_story_recap": null
+      },
+      {
+        "segment_id": "anthropic-recruitment-operation",
+        "category": "news",
+        "headline": "Anthropic disrupts a deceptive Russian recruitment operation",
+        "article_ids": [
+          278
+        ],
+        "primary_article_id": 278,
+        "key_points": [
+          "Anthropic says a Moscow-fronted operation used Claude to recruit vulnerable foreign nationals into Russian military contracts.",
+          "About 190 recruits were in the pipeline, 61 were processed for visas and at least 15 arrived in Russia.",
+          "Anthropic banned the accounts and shared indicators."
+        ],
+        "critique": "The findings are self-reported and the underlying records are not shared. Some financial claims are unconfirmed even by the authors.",
+        "reading_advice": "Skim only the key findings. It is a useful misuse case study but peripheral to your domains.",
+        "target_words": 200,
+        "priority": 7,
+        "continuing_story_recap": null
+      },
+      {
+        "segment_id": "quick-hits-news",
+        "category": "news",
+        "headline": "Quick hits: AI forecasts, FDA-style AI agency, bank cyber threats",
+        "article_ids": [
+          254,
+          298,
+          302
+        ],
+        "primary_article_id": 298,
+        "key_points": [
+          "A Ground News brief says an Anthropic co-founder predicts 2027 AI progress could feel ten times this year's, and Musk agrees. No evidence is offered.",
+          "CNBC: Rep. Landsman plans the FAIR Act, an FDA-like agency to license general-purpose AI models, with penalties up to $10 million. It is not yet introduced and similar bills have failed.",
+          "Mint relaying Group-IB: AI-agent intrusions reportedly compromised six banks and nine payment firms. The figures are third-hand and the framing is alarmist."
+        ],
+        "critique": "All three are thin: a forecast from an interested party, a sponsor preview of an unintroduced bill, and second-hand vendor figures.",
+        "reading_advice": "The headlines are enough for all three.",
+        "target_words": 240,
+        "priority": 8,
+        "continuing_story_recap": null
+      },
+      {
+        "segment_id": "ukraine-and-opinion-saved",
+        "category": "saved",
+        "headline": "Saved: Applebaum on Trump and Putin; Cowen's Isaacson conversation",
+        "article_ids": [
+          292,
+          288
+        ],
+        "primary_article_id": 292,
+        "key_points": [
+          "Anne Applebaum argues in The Atlantic that Trump's G20 remarks echoed Russian propaganda and that US policy encourages Putin to keep fighting.",
+          "Tyler Cowen promotes his podcast with Walter Isaacson, which touches on AI research tools at Boswell & Co.",
+          "Kyiv missile attack and Macron's Freyja remarks are covered only by newsletter briefs and were left out."
+        ],
+        "critique": "Applebaum's piece is one-sided opinion with unverified casualty data. Cowen's post is a promotional teaser.",
+        "reading_advice": "Skip both unless you follow Ukraine policy or Isaacson's biographies. The Atlantic column is clear if you want the argument.",
+        "target_words": 150,
+        "priority": 9,
+        "continuing_story_recap": null
+      }
+    ],
+    "top_picks": [
+      {
+        "article_id": 280,
+        "reason": "A rare quantitative look at multi-agent scaling, including an antibody-design test relevant to life sciences. Read it with the self-reporting caveats in mind."
+      },
+      {
+        "article_id": 301,
+        "reason": "A potentially significant research-integrity story touching structural biology and AI in science. Wait for the method to be published."
+      },
+      {
+        "article_id": 290,
+        "reason": "A large dataset on AI use in science and the shift toward verification bottlenecks. Skim the full paper."
+      }
+    ],
+    "overflow_article_ids": [
+      246,
+      247
+    ],
+    "allocation_note": "Saved articles are scarce and low in relevance, so saved airtime is about 20% rather than 50%. Strong discovery items on research integrity, AI liability and privacy took more airtime than the 10% target. The briefs on Kyiv and Macron are in overflow, and the plan runs about 2,600 words with no padding."
+  },
+  "allocation": {
+    "planned_words": {
+      "news": 890,
+      "saved": 450,
+      "discovery": 1260
+    },
+    "planned_share": {
+      "news": 34,
+      "saved": 17,
+      "discovery": 48
+    },
+    "note": "Saved articles are scarce and low in relevance, so saved airtime is about 20% rather than 50%. Strong discovery items on research integrity, AI liability and privacy took more airtime than the 10% target. The briefs on Kyiv and Macron are in overflow, and the plan runs about 2,600 words with no padding."
+  },
+  "clusters": [
+    {
+      "cluster_id": 90,
+      "article_ids": [
+        246
+      ],
+      "brief_ids": [
+        246
+      ],
+      "primary_id": 246,
+      "category": "news",
+      "score": 4.154,
+      "recommendation": "summary_sufficient",
+      "title": "Russian missile attack kills seven in Kyiv, Zelenskiy says Moscow hurting peace efforts",
+      "summary": "A newsletter brief (original article not read) reports that a Russian missile attack on Kyiv killed seven and injured at least 10, per Mayor Klitschko. It reportedly hit on the first day of a 500-for-500 prisoner swap. Zelenskiy is quoted saying Moscow is hurting peace efforts.",
+      "critique": "Casualty figures are early and may change. Zelenskiy's attribution of blame is a political claim and the brief gives no supporting detail.",
+      "read_further_because": "",
+      "rationale": "A significant war development, but outside the reader's core interests (international affairs weight 5). The brief offers only the headline facts, so nothing further can be gained from it.",
+      "continuing": false,
+      "recap": null,
+      "backlog": false,
+      "verification": null,
+      "sources": [
+        {
+          "id": 246,
+          "title": "Russian missile attack kills seven in Kyiv, Zelenskiy says Moscow hurting peace efforts",
+          "publication": null,
+          "author": null,
+          "access": "headline",
+          "basis": "newsletter_brief",
+          "primary": true,
+          "angle": null
+        }
+      ]
+    },
+    {
+      "cluster_id": 91,
+      "article_ids": [
+        247
+      ],
+      "brief_ids": [
+        247
+      ],
+      "primary_id": 247,
+      "category": "news",
+      "score": 4.0,
+      "recommendation": "summary_sufficient",
+      "title": "Macron backs Zelenskyy in rebuke to Trump, touts anti-ballistic missile progress",
+      "summary": "A newsletter brief (original article not read) says Macron backed Zelenskyy in a rebuke to Trump. He also touted progress on Freyja, a French anti-ballistic missile system meant as a cheaper alternative to the US Patriot. Freyja is still in development, and Macron urged allies to send existing interceptors to Kyiv.",
+      "critique": "The 'rebuke' framing is not substantiated in the brief. There are no details on Freyja's specifications, cost or timeline.",
+      "read_further_because": "",
+      "rationale": "Mostly geopolitical and defence news, only tangentially relevant to the reader's interests. The brief lacks specifics on Freyja or on what Trump said, so it cannot support a deeper read.",
+      "continuing": false,
+      "recap": null,
+      "backlog": false,
+      "verification": null,
+      "sources": [
+        {
+          "id": 247,
+          "title": "Macron backs Zelenskyy in rebuke to Trump, touts anti-ballistic missile progress",
+          "publication": null,
+          "author": null,
+          "access": "headline",
+          "basis": "newsletter_brief",
+          "primary": true,
+          "angle": null
+        }
+      ]
+    },
+    {
+      "cluster_id": 97,
+      "article_ids": [
+        254
+      ],
+      "brief_ids": [
+        254
+      ],
+      "primary_id": 254,
+      "category": "news",
+      "score": 4.385,
+      "recommendation": "summary_sufficient",
+      "title": "‘Get some Sleep over Christmas’: Anthropic Co-Founder Predicts Dramatic AI Progress in 2027, Elon Musk Agrees",
+      "summary": "A Ground News newsletter brief says an Anthropic co-founder predicts AI progress in 2027 could feel like ten times this year, as AI changes how scientists and robotics researchers work. Elon Musk reportedly agrees. The brief cites no supporting evidence.",
+      "critique": "Musk's agreement is not independent evidence, and the prediction is not supported by anything in the brief.",
+      "read_further_because": "",
+      "rationale": "It is a forecast headline from someone with an interest in the outcome. The brief offers no data, so the headline captures what there is to know.",
+      "continuing": false,
+      "recap": null,
+      "backlog": false,
+      "verification": null,
+      "sources": [
+        {
+          "id": 254,
+          "title": "‘Get some Sleep over Christmas’: Anthropic Co-Founder Predicts Dramatic AI Progress in 2027, Elon Musk Agrees",
+          "publication": null,
+          "author": null,
+          "access": "headline",
+          "basis": "newsletter_brief",
+          "primary": true,
+          "angle": null
+        }
+      ]
+    },
+    {
+      "cluster_id": 99,
+      "article_ids": [
+        278
+      ],
+      "brief_ids": [],
+      "primary_id": 278,
+      "category": "news",
+      "score": 5.632,
+      "recommendation": "worth_skimming",
+      "title": "Disrupting a deceptive recruitment operation",
+      "summary": "Anthropic, with a section from Meta and a reference to OpenAI's parallel report, describes a Moscow-fronted operation (Skala Technologies, tracked as GTG-23003). It says the operation used Claude to recruit vulnerable foreign nationals into Russian military contracts under deceptive terms, and that Claude was used for a CRM, scripts, routing, payroll and a surveillance app. Reported figures are about 190 recruits in the pipeline, 61 processed for visas, at least 15 arrived in Russia and one enlistment. Anthropic says it banned the accounts and shared indicators. The findings come from the company's own investigation and are not independently verified.",
+      "critique": "The findings are self-reported and the underlying records are not shared. Several financial claims are unconfirmed even by the authors. The text is truncated, and the closing call for industry collaboration is also a corporate positioning message.",
+      "read_further_because": "",
+      "rationale": "This is a useful concrete case study of AI misuse and threat-intelligence practice, but it is a company-sourced report with limited relevance to the reader's core domains. Skimming the key findings is enough.",
+      "continuing": false,
+      "recap": null,
+      "backlog": false,
+      "verification": null,
+      "sources": [
+        {
+          "id": 278,
+          "title": "Disrupting a deceptive recruitment operation",
+          "publication": null,
+          "author": null,
+          "access": "full",
+          "basis": "article",
+          "primary": true,
+          "angle": null
+        }
+      ]
+    },
+    {
+      "cluster_id": 101,
+      "article_ids": [
+        280
+      ],
+      "brief_ids": [],
+      "primary_id": 280,
+      "category": "news",
+      "score": 6.684,
+      "recommendation": "worth_reading",
+      "title": "Evidence from scaling agents at Anthropic",
+      "summary": "Anthropic reports that about 43,000 agents ran concurrently in October 2026, against about 5,300 employees, and that agents author over 90% of merged code changes. It introduces a 'team scaling factor' and reports that in 14 internal tests larger teams reached performance levels much faster, with a 100-agent team reaching 95% of its final score about 10 times faster than a 10-agent team. Early tests in antibody design and microscopy are described as showing benefits beyond AI R&D. All figures are self-measured, and the company itself notes that volume overstates productivity.",
+      "critique": "Everything is measured internally with no replication. Work-duration estimates are produced by Claude itself, and the author concedes volume metrics overstate gains. The drug-design and microscopy tests are not validated lab outcomes, and the post is promotional.",
+      "read_further_because": "The team scaling factor method and the drug-design test are directly relevant to AI in life sciences.",
+      "rationale": "It offers a rare quantitative look at multi-agent scaling in practice, including the drug-design test, which is relevant to an AI and life-sciences reader. The self-reported metrics and Claude-generated time estimates call for caution.",
+      "continuing": false,
+      "recap": null,
+      "backlog": false,
+      "verification": {
+        "findings": [
+          {
+            "claim": "Anthropic's most-used internal agent platform had about 43,000 agents running at any one time in October 2026, versus about 5,300 employees.",
+            "status": "supported",
+            "evidence_urls": [
+              "https://www.anthropic.com/institute/scaling-agents",
+              "https://archive.li/9ZY6r"
+            ],
+            "note": "Anthropic's own page states this nearly verbatim, and an archived copy matches. Secondary sources repeat it."
+          },
+          {
+            "claim": "Agents author over 90% of changes merged into Anthropic's main codebase.",
+            "status": "unresolved",
+            "evidence_urls": [
+              "https://techbytes.app/posts/evidence-from-scaling-agents-at-anthropic/"
+            ],
+            "note": "Only a secondary source (Tech Bytes) mentions '90% of merged code'. The snippet does not say 'over 90%' or 'main codebase', and no primary-source text on this figure was supplied."
+          },
+          {
+            "claim": "Larger agent teams reach a given performance level many times faster for only a little more computing power, per Anthropic's tests.",
+            "status": "unresolved",
+            "evidence_urls": [
+              "https://assets.claude.com/0cc541ea7ca88ae952caee54060fba473d45947d.pdf",
+              "https://cellcog.ai/blog/anthropic-agent-teams-scaling/"
+            ],
+            "note": "The results confirm a 'team scaling factor' and say scaling agent teams improves capabilities predictably, with a factor range of 0.38 to 0.91. They give no data on speedups or compute costs, so the specific claim cannot be checked."
+          }
+        ],
+        "reception": "Secondary coverage (Tech Bytes, CellCog) mostly repeats the report's headline figures, such as 43,000 agents against 5,300 staff, and the team scaling factor. The snippets show no critical or independent assessment."
+      },
+      "sources": [
+        {
+          "id": 280,
+          "title": "Evidence from scaling agents at Anthropic",
+          "publication": null,
+          "author": null,
+          "access": "full",
+          "basis": "article",
+          "primary": true,
+          "angle": null
+        }
+      ]
+    },
+    {
+      "cluster_id": 104,
+      "article_ids": [
+        288
+      ],
+      "brief_ids": [],
+      "primary_id": 288,
+      "category": "saved",
+      "score": 4.194,
+      "recommendation": "summary_sufficient",
+      "title": "My excellent Conversation with Walter Isaacson",
+      "summary": "Tyler Cowen promotes his Conversations with Tyler episode with biographer Walter Isaacson. Topics include AI research tools at Isaacson's firm Boswell & Co, Musk, Jobs, Leonardo, Einstein and Kissinger. The post quotes an excerpt on Leonardo's motives and Isaacson's New Orleans upbringing. Cowen recommends the episode and says the opening is the slowest part.",
+      "critique": "The post is promotional and its recommendation is Cowen's own opinion. Isaacson's quote calling it his most self-reflective interview is self-praise.",
+      "read_further_because": "",
+      "rationale": "This is a teaser for a podcast, and only a short excerpt was supplied. Only the AI-tools segment touches the reader's interests, and it is not detailed here. Listen to the episode only if the biography topics appeal.",
+      "continuing": false,
+      "recap": null,
+      "backlog": false,
+      "verification": null,
+      "sources": [
+        {
+          "id": 288,
+          "title": "My excellent Conversation with Walter Isaacson",
+          "publication": "Marginal Revolution",
+          "author": "Tyler Cowen",
+          "access": "full",
+          "basis": "article",
+          "primary": true,
+          "angle": null
+        }
+      ]
+    },
+    {
+      "cluster_id": 105,
+      "article_ids": [
+        290
+      ],
+      "brief_ids": [],
+      "primary_id": 290,
+      "category": "saved",
+      "score": 6.861,
+      "recommendation": "worth_skimming",
+      "title": "AI in science: early insights",
+      "summary": "Tyler Cowen quotes the abstract of a Google DeepMind paper on AI in science. The paper draws on about 1 million Gemini interactions, 185,000+ Antigravity agent trajectories, a database of 22,000+ specialised AI tools and a survey of 1,600+ scientists. It reports broad adoption, complementarity between LLMs, agents and specialised tools, and self-reported savings of about 8 hours a week. It also says bottlenecks are shifting downstream toward verification.",
+      "critique": "The usage logs come from Google's own products, and the productivity gains are self-reported. The blog post adds no analysis beyond the abstract.",
+      "read_further_because": "The full paper may give task-level breakdowns of AI use across fields and details on verification bottlenecks.",
+      "rationale": "The topic matches the reader's AI-in-science interest, and the dataset is large and the verification-bottleneck framing is useful. Only the abstract was seen, and the data are vendor-sourced and self-reported, so the full paper deserves a skim rather than a close read.",
+      "continuing": false,
+      "recap": null,
+      "backlog": false,
+      "verification": {
+        "findings": [
+          {
+            "claim": "AI is used in a majority of scientific tasks and in almost all scientific subfields.",
+            "status": "supported",
+            "evidence_urls": [
+              "https://arxiv.org/abs/2609.28504",
+              "https://marginalrevolution.com/marginalrevolution/2026/12/ai-in-science-early-insights.html",
+              "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/"
+            ],
+            "note": "The arxiv abstract states this verbatim. The Google blog gives a consistent figure: 54% of all scientific tasks, and 79% for tasks most common in published research."
+          },
+          {
+            "claim": "LLMs, agents and specialised tools have little task overlap and may mutually reinforce each other.",
+            "status": "unresolved",
+            "evidence_urls": [
+              "https://wpnews.pro/news/ai-in-science-early-insights"
+            ],
+            "note": "The only related snippet is truncated and mentions LLMs and specialized models without describing task overlap or mutual reinforcement. It neither confirms nor refutes the claim."
+          },
+          {
+            "claim": "Scientists report about 8 hours per week saved by AI users, and two thirds say they can answer questions previously impractical or impossible.",
+            "status": "unresolved",
+            "evidence_urls": [],
+            "note": "None of the supplied results mention hours saved per week or the share of scientists able to answer previously impractical questions."
+          }
+        ],
+        "reception": "Coverage is limited to a blog post and aggregator summaries that repeat the abstract's headline findings, such as broad adoption and nearly half of scientists using AI daily. No critical assessment appears in the results."
+      },
+      "sources": [
+        {
+          "id": 290,
+          "title": "AI in science: early insights",
+          "publication": "Marginal Revolution",
+          "author": "Tyler Cowen",
+          "access": "full",
+          "basis": "article",
+          "primary": true,
+          "angle": null
+        }
+      ]
+    },
+    {
+      "cluster_id": 107,
+      "article_ids": [
+        292
+      ],
+      "brief_ids": [],
+      "primary_id": 292,
+      "category": "saved",
+      "score": 4.861,
+      "recommendation": "summary_sufficient",
+      "title": "Trump Should Stop Helping Putin",
+      "summary": "In The Atlantic, Anne Applebaum argues that Trump's G20 statements repeated Russian propaganda and that US policies (sanctions relief, aid cuts, delayed Patriot deliveries) encourage Putin to keep fighting. She disputes his '28 percent' territory claim with her own figures and cites Russian losses of 700,000 from hacked statistics. She calls for ending the US-led negotiations.",
+      "critique": "Rhetorical and one-sided, with loaded language. The casualty data's provenance is unverified, and the policy claims depend on hyperlinks that were not checked.",
+      "read_further_because": "",
+      "rationale": "This is a clear, well-linked opinion column on a topic of modest weight for this reader. The Substack version (item 291) repeats it, so reading it once is enough.",
+      "continuing": false,
+      "recap": null,
+      "backlog": false,
+      "verification": null,
+      "sources": [
+        {
+          "id": 292,
+          "title": "Trump Should Stop Helping Putin",
+          "publication": "The Atlantic",
+          "author": "Anne Applebaum",
+          "access": "full",
+          "basis": "article",
+          "primary": true,
+          "angle": null
+        }
+      ]
+    },
+    {
+      "cluster_id": 109,
+      "article_ids": [
+        296
+      ],
+      "brief_ids": [],
+      "primary_id": 296,
+      "category": "discovery",
+      "score": 5.789,
+      "recommendation": "worth_skimming",
+      "title": "How researchers plan to make medical imaging AI safer and fairer",
+      "summary": "News-Medical summarises a PLOS Digital Health study proposing a conceptual, non-binding governance framework for task-specific AI in Australian medical imaging. It is based on a review of 156 documents (2018-2025). The framework links ethics, lifecycle checkpoints and Australian regulation (Privacy Principles, My Health Records Act, TGA SaMD). It is untested; pilots are proposed but not reported.",
+      "critique": "Conceptual framework with no empirical or clinical evaluation. No pilot results. Limited transferability beyond Australia. The original paper was not read. The summary does not say how the requirements would be measured or weighted.",
+      "read_further_because": "Useful if you work on imaging AI lifecycle governance or SaMD compliance, and want to compare it with the EU AI Act and MDR.",
+      "rationale": "Relevant to medical AI governance, with a clear structure and a gap analysis of existing principles. However, it is a conceptual, Australia-specific framework with no validation, and it is only a press-style summary.",
+      "continuing": false,
+      "recap": null,
+      "backlog": false,
+      "verification": null,
+      "sources": [
+        {
+          "id": 296,
+          "title": "How researchers plan to make medical imaging AI safer and fairer",
+          "publication": "news-medical.net",
+          "author": "Dr Priyom Bose; Ph D",
+          "access": "full",
+          "basis": "article",
+          "primary": true,
+          "angle": null
+        }
+      ]
+    },
+    {
+      "cluster_id": 111,
+      "article_ids": [
+        298
+      ],
+      "brief_ids": [],
+      "primary_id": 298,
+      "category": "discovery",
+      "score": 5.474,
+      "recommendation": "summary_sufficient",
+      "title": "AI oversight bill proposes an FDA-like regulatory agency for industry",
+      "summary": "CNBC reports that Rep. Greg Landsman (D-Ohio) plans to introduce the FAIR Act, creating an independent FDA-like agency with five Senate-confirmed commissioners to license general-purpose AI models. It would impose civil penalties up to $10 million, make criminal referrals and require notice within 30 days of autonomous breaches or major model changes. The bill must be reintroduced in the next Congress, and similar proposals have so far failed.",
+      "critique": "A single-outlet account of a sponsor's preview. No bill text, no definitions of 'general-purpose model' or 'autonomous breach', and little substantive counterargument. The political outlook is not analysed.",
+      "read_further_because": "",
+      "rationale": "A useful marker of the US regulatory debate, with an FDA analogy that is relevant to a medtech-literate reader. But it is a not-yet-introduced bill with little chance of near-term passage, sourced from a single sponsor preview.",
+      "continuing": false,
+      "recap": null,
+      "backlog": false,
+      "verification": null,
+      "sources": [
+        {
+          "id": 298,
+          "title": "AI oversight bill proposes an FDA-like regulatory agency for industry",
+          "publication": "cnbc.com",
+          "author": "Justin Papp",
+          "access": "full",
+          "basis": "article",
+          "primary": true,
+          "angle": null
+        }
+      ]
+    },
+    {
+      "cluster_id": 112,
+      "article_ids": [
+        299
+      ],
+      "brief_ids": [],
+      "primary_id": 299,
+      "category": "discovery",
+      "score": 6.579,
+      "recommendation": "worth_reading",
+      "title": "State AGs say they don’t need new laws to rein in frontier AI | TechCrunch",
+      "summary": "TechCrunch reports that bipartisan state attorneys general have sued major US and Chinese AI firms in federal court. They argue that existing doctrines (public nuisance, negligence, abnormally dangerous activity, COPPA) already cover frontier AI harms. They seek a halt to new high-risk AI development and release until independently verified safe, plus evaluators and incident disclosure. The complaint's allegations, such as tiny safety teams and undisclosed breaches, are unproven, and Anthropic disputes the claims.",
+      "critique": "Allegations come from the complaint as reported and are unproven. The article does not assess the odds of success for untested legal theories. Most named companies had not commented. The author's framing of industry regret is opinion.",
+      "read_further_because": "The legal theory of applying existing tort law to frontier AI could shape liability for AI products, including in health.",
+      "rationale": "A potentially significant development in AI liability that bypasses Congress and could affect the whole industry. The article is clear and well attributed, though it is a news report on allegations rather than an assessment of the case.",
+      "continuing": false,
+      "recap": null,
+      "backlog": false,
+      "verification": {
+        "findings": [
+          {
+            "claim": "Bipartisan state AGs filed a lawsuit against Alphabet, Anthropic, Google, OpenAI, Meta, SpaceX and several Chinese AI firms.",
+            "status": "unresolved",
+            "evidence_urls": [
+              "https://www.yahoo.com/news/politics/articles/state-ags-don-t-laws-204854182.html",
+              "https://aihot0818.com/news/19fkwoolm59ry/"
+            ],
+            "note": "Snippets confirm four state AGs and name Chinese firms (Alibaba, DeepSeek, Moonshot AI, Z.ai), but do not show the full list of US defendants, that a lawsuit was actually filed, or the bipartisan makeup."
+          },
+          {
+            "claim": "The lawsuit asks a federal judge to halt development and release of new high-risk AI systems until safety is independently verified.",
+            "status": "unresolved",
+            "evidence_urls": [
+              "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/",
+              "https://aihot0818.com/news/19fkwoolm59ry/"
+            ],
+            "note": "Snippets say the AGs invoke negligence, public nuisance and other laws to halt potentially dangerous frontier AI development, but do not mention a federal judge, release of new systems, or independent safety verification."
+          },
+          {
+            "claim": "Existing legal doctrines can address frontier AI harms without new law.",
+            "status": "supported",
+            "evidence_urls": [
+              "https://www.yahoo.com/news/politics/articles/state-ags-don-t-laws-204854182.html",
+              "https://thereader.ai/news/technology/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai-6b23255db25e6a3110943c36",
+              "https://aihot0818.com/news/19fkwoolm59ry/"
+            ],
+            "note": "This is the AGs' stated position: they argue the needed laws already exist, and NM AG Torrez said they are not creating new law. It is their argument, not an independently established fact."
+          }
+        ],
+        "reception": null
+      },
+      "sources": [
+        {
+          "id": 299,
+          "title": "State AGs say they don’t need new laws to rein in frontier AI | TechCrunch",
+          "publication": "techcrunch.com",
+          "author": "Rebecca Bellan",
+          "access": "full",
+          "basis": "article",
+          "primary": true,
+          "angle": null
+        }
+      ]
+    },
+    {
+      "cluster_id": 113,
+      "article_ids": [
+        300
+      ],
+      "brief_ids": [],
+      "primary_id": 300,
+      "category": "discovery",
+      "score": 6.158,
+      "recommendation": "worth_skimming",
+      "title": "AI agents can now dig up everything from your home address to your secret affair, researchers say | CBC News",
+      "summary": "CBC reports on a pre-print by ETH Zürich, Cedar Research and METR in which AI agents built dossiers on volunteers from public sources in about four hours at roughly US$16 each. Private investigators averaged US$72/hour and solved fewer questions, per the authors. Participants found almost all dossiers contained at least one error, and 13% of 366 wrong claims could cause major harm. Experts quoted say practical obscurity is being eroded.",
+      "critique": "The pre-print is unnamed and unlinked, and not peer-reviewed. The volunteer sample is small and unspecified. The cost comparison is the authors' own and lacks like-for-like error rates for human investigators. The government surveillance claims and the encryption remarks are speculative.",
+      "read_further_because": "Find the pre-print to check the methodology if privacy risks of agents matter to your work.",
+      "rationale": "A concrete demonstration of agent capabilities with direct privacy implications, which is relevant to AI and to health-data privacy. The evidence is a pre-print seen only via press coverage, with small sample details missing.",
+      "continuing": false,
+      "recap": null,
+      "backlog": false,
+      "verification": null,
+      "sources": [
+        {
+          "id": 300,
+          "title": "AI agents can now dig up everything from your home address to your secret affair, researchers say | CBC News",
+          "publication": "cbc.ca",
+          "author": "Kevin Maimann",
+          "access": "full",
+          "basis": "article",
+          "primary": true,
+          "angle": null
+        }
+      ]
+    },
+    {
+      "cluster_id": 114,
+      "article_ids": [
+        301
+      ],
+      "brief_ids": [],
+      "primary_id": 301,
+      "category": "discovery",
+      "score": 6.974,
+      "recommendation": "worth_reading",
+      "title": "AI finds errors in Nobel winner David Baker's Nature paper, flags fraud in over 500 other research - India Today",
+      "summary": "India Today reports that Blacklight Science, using an AI-assisted review of over a million papers, flagged about 500 whose reported numbers appear reproducible by pseudorandom number generators. These include a May 2026 Nature paper co-authored by David Baker, who apologised and says his team is investigating, sharing interim remeasured data. Ole Kiehn reportedly acknowledged a random number generator overwrote original data in his Nature Communications paper, and Dan Elton independently found similar anomalies. The article stresses the patterns do not by themselves establish fraud.",
+      "critique": "The headline says AI 'flags fraud', yet the body says the patterns do not establish misconduct. Blacklight's methodology is not described, and no primary report is linked. Claims rest on a startup's unpublished screening and investigators' statements.",
+      "read_further_because": "If Blacklight's method is published and verified, it could affect trust in structural biology and protein design data.",
+      "rationale": "A potentially significant research-integrity story touching AI in science and a prominent structural biology lab, with named researchers responding. Worth reading, but the evidence is thin, as the method is undescribed and no primary report is linked.",
+      "continuing": false,
+      "recap": null,
+      "backlog": false,
+      "verification": {
+        "findings": [
+          {
+            "claim": "Blacklight Science's AI-assisted review flagged about 500 papers with numbers reproducible by pseudorandom number generators.",
+            "status": "supported",
+            "evidence_urls": [
+              "https://gadgetsnow.indiatimes.com/tech-news/nobel-prize-winner-david-baker-apologizes-after-nature-paper-is-flagged-for-numbers-matching-a-random-number-generator/articleshow/136783808.cms",
+              "https://officechai.com/ai/nobel-laureate-david-baker-apologizes-after-ai-scan-flags-his-nature-paper-among-500-with-random-numbers-passed-off-as-data/"
+            ],
+            "note": "Snippets say over a million papers were scanned and 500 flagged for values matching standard random number generator output, by research integrity startup \"Blacklight\". The snippets do not give the full name \"Blacklight Science\"."
+          },
+          {
+            "claim": "Figure data in a May 2026 Nature paper co-authored by David Baker matched computer-generated values.",
+            "status": "supported",
+            "evidence_urls": [
+              "https://www.indiatoday.in/science/story/papers-retracted-apologies-issued-how-ai-exposed-fraud-in-500-research-studies-3063104-2026-12-17",
+              "https://thereader.ai/news/science/papers-retracted-apologies-issued-how-ai-exposed-fraud-in-500-research-studies-6b239212b25e6a3110943e69"
+            ],
+            "note": "Snippets confirm that a May 2026 Nature paper co-authored by Baker was among the flagged studies. Other snippets say the flags involve numbers matching random number generator output. The snippets do not mention figure data specifically."
+          },
+          {
+            "claim": "Baker apologised for the data abnormalities and initiated an investigation.",
+            "status": "unresolved",
+            "evidence_urls": [
+              "https://gadgetsnow.indiatimes.com/tech-news/nobel-prize-winner-david-baker-apologizes-after-nature-paper-is-flagged-for-numbers-matching-a-random-number-generator/articleshow/136783808.cms",
+              "https://officechai.com/ai/nobel-laureate-david-baker-apologizes-after-ai-scan-flags-his-nature-paper-among-500-with-random-numbers-passed-off-as-data/"
+            ],
+            "note": "Headlines say Baker apologized. The snippets do not say that he initiated an investigation."
+          }
+        ],
+        "reception": "Indian and tech outlets, including India Today, Gadgets Now, OfficeChai and TheReader, covered the story. Their headlines frame it as Baker apologizing after the AI scan flagged his paper. No independent expert reaction appears in the snippets."
+      },
+      "sources": [
+        {
+          "id": 301,
+          "title": "AI finds errors in Nobel winner David Baker's Nature paper, flags fraud in over 500 other research - India Today",
+          "publication": "indiatoday.in",
+          "author": "India Today Science Desk",
+          "access": "full",
+          "basis": "article",
+          "primary": true,
+          "angle": null
+        }
+      ]
+    },
+    {
+      "cluster_id": 115,
+      "article_ids": [
+        302
+      ],
+      "brief_ids": [],
+      "primary_id": 302,
+      "category": "discovery",
+      "score": 5.0,
+      "recommendation": "summary_sufficient",
+      "title": "AI cyber threat to banks: 6 banks, 9 payment firms compromised, says report — expert advises keeping cash handy | Mint",
+      "summary": "Mint, relaying Business Insider and Group-IB, reports AI-agent intrusions involving 10 banks and 16 payment firms since September, with six banks and nine payment firms confirmed compromised. Group-IB reportedly tracks 12,491 servers able to run AI attack frameworks, double the number since November. The Fed's Kevin Warsh and other officials voice concern, and the Bank of England plans an AI-enabled cyber incident tabletop exercise this month. Mint adds a Deutsche Bank survey of 410 investors, 55% of whom named a major cyber attack or breakthrough as the top market risk.",
+      "critique": "Figures are third-hand (Group-IB via Business Insider via Mint) and the original report was not read. Server counts show capability, not malicious use. It mixes an investor survey with official statements and the 'keep cash handy' framing is alarmist. Some of the text is Livemint boilerplate.",
+      "read_further_because": "",
+      "rationale": "Relevant AI-security news, but it is second-hand reporting of a vendor's figures with no named victims or attack details. The headline gist is enough.",
+      "continuing": false,
+      "recap": null,
+      "backlog": false,
+      "verification": null,
+      "sources": [
+        {
+          "id": 302,
+          "title": "AI cyber threat to banks: 6 banks, 9 payment firms compromised, says report — expert advises keeping cash handy | Mint",
+          "publication": "www.livemint.com",
+          "author": "Livemint",
+          "access": "full",
+          "basis": "article",
+          "primary": true,
+          "angle": null
+        }
+      ]
+    }
+  ],
+  "overflow": [
+    246,
+    247
+  ]
+}
