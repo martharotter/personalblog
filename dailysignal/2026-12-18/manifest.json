@@ -1,0 +1,140 @@
+{
+  "date": "2026-12-18",
+  "run_id": 9,
+  "episode_id": 4,
+  "fixture": false,
+  "duration_seconds": 875.62,
+  "chapters": [
+    {
+      "segment_id": "intro",
+      "title": "Introduction",
+      "start": 0.0,
+      "ts": "0:00"
+    },
+    {
+      "segment_id": "anthropic-agent-scaling",
+      "title": "Anthropic's evidence on scaling agent teams",
+      "start": 41.4,
+      "ts": "0:41"
+    },
+    {
+      "segment_id": "fin-pr-approval-agent",
+      "title": "Fin's Shrek: an AI agent that approves pull requests",
+      "start": 146.79,
+      "ts": "2:26"
+    },
+    {
+      "segment_id": "intercom-2x-productivity",
+      "title": "Intercom says it doubled R&D productivity in nine months",
+      "start": 229.83,
+      "ts": "3:49"
+    },
+    {
+      "segment_id": "tb-antibiotic-soil",
+      "title": "Saskemycin: a tuberculosis antibiotic from a 20-year-old Saskatchewan soil sample",
+      "start": 303.66,
+      "ts": "5:03"
+    },
+    {
+      "segment_id": "confession-monitor-collusion",
+      "title": "OpenAI report: possible unverbalized collusion in confession monitors",
+      "start": 373.88,
+      "ts": "6:13"
+    },
+    {
+      "segment_id": "fda-califf-ai-regulation",
+      "title": "Califf on who should regulate AI that treats patients",
+      "start": 441.03,
+      "ts": "7:21"
+    },
+    {
+      "segment_id": "nature-biology-ai",
+      "title": "Nature asks: is biology AI's biggest challenge?",
+      "start": 504.04,
+      "ts": "8:24"
+    },
+    {
+      "segment_id": "context-management-fin",
+      "title": "Fin on context management in Claude Code",
+      "start": 543.32,
+      "ts": "9:03"
+    },
+    {
+      "segment_id": "claude-skills-fin",
+      "title": "Fin's good skills versus bad skills for Claude Code",
+      "start": 577.92,
+      "ts": "9:37"
+    },
+    {
+      "segment_id": "who-becomes-founder",
+      "title": "Who becomes a founder? Chetty and colleagues",
+      "start": 609.51,
+      "ts": "10:09"
+    },
+    {
+      "segment_id": "gemini-titanium",
+      "title": "Google's Gemini Titanium for cyber defence",
+      "start": 656.93,
+      "ts": "10:56"
+    },
+    {
+      "segment_id": "ai-economy-briefs",
+      "title": "Newsletter briefs: AI money, chips and inflation",
+      "start": 695.83,
+      "ts": "11:35"
+    },
+    {
+      "segment_id": "google-ai-schools-settlement",
+      "title": "Google's $1 billion settlement over AI in schools",
+      "start": 761.61,
+      "ts": "12:41"
+    },
+    {
+      "segment_id": "google-org-science-fund",
+      "title": "Google.org's AI-for-science fund",
+      "start": 792.81,
+      "ts": "13:12"
+    },
+    {
+      "segment_id": "picks",
+      "title": "Best reading",
+      "start": 825.38,
+      "ts": "13:45"
+    },
+    {
+      "segment_id": "outro",
+      "title": "Close",
+      "start": 864.2,
+      "ts": "14:24"
+    }
+  ],
+  "tts": "gemini:gemini-3.8-flash-lite-tts",
+  "voices": {
+    "analyst": "Kore",
+    "editor": "Charon"
+  },
+  "music": {
+    "intro": "original generated chime (CC0)",
+    "outro": "original generated chime (CC0)"
+  },
+  "loudness": {
+    "measured_input_lufs": "-18.26",
+    "target_lufs": -16.0,
+    "true_peak_target": -1.0
+  },
+  "dropped_segments": [],
+  "files": [
+    "daily-briefing.md",
+    "editorial.json",
+    "episode.mp3",
+    "script.json",
+    "show-notes.md",
+    "transcript.md",
+    "manifest.json",
+    "index.html"
+  ],
+  "models": {
+    "compose": "anthropic:claude-sonnet-5-5",
+    "script": "anthropic:claude-sonnet-5-5"
+  }
+}

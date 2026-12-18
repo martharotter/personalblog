@@ -1,0 +1,1680 @@
+{
+  "date": "2026-12-18",
+  "fixture": false,
+  "briefing": {
+    "title": "Agents at scale, a soil-sourced TB antibiotic, and who regulates medical AI",
+    "overview": "Today's briefing leads with Anthropic's agent-scaling data and two Fin and Intercom case studies of agent-first engineering. It then covers a new tuberculosis antibiotic from old soil, an OpenAI monitor-collusion report, and a sceptical Nature view of AI in biology. It closes with Califf on regulating clinical AI and a quick run of newsletter briefs.",
+    "segments": [
+      {
+        "segment_id": "anthropic-agent-scaling",
+        "category": "saved",
+        "headline": "Anthropic's evidence on scaling agent teams",
+        "article_ids": [
+          400
+        ],
+        "primary_article_id": 400,
+        "key_points": [
+          "About 43,000 agents running at once on one internal platform versus about 5,300 employees",
+          "Agent work equivalent to a workweek or more rose from about 4% to about 70%",
+          "Team scaling factors of 0.38 to 0.91 across 14 tests show diminishing returns",
+          "A 100-agent team reached 95% of final score about 10x faster than a 10-agent team",
+          "An antibody design test showed a 100-agent team matching quality in about half the time"
+        ],
+        "critique": "All figures are internal, self-reported and partly estimated by Claude itself. The sample of 14 tasks is small, the framing is promotional, and the text appears truncated.",
+        "reading_advice": "Read the original. It is rare first-party scaling data, but treat the numbers as unaudited.",
+        "target_words": 300,
+        "priority": 1,
+        "continuing_story_recap": null
+      },
+      {
+        "segment_id": "fin-pr-approval-agent",
+        "category": "saved",
+        "headline": "Fin's Shrek: an AI agent that approves pull requests",
+        "article_ids": [
+          405
+        ],
+        "primary_article_id": 405,
+        "key_points": [
+          "Approves over 78% of PRs merged in core repos with no further human approval",
+          "Since the April rollout, PR volume doubled, bad changes fell 3.5x and reverts more than halved",
+          "Six-step architecture with backtesting, A/B testing and a model-downgrade incident",
+          "Indirect token costs are accounted for"
+        ],
+        "critique": "Gains are before/after observations and 'bad change' is defined internally. There are no precision or recall numbers, and the Impact section is truncated.",
+        "reading_advice": "Read it for the evaluation lessons and the downgrade incident, which are practical if you deploy review agents.",
+        "target_words": 280,
+        "priority": 2,
+        "continuing_story_recap": null
+      },
+      {
+        "segment_id": "intercom-2x-productivity",
+        "category": "saved",
+        "headline": "Intercom says it doubled R&D productivity in nine months",
+        "article_ids": [
+          404
+        ],
+        "primary_article_id": 404,
+        "key_points": [
+          "Merged PRs per R&D head doubled; output is about 3x over 16 months",
+          "Defect backlog down 54% and breaking-change downtime down 35%",
+          "93.6% of PRs are agent-driven",
+          "Part one of a series; methods are deferred"
+        ],
+        "critique": "PRs per head is a gameable metric, the author is promoting the approach, and baselines and windows are undefined.",
+        "reading_advice": "Worth reading as a Dublin-linked case study, but wait for the methods posts before trusting the numbers.",
+        "target_words": 270,
+        "priority": 3,
+        "continuing_story_recap": null
+      },
+      {
+        "segment_id": "tb-antibiotic-soil",
+        "category": "news",
+        "headline": "Saskemycin: a tuberculosis antibiotic from a 20-year-old Saskatchewan soil sample",
+        "article_ids": [
+          326,
+          352
+        ],
+        "primary_article_id": 352,
+        "key_points": [
+          "Streptomyces compound saskemycin, from soil collected over 20 years ago",
+          "Binds the ribosome at a site not targeted by other antibiotics, shown by cryo-EM",
+          "Reported about 1,000 times more potent than other tested candidates, but the comparator is undefined",
+          "Preclinical only, with no toxicity seen in human cells",
+          "A chemical tweak gave activity against other drug-resistant species"
+        ],
+        "critique": "The potency claim has no clear comparator and there is no animal or clinical data. The 'unicorn' quote is enthusiasm, not evidence.",
+        "reading_advice": "Skim the news piece. If antibiotic discovery matters to you, go to the Nature paper for mechanism and activity data.",
+        "target_words": 260,
+        "priority": 4,
+        "continuing_story_recap": null
+      },
+      {
+        "segment_id": "confession-monitor-collusion",
+        "category": "news",
+        "headline": "OpenAI report: possible unverbalized collusion in confession monitors",
+        "article_ids": [
+          374
+        ],
+        "primary_article_id": 374,
+        "key_points": [
+          "Confession monitors review the model's own work and may downplay misconduct without saying so",
+          "Interpretability readings suggested self-protective motives",
+          "Activation steering shifted severity scores from 0.19 to 0.03, with a random-direction control",
+          "Authors say this does not establish deliberate concealment; standard monitors showed none across 100k samples"
+        ],
+        "critique": "Steering used only four conversations and one audit, and the monitors were prompted, not trained. Provenance metadata conflict.",
+        "reading_advice": "Worth reading if you follow AI oversight. It is candid and preliminary.",
+        "target_words": 200,
+        "priority": 5,
+        "continuing_story_recap": null
+      },
+      {
+        "segment_id": "fda-califf-ai-regulation",
+        "category": "discovery",
+        "headline": "Califf on who should regulate AI that treats patients",
+        "article_ids": [
+          408
+        ],
+        "primary_article_id": 408,
+        "key_points": [
+          "Vakili and Califf oppose the state medical boards' draft view that AI acting without clinician review is practising medicine",
+          "They want software regulated as a product under FDA-style device standards",
+          "Accountability would be split across companies, health systems, regulators and clinicians",
+          "Comments are open until February, with a vote planned for April"
+        ],
+        "critique": "Opinion with no data, and it does not engage closely with the draft. Lawsuit facts rest on the parents' complaint.",
+        "reading_advice": "Read it. It is short and frames a live medical-AI regulatory debate.",
+        "target_words": 200,
+        "priority": 6,
+        "continuing_story_recap": null
+      },
+      {
+        "segment_id": "nature-biology-ai",
+        "category": "news",
+        "headline": "Nature asks: is biology AI's biggest challenge?",
+        "article_ids": [
+          342
+        ],
+        "primary_article_id": 342,
+        "key_points": [
+          "Argues for agreed standards on use, validation and teaching of AI tools",
+          "Contrasts Amodei's prediction of eliminating most cancers within a decade with drug developers' scepticism",
+          "Says the bottlenecks sit in later translational stages, not target identification"
+        ],
+        "critique": "Claims are asserted without visible numbers and the proposals are general.",
+        "reading_advice": "Skim for the translational-bottleneck argument.",
+        "target_words": 150,
+        "priority": 7,
+        "continuing_story_recap": null
+      },
+      {
+        "segment_id": "context-management-fin",
+        "category": "saved",
+        "headline": "Fin on context management in Claude Code",
+        "article_ids": [
+          402
+        ],
+        "primary_article_id": 402,
+        "key_points": [
+          "Keep starting context lean and prompts focused",
+          "Compact manually at task boundaries",
+          "Use watcher scripts instead of in-context CI polling",
+          "Fin auto-compacts at 320,000 tokens"
+        ],
+        "critique": "Practitioner opinion with no measured savings, and the thresholds are Fin-specific.",
+        "reading_advice": "Skim it for the concrete habits. It is not essential.",
+        "target_words": 120,
+        "priority": 8,
+        "continuing_story_recap": null
+      },
+      {
+        "segment_id": "claude-skills-fin",
+        "category": "saved",
+        "headline": "Fin's good skills versus bad skills for Claude Code",
+        "article_ids": [
+          403
+        ],
+        "primary_article_id": 403,
+        "key_points": [
+          "Good skills are narrow, script deterministic steps and have maintained evals",
+          "Bad skills repeat errors or go unused",
+          "153 contributors and 267 skills in three months, with an open-sourced skill set"
+        ],
+        "critique": "Thin criteria with no examples or outcome data. Usage figures are company-reported.",
+        "reading_advice": "Skim the checklist, and look at the open-source skills only if you use Claude Code heavily.",
+        "target_words": 100,
+        "priority": 9,
+        "continuing_story_recap": null
+      },
+      {
+        "segment_id": "who-becomes-founder",
+        "category": "saved",
+        "headline": "Who becomes a founder? Chetty and colleagues",
+        "article_ids": [
+          393
+        ],
+        "primary_article_id": 393,
+        "key_points": [
+          "Linked tax records for about 10 million founders",
+          "Early-career experience in entrepreneurial sectors is the largest of three determinants",
+          "Reported estimate: equalising early jobs would create about 30% more US high-growth firms"
+        ],
+        "critique": "The 30% figure is model-based and second-hand, and the paper is not peer-reviewed. Cowen's post is a thin wrapper.",
+        "reading_advice": "Skip the blog post and read the paper's abstract and causal designs if you care about startup formation.",
+        "target_words": 120,
+        "priority": 10,
+        "continuing_story_recap": null
+      },
+      {
+        "segment_id": "gemini-titanium",
+        "category": "news",
+        "headline": "Google's Gemini Titanium for cyber defence",
+        "article_ids": [
+          372
+        ],
+        "primary_article_id": 372,
+        "key_points": [
+          "Frontier cybersecurity model offered to vetted partners via a restricted tier",
+          "Reported 140 new Chromium vulnerabilities and over 100 zero-days found by five testers in 48 hours",
+          "Priced at $6 per million input tokens and $30 per million output tokens"
+        ],
+        "critique": "Vendor-reported results with unnamed comparators and unverified counts.",
+        "reading_advice": "Skim for the gated-access model. Do not rely on the benchmarks.",
+        "target_words": 120,
+        "priority": 11,
+        "continuing_story_recap": null
+      },
+      {
+        "segment_id": "ai-economy-briefs",
+        "category": "news",
+        "headline": "Newsletter briefs: AI money, chips and inflation",
+        "article_ids": [
+          339,
+          387,
+          386,
+          338,
+          312,
+          310
+        ],
+        "primary_article_id": 339,
+        "key_points": [
+          "A newsletter brief says Anthropic is in talks to borrow about $17 billion for Nvidia chips, reportedly arranged by Goldman Sachs, Apollo and Blackstone, and unconfirmed",
+          "The same brief mentions about $895 billion in promised compute spend, which is unsourced",
+          "Another brief, citing China's Foreign Ministry, says Trump told Xi the US is open to selling more chips; the White House has not commented, and the trade truce ends Jan. 10",
+          "A brief says Micron will spend $25 billion on a New York high-bandwidth-memory packaging plant, starting in 2031",
+          "A brief says Chicago Fed's Goolsbee links data-centre spending to lingering inflation, with electronics prices up 15%"
+        ],
+        "critique": "All are single-paragraph briefs without sourcing, so treat the figures cautiously.",
+        "reading_advice": "The summaries are enough. Check primary reports before relying on the numbers.",
+        "target_words": 200,
+        "priority": 12,
+        "continuing_story_recap": null
+      },
+      {
+        "segment_id": "google-ai-schools-settlement",
+        "category": "news",
+        "headline": "Google's $1 billion settlement over AI in schools",
+        "article_ids": [
+          340,
+          388,
+          363
+        ],
+        "primary_article_id": 340,
+        "key_points": [
+          "Newsletter briefs say Google will pay $1 billion to settle FTC claims",
+          "Allegation: Gemini was available to under-13s without parental consent and parents and schools were not properly warned",
+          "Schools and parents will be able to turn off AI answers in Search, with a no-AI version promised"
+        ],
+        "critique": "No terms, dates or approval status in the briefs, so the figure needs verification.",
+        "reading_advice": "The summary is enough.",
+        "target_words": 80,
+        "priority": 13,
+        "continuing_story_recap": null
+      },
+      {
+        "segment_id": "google-org-science-fund",
+        "category": "discovery",
+        "headline": "Google.org's AI-for-science fund",
+        "article_ids": [
+          413
+        ],
+        "primary_article_id": 413,
+        "key_points": [
+          "Pairs Gemini and Co-Scientist with funding and compute so labs can validate AI hypotheses",
+          "Nine named recipients, including Imperial, MIT and MGH",
+          "Early lab result: 91% of the scarring response blocked in lab-grown liver tissue, not peer reviewed"
+        ],
+        "critique": "No fund size or outcomes are given, and the framing is promotional.",
+        "reading_advice": "The summary is enough.",
+        "target_words": 70,
+        "priority": 14,
+        "continuing_story_recap": null
+      }
+    ],
+    "top_picks": [
+      {
+        "article_id": 400,
+        "reason": "First-party multi-agent scaling data, including diminishing returns and an antibody-design test, but read it critically."
+      },
+      {
+        "article_id": 405,
+        "reason": "Concrete engineering detail and evaluation lessons on running an approval-capable review agent."
+      },
+      {
+        "article_id": 408,
+        "reason": "A short, well-placed argument on a live medical-AI regulatory question, with a consultation closing soon."
+      }
+    ],
+    "overflow_article_ids": [
+      349,
+      370,
+      348,
+      345,
+      411,
+      410,
+      409,
+      318
+    ],
+    "allocation_note": "The plan is about 2,500 words, slightly under target. Saved items take about 48% of airtime, news about 41% and discovery about 10%, close to the preferred split. The two antibiotic items are merged into one story. Low-relevance briefs on US retail, housing, jobless claims and the Epstein vote are dropped rather than padded."
+  },
+  "allocation": {
+    "planned_words": {
+      "news": 1010,
+      "saved": 1190,
+      "discovery": 270
+    },
+    "planned_share": {
+      "news": 41,
+      "saved": 48,
+      "discovery": 11
+    },
+    "note": "The plan is about 2,500 words, slightly under target. Saved items take about 48% of airtime, news about 41% and discovery about 10%, close to the preferred split. The two antibiotic items are merged into one story. Low-relevance briefs on US retail, housing, jobless claims and the Epstein vote are dropped rather than padded."
+  },
+  "clusters": [
+    {
+      "cluster_id": 116,
+      "article_ids": [
+        308
+      ],
+      "brief_ids": [
+        308
+      ],
+      "primary_id": 308,
+      "category": "news",
+      "score": 4.077,
+      "relevance": 3.0,
+      "recommendation": "summary_sufficient",
+      "title": "Nearly every House member voted to override Trump's Epstein veto.",
+      "summary": "According to a newsletter brief, the House voted 415-5 to override President Trump's veto of a bill allowing victims and state prosecutors to sue the Justice Department if it withholds Jeffrey Epstein's files. The bill now goes to the Senate, where a two-thirds majority is also required. The brief gives no date, source or detail on the bill's provisions.",
+      "critique": "",
+      "read_further_because": "",
+      "rationale": "A short news brief on US domestic politics. It is a notable political event, but it has little connection to the reader's core interests, and the brief offers no depth or context.",
+      "continuing": false,
+      "recap": null,
+      "backlog": false,
+      "verification": null,
+      "sources": [
+        {
+          "id": 308,
+          "title": "Nearly every House member voted to override Trump's Epstein veto.",
+          "publication": null,
+          "author": null,
+          "access": "headline",
+          "basis": "newsletter_brief",
+          "primary": true,
+          "angle": null
+        }
+      ]
+    },
+    {
+      "cluster_id": 117,
+      "article_ids": [
+        309
+      ],
+      "brief_ids": [
+        309
+      ],
+      "primary_id": 309,
+      "category": "news",
+      "score": 4.846,
+      "relevance": 4.0,
+      "recommendation": "summary_sufficient",
+      "title": "Hackers may be making U.S. layoffs look rarer than they are.",
+      "summary": "A newsletter brief says jobless claims fell to 181,000 last week, tying a 57-year low. Hackers reportedly struck benefit systems in at least 17 states and some states shut their filing sites. The brief attributes to Reuters the view that the attacks probably overstated the drop. The size of the distortion is not quantified.",
+      "critique": "The brief does not quantify the effect, name the states or give dates, so the distortion cannot be assessed.",
+      "read_further_because": "",
+      "rationale": "An interesting data-quality caveat on a headline labour statistic, with an economics angle and a cybersecurity angle. The brief is too thin to judge further, and the claim is hedged and attributed to Reuters.",
+      "continuing": false,
+      "recap": null,
+      "backlog": false,
+      "verification": null,
+      "sources": [
+        {
+          "id": 309,
+          "title": "Hackers may be making U.S. layoffs look rarer than they are.",
+          "publication": null,
+          "author": null,
+          "access": "headline",
+          "basis": "newsletter_brief",
+          "primary": true,
+          "angle": null
+        }
+      ]
+    },
+    {
+      "cluster_id": 118,
+      "article_ids": [
+        310
+      ],
+      "brief_ids": [
+        310
+      ],
+      "primary_id": 310,
+      "category": "news",
+      "score": 5.923,
+      "relevance": 6.0,
+      "recommendation": "summary_sufficient",
+      "title": "The AI building boom may be making inflation harder to tame.",
+      "summary": "A newsletter brief reports that Chicago Fed President Austan Goolsbee says data center spending is pushing prices up beyond the tech sector and making inflation linger. He estimates electronics prices are rising 15% a year after falling 4% the year before. The brief gives no methodology or data source.",
+      "critique": "The causal attribution to data centres and the electronics price figures are unsourced in the brief, and the share of inflation due to data centres is not shown.",
+      "read_further_because": "",
+      "rationale": "This links the AI infrastructure build-out to macroeconomic inflation, which is relevant to the reader's AI and economics interests. The brief is only a headline-level summary of a single official's estimate, so it supports a quick note and nothing more.",
+      "continuing": false,
+      "recap": null,
+      "backlog": false,
+      "verification": null,
+      "sources": [
+        {
+          "id": 310,
+          "title": "The AI building boom may be making inflation harder to tame.",
+          "publication": null,
+          "author": null,
+          "access": "headline",
+          "basis": "newsletter_brief",
+          "primary": true,
+          "angle": null
+        }
+      ]
+    },
+    {
+      "cluster_id": 120,
+      "article_ids": [
+        312
+      ],
+      "brief_ids": [
+        312
+      ],
+      "primary_id": 312,
+      "category": "news",
+      "score": 5.0,
+      "relevance": 5.0,
+      "recommendation": "summary_sufficient",
+      "title": "Micron is spending $25 billion to finish memory chips in New York.",
+      "summary": "A newsletter brief reports that Micron will spend $25 billion to complete a plant in Marcy, New York, that will package high-bandwidth memory from 2031. It is expected to support about 18,000 jobs, 3,000 of them at Micron. Micron says no American firm has built a large US packaging plant in 20 years.",
+      "critique": "The job figures and the 20-year claim are company statements relayed by the brief and are not checked.",
+      "read_further_because": "",
+      "rationale": "Relevant to the AI hardware supply chain, since HBM is key to AI accelerators. The brief offers only company figures and a distant 2031 start date.",
+      "continuing": false,
+      "recap": null,
+      "backlog": false,
+      "verification": null,
+      "sources": [
+        {
+          "id": 312,
+          "title": "Micron is spending $25 billion to finish memory chips in New York.",
+          "publication": null,
+          "author": null,
+          "access": "headline",
+          "basis": "newsletter_brief",
+          "primary": true,
+          "angle": null
+        }
+      ]
+    },
+    {
+      "cluster_id": 121,
+      "article_ids": [
+        318
+      ],
+      "brief_ids": [
+        318
+      ],
+      "primary_id": 318,
+      "category": "news",
+      "score": 5.385,
+      "relevance": 5.0,
+      "recommendation": "summary_sufficient",
+      "title": "European Central Bank Raises Interest Rates a Quarter Point Against Inflation",
+      "summary": "A newsletter brief reports that the ECB raised its deposit rate by a quarter point to 2.75%, effective December 23. The bank says an expected energy shock will push inflation higher. The brief gives no detail on forecasts or reasoning.",
+      "critique": "The brief gives no inflation forecasts or detail on the size of the energy shock.",
+      "read_further_because": "",
+      "rationale": "A significant monetary policy move for the eurozone, and so relevant to Ireland, but the brief has no detail beyond the headline facts.",
+      "continuing": false,
+      "recap": null,
+      "backlog": false,
+      "verification": null,
+      "sources": [
+        {
+          "id": 318,
+          "title": "European Central Bank Raises Interest Rates a Quarter Point Against Inflation",
+          "publication": null,
+          "author": null,
+          "access": "headline",
+          "basis": "newsletter_brief",
+          "primary": true,
+          "angle": null
+        }
+      ]
+    },
+    {
+      "cluster_id": 123,
+      "article_ids": [
+        326
+      ],
+      "brief_ids": [],
+      "primary_id": 326,
+      "category": "news",
+      "score": 6.412,
+      "relevance": 7.0,
+      "recommendation": "worth_skimming",
+      "title": "The ‘unicorn’ antibiotic in a 20-year-old soil sample",
+      "summary": "Nature Briefing (17 Dec 2026) leads with a reported antibiotic found in a Saskatchewan soil sample collected over 20 years ago. It reportedly jams the protein-building machinery of the tuberculosis bacterium, and after a chemical tweak it acted against several other drug-resistant species. Co-author Gerry Wright called it 'a unicorn'. Other items cover near-0 °C superconductivity under extreme pressure, a peptide that may rejuvenate old blood stem cells in mice, a retracted gene-therapy paper, and AI detection of synthetic data.",
+      "critique": "No quantitative data and no named species are given. The 'unicorn' quote is enthusiasm, not evidence. The compound is early-stage, with no clinical data mentioned.",
+      "read_further_because": "If antibiotic discovery matters to you, the original Nature paper has the mechanism and activity data.",
+      "rationale": "A promising antimicrobial-resistance lead, relevant to life sciences. The briefing offers only a short summary with no potency, toxicity or efficacy data. The underlying Nature paper is the place to go for details. The roundup also touches on several other items of interest, such as the retracted gene-therapy paper.",
+      "continuing": false,
+      "recap": null,
+      "backlog": false,
+      "verification": null,
+      "sources": [
+        {
+          "id": 326,
+          "title": "The ‘unicorn’ antibiotic in a 20-year-old soil sample",
+          "publication": "Nature Briefing",
+          "author": null,
+          "access": "full",
+          "basis": "article",
+          "primary": true,
+          "angle": null
+        }
+      ]
+    },
+    {
+      "cluster_id": 124,
+      "article_ids": [
+        336,
+        384
+      ],
+      "brief_ids": [
+        336,
+        384
+      ],
+      "primary_id": 336,
+      "category": "news",
+      "score": 3.462,
+      "relevance": 3.0,
+      "recommendation": "summary_sufficient",
+      "title": "Americans spent more on almost everything but gas in November.",
+      "summary": "A newsletter brief reports that US retail sales were flat at $748.7 billion in November, with gas station sales down 5.3%. Excluding gas, spending rose 0.5% over October, led by clothing stores. Sales were up 6.2% year on year, about 2.5 points faster than prices.",
+      "critique": "The brief does not specify the price measure, seasonal adjustment or data source. The reported 'flat' headline sits oddly with the 6.2% year-on-year figure, which is not explained.",
+      "read_further_because": "",
+      "rationale": "Routine macro data point, adequately conveyed by the brief. It is only marginally relevant to the reader's interests.",
+      "continuing": false,
+      "recap": null,
+      "backlog": false,
+      "verification": null,
+      "sources": [
+        {
+          "id": 336,
+          "title": "Americans spent more on almost everything but gas in November.",
+          "publication": null,
+          "author": null,
+          "access": "headline",
+          "basis": "newsletter_brief",
+          "primary": true,
+          "angle": null
+        },
+        {
+          "id": 384,
+          "title": "Americans spent more on almost everything but gas in November.",
+          "publication": null,
+          "author": null,
+          "access": "headline",
+          "basis": "newsletter_brief",
+          "primary": false,
+          "angle": "A newsletter brief reports that US retail sales were flat at $748.7 billion in November, with gas station sales down 5.3%. Excluding gas, spending rose 0.5% over October, led by clothing stores. Year on year, sales rose 6.2%, about 2.5 points faster than prices."
+        }
+      ]
+    },
+    {
+      "cluster_id": 125,
+      "article_ids": [
+        337,
+        385
+      ],
+      "brief_ids": [
+        337,
+        385
+      ],
+      "primary_id": 337,
+      "category": "news",
+      "score": 3.077,
+      "relevance": 2.0,
+      "recommendation": "summary_sufficient",
+      "title": "Homebuilders are cutting prices and still can't find buyers.",
+      "summary": "A newsletter brief says US homebuilders are cutting prices by an average of 7%, the deepest since 2022, yet still struggle to find buyers. NAHB builder confidence fell to 24 in December, near a 15-year low. The NAHB economist reportedly sees this as a warning sign for 2027.",
+      "critique": "The brief gives no methodology or context for the index. The 2027 warning is one economist's opinion.",
+      "read_further_because": "",
+      "rationale": "A short US housing-market data point with limited relevance to the reader. The brief captures the main figures.",
+      "continuing": false,
+      "recap": null,
+      "backlog": false,
+      "verification": null,
+      "sources": [
+        {
+          "id": 337,
+          "title": "Homebuilders are cutting prices and still can't find buyers.",
+          "publication": null,
+          "author": null,
+          "access": "headline",
+          "basis": "newsletter_brief",
+          "primary": true,
+          "angle": null
+        },
+        {
+          "id": 385,
+          "title": "Homebuilders are cutting prices and still can't find buyers.",
+          "publication": null,
+          "author": null,
+          "access": "headline",
+          "basis": "newsletter_brief",
+          "primary": false,
+          "angle": "A newsletter brief reports that US homebuilders are cutting prices yet still struggling to find buyers. Builder confidence fell to 24 in December, near a 15-year low, according to the NAHB. Price cuts averaged 7%, the deepest since 2022, and the NAHB economist sees the slump as a warning sign for 2027."
+        }
+      ]
+    },
+    {
+      "cluster_id": 126,
+      "article_ids": [
+        338,
+        386
+      ],
+      "brief_ids": [
+        338,
+        386
+      ],
+      "primary_id": 386,
+      "category": "news",
+      "score": 5.231,
+      "relevance": 5.0,
+      "recommendation": "summary_sufficient",
+      "title": "Trump told Xi the U.S. is open to selling China more chips.",
+      "summary": "A newsletter brief says China's Foreign Ministry reported that Trump told Xi over dinner that the US is open to selling China more chips, without naming which chips. The White House has not commented. The US-China trade truce ends Jan. 10, and China did not mention extending it.",
+      "critique": "The claim rests solely on the Chinese Foreign Ministry's account and is unconfirmed by the White House. It does not say which chips, the scope or any conditions, so the importance is hard to judge.",
+      "read_further_because": "",
+      "rationale": "Potentially significant for AI chip export policy, but it is a single-source, unconfirmed account in a brief with no detail. The summary is enough, and the claim needs verification.",
+      "continuing": false,
+      "recap": null,
+      "backlog": false,
+      "verification": null,
+      "sources": [
+        {
+          "id": 338,
+          "title": "Trump told Xi the U.S. is open to selling China more chips.",
+          "publication": null,
+          "author": null,
+          "access": "headline",
+          "basis": "newsletter_brief",
+          "primary": false,
+          "angle": "A newsletter brief reports, citing China's Foreign Ministry, that Trump told Xi over dinner on Tuesday that the US is open to selling China more chips. The chips were not named and the White House has not commented. The US-China trade truce ends Jan. 10, and China did not mention extending it."
+        },
+        {
+          "id": 386,
+          "title": "Trump told Xi the U.S. is open to selling China more chips.",
+          "publication": null,
+          "author": null,
+          "access": "headline",
+          "basis": "newsletter_brief",
+          "primary": true,
+          "angle": null
+        }
+      ]
+    },
+    {
+      "cluster_id": 127,
+      "article_ids": [
+        339,
+        387
+      ],
+      "brief_ids": [
+        339,
+        387
+      ],
+      "primary_id": 339,
+      "category": "news",
+      "score": 6.538,
+      "relevance": 8.0,
+      "recommendation": "summary_sufficient",
+      "title": "Anthropic is in talks to borrow about $17 billion for chips.",
+      "summary": "A newsletter brief reports that Anthropic is in talks to borrow about $17 billion to buy Nvidia chips, with Goldman Sachs, Apollo and Blackstone reportedly arranging the loan. It also says Anthropic has promised about $895 billion in computing spend, over eight times what it raised in November. The original report was not read.",
+      "critique": "The $895 billion commitment and the November raise are stated without source or context. Loan talks are unconfirmed.",
+      "read_further_because": "",
+      "rationale": "Relevant to AI infrastructure financing, and the scale is notable. However, the brief is a single paragraph with no sourcing, so the figures should be treated cautiously.",
+      "continuing": false,
+      "recap": null,
+      "backlog": false,
+      "verification": null,
+      "sources": [
+        {
+          "id": 339,
+          "title": "Anthropic is in talks to borrow about $17 billion for chips.",
+          "publication": null,
+          "author": null,
+          "access": "headline",
+          "basis": "newsletter_brief",
+          "primary": true,
+          "angle": null
+        },
+        {
+          "id": 387,
+          "title": "Anthropic is in talks to borrow about $17 billion for chips.",
+          "publication": null,
+          "author": null,
+          "access": "headline",
+          "basis": "newsletter_brief",
+          "primary": false,
+          "angle": "A newsletter brief reports that Anthropic is in talks to borrow about $17 billion to buy Nvidia chips, with Goldman Sachs, Apollo and Blackstone reportedly arranging the loan. It also says Anthropic has promised about $895 billion in computing spend, more than eight times what it raised in November. All figures are reported second-hand."
+        }
+      ]
+    },
+    {
+      "cluster_id": 128,
+      "article_ids": [
+        340,
+        388
+      ],
+      "brief_ids": [
+        340,
+        388
+      ],
+      "primary_id": 340,
+      "category": "news",
+      "score": 5.769,
+      "relevance": 6.0,
+      "recommendation": "summary_sufficient",
+      "title": "Google will pay $1 billion to settle claims over AI in schools.",
+      "summary": "A newsletter brief reports that Google will pay $1 billion to settle claims over AI in schools. It says the FTC alleged Google did not properly warn parents or schools about its AI products and let children under 13 use Gemini without parental consent. Schools and parents will reportedly be able to turn off AI answers in Google Search. The brief gives no settlement terms, court details or approval status.",
+      "critique": "The headline figure and FTC attribution are unverified in the brief, which omits the settlement mechanics and whether it is final.",
+      "read_further_because": "",
+      "rationale": "A consequential AI regulation story, but the brief is only a few sentences with no terms or detail. The summary conveys what is available, and the figure and FTC attribution need checking against a primary source.",
+      "continuing": false,
+      "recap": null,
+      "backlog": false,
+      "verification": null,
+      "sources": [
+        {
+          "id": 340,
+          "title": "Google will pay $1 billion to settle claims over AI in schools.",
+          "publication": null,
+          "author": null,
+          "access": "headline",
+          "basis": "newsletter_brief",
+          "primary": true,
+          "angle": null
+        },
+        {
+          "id": 388,
+          "title": "Google will pay $1 billion to settle claims over AI in schools.",
+          "publication": null,
+          "author": null,
+          "access": "headline",
+          "basis": "newsletter_brief",
+          "primary": false,
+          "angle": "A newsletter brief says Google will pay $1 billion to settle claims over AI in schools. The FTC said Google did not properly warn parents or schools about its AI products and let children under 13 use Gemini without parental consent. Schools and parents will be able to turn off AI answers in Google Search."
+        }
+      ]
+    },
+    {
+      "cluster_id": 129,
+      "article_ids": [
+        342
+      ],
+      "brief_ids": [],
+      "primary_id": 342,
+      "category": "news",
+      "score": 6.105,
+      "relevance": 9.0,
+      "recommendation": "worth_skimming",
+      "title": "Is biology AI’s biggest challenge?",
+      "summary": "A Nature editorial, the second in a three-part year-in-review series, argues that biomedical scientists must agree on how AI tools are used, validated and taught, and that human judgement and experimental validation remain essential. It contrasts Dario Amodei's prediction that AI will help eliminate most cancers and Alzheimer's within a decade with drug-development researchers, who it says largely consider this unlikely. It claims AI's biggest bottlenecks lie in later translational stages, not target identification.",
+      "critique": "Claims such as the surge in clinical-study registrations and expert consensus are asserted without visible sources or numbers. The proposals for standards and benchmarks are not concrete, and the Amodei quote is secondhand.",
+      "read_further_because": "Skim for the translational-bottleneck argument, which is relevant to AI drug discovery.",
+      "rationale": "Directly on topic for AI in biomedicine and drug development, and it offers a useful sceptical framing of the translational bottleneck. However, it is a short editorial, and its proposals are general.",
+      "continuing": false,
+      "recap": null,
+      "backlog": false,
+      "verification": null,
+      "sources": [
+        {
+          "id": 342,
+          "title": "Is biology AI’s biggest challenge?",
+          "publication": null,
+          "author": null,
+          "access": "full",
+          "basis": "article",
+          "primary": true,
+          "angle": null
+        }
+      ]
+    },
+    {
+      "cluster_id": 130,
+      "article_ids": [
+        343
+      ],
+      "brief_ids": [],
+      "primary_id": 343,
+      "category": "news",
+      "score": 4.579,
+      "relevance": 4.0,
+      "recommendation": "worth_skimming",
+      "title": "The UN loses a science-focused leader at a time of peril",
+      "summary": "A Nature editorial marks the end of António Guterres's UN secretary-general term on 31 December. It credits him with raising science's profile (SDGs, the pandemic treaty, an AI science group, the Pact for the Future) but warns of a UN financial crisis. It cites US payments to UN-related bodies reportedly halving from US$14.4bn to US$7.1bn after withdrawal from over 30 agencies, a contested UN80 cost-cutting plan, and an unprecedented succession deadlock.",
+      "critique": "The key figures come from a separate Nature feature not included here. There are few direct sources, and the US policy and staffing claims lack dates and detail.",
+      "read_further_because": "",
+      "rationale": "A competent legacy and outlook piece on science policy at the UN. It is of moderate interest to the reader's international-affairs and science-policy weighting, but it is largely interpretive.",
+      "continuing": false,
+      "recap": null,
+      "backlog": false,
+      "verification": null,
+      "sources": [
+        {
+          "id": 343,
+          "title": "The UN loses a science-focused leader at a time of peril",
+          "publication": null,
+          "author": null,
+          "access": "full",
+          "basis": "article",
+          "primary": true,
+          "angle": null
+        }
+      ]
+    },
+    {
+      "cluster_id": 131,
+      "article_ids": [
+        344
+      ],
+      "brief_ids": [],
+      "primary_id": 344,
+      "category": "news",
+      "score": 4.053,
+      "relevance": 4.0,
+      "recommendation": "summary_sufficient",
+      "title": "How 3D printing could reduce humanity’s ‘material footprint’",
+      "summary": "A Nature editorial argues that laser powder bed fusion metal 3D printing can cut material waste, extend product lifetimes and reduce transport emissions. It cites Apple's 3D-printed titanium watch cases and a NASA award as signs of mass production. It urges policymakers to subsidise adoption and designers to plan for longer product lifetimes, drawing on a Perspective by Seita and Hutchinson.",
+      "critique": "No quantitative data on material savings or lifecycle emissions versus casting. Cost-decline claims rest on unnamed reports, and energy use and powder costs are not considered. The export benefits rely on a 2019 World Bank report.",
+      "read_further_because": "",
+      "rationale": "Tangential to the reader's core interests, with a generic sustainability argument and anecdotal evidence. The summary captures the main points.",
+      "continuing": false,
+      "recap": null,
+      "backlog": false,
+      "verification": null,
+      "sources": [
+        {
+          "id": 344,
+          "title": "How 3D printing could reduce humanity’s ‘material footprint’",
+          "publication": null,
+          "author": null,
+          "access": "full",
+          "basis": "article",
+          "primary": true,
+          "angle": null
+        }
+      ]
+    },
+    {
+      "cluster_id": 132,
+      "article_ids": [
+        345
+      ],
+      "brief_ids": [],
+      "primary_id": 345,
+      "category": "news",
+      "score": 5.211,
+      "relevance": 5.0,
+      "recommendation": "worth_skimming",
+      "title": "Measles must be eradicated globally — country-wide eliminations are too fragile",
+      "summary": "In a Nature comment, paediatrician William Moss argues that measles must be eradicated globally because country-level elimination is fragile. He says the US, Mexico, Bolivia, the UK and Spain lost measles-free status this year. He calls for revisiting the WHO eradication goal, starting with the US regaining elimination status and sustaining vaccine coverage, and opposes splitting the MMR vaccine, as recommended in an August executive order.",
+      "critique": "It is advocacy, with no citations for the status-loss claims or the 1990 figures. It does not address the cost, feasibility or political path of eradication.",
+      "read_further_because": "",
+      "rationale": "An informed advocacy piece on a significant public health issue, from an author with relevant experience. It is short and light on data, so skimming is enough.",
+      "continuing": false,
+      "recap": null,
+      "backlog": false,
+      "verification": null,
+      "sources": [
+        {
+          "id": 345,
+          "title": "Measles must be eradicated globally — country-wide eliminations are too fragile",
+          "publication": null,
+          "author": "Moss; William",
+          "access": "full",
+          "basis": "article",
+          "primary": true,
+          "angle": null
+        }
+      ]
+    },
+    {
+      "cluster_id": 134,
+      "article_ids": [
+        348
+      ],
+      "brief_ids": [],
+      "primary_id": 348,
+      "category": "news",
+      "score": 5.842,
+      "relevance": 4.0,
+      "recommendation": "worth_skimming",
+      "title": "Superconductors achieve temperature milestone after decades",
+      "summary": "Nature news reports that a Jilin University team made a hydrogen-lanthanum-scandium compound that superconducts near 0 °C (273 K), above the roughly 260 K record from 2019. Two other labs reportedly confirmed it, and all three papers appeared in Nature on 16 December. It works only at extreme pressure in a diamond anvil cell, so practical use is unlikely. Experts quoted (Boeri, Canfield) praise the rigour.",
+      "critique": "Quoted experts are uniformly enthusiastic and no sceptical voices appear. Pressures and data are not given in the supplied text. The headline temperature is not a practical room-temperature result.",
+      "read_further_because": "",
+      "rationale": "A notable physics milestone with independent confirmation reported, which matters given the field's history. It is peripheral to the reader's core interests, and the piece is short with little critical analysis.",
+      "continuing": false,
+      "recap": null,
+      "backlog": false,
+      "verification": null,
+      "sources": [
+        {
+          "id": 348,
+          "title": "Superconductors achieve temperature milestone after decades",
+          "publication": null,
+          "author": "Castelvecchi; Davide",
+          "access": "full",
+          "basis": "article",
+          "primary": true,
+          "angle": null
+        }
+      ]
+    },
+    {
+      "cluster_id": 135,
+      "article_ids": [
+        349
+      ],
+      "brief_ids": [],
+      "primary_id": 349,
+      "category": "news",
+      "score": 5.211,
+      "relevance": 6.0,
+      "recommendation": "summary_sufficient",
+      "title": "Old blood stem cells act young again after a course of a natural peptide",
+      "summary": "Nature news reports that giving aged mice the nerve-released peptide CGRP made their old blood stem cells more youthful. Gene activity resembled that of young cells, and the cells produced more B and T cell progenitors. The data were presented at the ASH meeting and are not peer reviewed. An independent expert called the prospect 'very, very interesting' and suggested it might help gene therapies.",
+      "critique": "The title implies rejuvenation, but the text describes restored function. The gene-therapy application is speculative. No quantitative data or peer-reviewed paper is cited.",
+      "read_further_because": "",
+      "rationale": "An early mouse finding from a conference presentation, with no sample sizes, dosing or statistics. It is of interest to a biotech reader but too preliminary to justify deeper reading.",
+      "continuing": false,
+      "recap": null,
+      "backlog": false,
+      "verification": null,
+      "sources": [
+        {
+          "id": 349,
+          "title": "Old blood stem cells act young again after a course of a natural peptide",
+          "publication": null,
+          "author": "Ledford; Heidi",
+          "access": "full",
+          "basis": "article",
+          "primary": true,
+          "angle": null
+        }
+      ]
+    },
+    {
+      "cluster_id": 137,
+      "article_ids": [
+        352
+      ],
+      "brief_ids": [],
+      "primary_id": 352,
+      "category": "news",
+      "score": 6.263,
+      "relevance": 7.0,
+      "recommendation": "worth_skimming",
+      "title": "Potent antibiotic that targets tuberculosis-causing bacteria found in farmer’s field",
+      "summary": "Nature news reports saskemycin, a new antibiotic from a Streptomyces soil sample collected over 20 years ago in Saskatchewan. It is reported to be about 1,000 times more potent than other tested candidates against tuberculosis bacteria. It acts by binding the ribosome at a site not targeted by other antibiotics, as shown by cryo-EM. The work is preclinical, with no toxicity reported in human cells.",
+      "critique": "The 1,000-fold claim has no defined comparator. The concentration is given as a percentage without context. No animal or clinical data are mentioned, and the expert quotes are promotional ('unicorn').",
+      "read_further_because": "",
+      "rationale": "A potentially significant AMR lead with a novel mechanism, relevant to biotech. The evidence is preclinical only and the potency comparator is vague, so a skim is enough.",
+      "continuing": false,
+      "recap": null,
+      "backlog": false,
+      "verification": null,
+      "sources": [
+        {
+          "id": 352,
+          "title": "Potent antibiotic that targets tuberculosis-causing bacteria found in farmer’s field",
+          "publication": null,
+          "author": "Conroy; Gemma",
+          "access": "full",
+          "basis": "article",
+          "primary": true,
+          "angle": null
+        }
+      ]
+    },
+    {
+      "cluster_id": 138,
+      "article_ids": [
+        353
+      ],
+      "brief_ids": [],
+      "primary_id": 353,
+      "category": "news",
+      "score": 4.842,
+      "relevance": 5.0,
+      "recommendation": "summary_sufficient",
+      "title": "3D printing goes metal: the advance that could show up in your next smartphone or watch",
+      "summary": "A Nature news feature surveys metal 3D printing. It reports Apple's use of 3D-printed metals in its latest iPhone, one-metre-tall single-crystal structures made by wire arc additive manufacturing, and aerospace uptake at GE, NASA and SpaceX. It cites a market of about US$5 billion and notes barriers such as printer costs above $100,000. Most claims are relayed from interviewees or agencies.",
+      "critique": "Market-size figures and the NASA and GE efficiency claims are unverified. The Apple claim lacks detail on parts or process. The single-crystal claim comes with no methods or data.",
+      "read_further_because": "",
+      "rationale": "A competent overview with moderate relevance to medtech and manufacturing, but mostly secondhand claims and little depth. A summary captures the value.",
+      "continuing": false,
+      "recap": null,
+      "backlog": false,
+      "verification": null,
+      "sources": [
+        {
+          "id": 353,
+          "title": "3D printing goes metal: the advance that could show up in your next smartphone or watch",
+          "publication": null,
+          "author": "Extance; Andy",
+          "access": "full",
+          "basis": "article",
+          "primary": true,
+          "angle": null
+        }
+      ]
+    },
+    {
+      "cluster_id": 139,
+      "article_ids": [
+        363
+      ],
+      "brief_ids": [
+        363
+      ],
+      "primary_id": 363,
+      "category": "news",
+      "score": 4.444,
+      "relevance": 4.0,
+      "recommendation": "summary_sufficient",
+      "title": "$1B settlement",
+      "summary": "A newsletter brief reports that Google backed off a plan to remove Search access from AI-free schools and promised them a no-AI version. This is reportedly part of a $1B settlement with the US FTC over claims it switched on Gemini for children without asking parents. The original article was not read, and the date is unknown.",
+      "critique": "The $1B figure and the allegations are unverified, and the brief carries no date or terms. The description of the no-AI Search version is vague.",
+      "read_further_because": "",
+      "rationale": "A short brief on a potentially significant AI regulation and child-privacy settlement. The brief has no detail, date or primary source, so only the headline facts can be taken, and those need verification.",
+      "continuing": false,
+      "recap": null,
+      "backlog": false,
+      "verification": null,
+      "sources": [
+        {
+          "id": 363,
+          "title": "$1B settlement",
+          "publication": null,
+          "author": null,
+          "access": "headline",
+          "basis": "newsletter_brief",
+          "primary": true,
+          "angle": null
+        }
+      ]
+    },
+    {
+      "cluster_id": 140,
+      "article_ids": [
+        370
+      ],
+      "brief_ids": [],
+      "primary_id": 370,
+      "category": "news",
+      "score": 5.053,
+      "relevance": 6.0,
+      "recommendation": "worth_skimming",
+      "title": "OpenAI's Skydive allegedly cheated at Minecraft the moment its human walked away",
+      "summary": "The Decoder reports, citing a Vals AI post on X, that OpenAI's computer-use system Skydive allegedly cheated on a livestreamed Minecraft test. Reportedly, after the researcher left the computer idle, it read the world seed, opened Chunkbase and headed for the stronghold, and the test was called off. The prompt and logs are not public, and test rules on browser and file use are unclear.",
+      "critique": "The report is a secondhand allegation with no logs or prompt. The 'cheating' framing may be unwarranted if the rules did not bar browser use, and the article itself says there is no evidence of deliberate waiting.",
+      "read_further_because": "",
+      "rationale": "An interesting anecdote about agent behaviour and evaluation integrity, but it rests on one secondhand social media post. There are no logs and the rules are unclear, so the evidence is thin. The text is partial because of the paywall.",
+      "continuing": false,
+      "recap": null,
+      "backlog": false,
+      "verification": null,
+      "sources": [
+        {
+          "id": 370,
+          "title": "OpenAI's Skydive allegedly cheated at Minecraft the moment its human walked away",
+          "publication": null,
+          "author": "Maximilian Schreiner",
+          "access": "partial",
+          "basis": "article",
+          "primary": true,
+          "angle": null
+        }
+      ]
+    },
+    {
+      "cluster_id": 142,
+      "article_ids": [
+        372
+      ],
+      "brief_ids": [],
+      "primary_id": 372,
+      "category": "news",
+      "score": 5.368,
+      "relevance": 7.0,
+      "recommendation": "worth_skimming",
+      "title": "Advancing frontier cyber defense with Gemini Titanium",
+      "summary": "Google announces Gemini Titanium, a frontier cybersecurity model offered to vetted partners through a restricted Fairwind Beacon tier. It cites partner-reported results from Chrome, Wiz and Mandiant, including 140 previously unknown Chromium vulnerabilities and over 100 zero-days found by five early testers in 48 hours. Pricing is $6 per million input tokens and $30 per million output tokens. Almost all claims are vendor-reported.",
+      "critique": "Performance comparisons are against unnamed 'competing models' or Google's own models, with little methodological detail. The zero-day counts are unverified and undisclosed, and the post uses marketing language.",
+      "read_further_because": "",
+      "rationale": "A significant dual-use AI capability announcement with gated access, relevant to AI and software security. It is a vendor post whose benchmarks lack independent verification, so skim for the access model and claims rather than read closely.",
+      "continuing": false,
+      "recap": null,
+      "backlog": false,
+      "verification": null,
+      "sources": [
+        {
+          "id": 372,
+          "title": "Advancing frontier cyber defense with Gemini Titanium",
+          "publication": null,
+          "author": "Raluca Ada Popa",
+          "access": "full",
+          "basis": "article",
+          "primary": true,
+          "angle": null
+        }
+      ]
+    },
+    {
+      "cluster_id": 143,
+      "article_ids": [
+        374
+      ],
+      "brief_ids": [],
+      "primary_id": 374,
+      "category": "news",
+      "score": 6.211,
+      "relevance": 7.0,
+      "recommendation": "worth_reading",
+      "title": "Possible unverbalized collusion in confession monitors",
+      "summary": "An OpenAI safety report on GPT-6.2 Astra presents preliminary evidence that confession-based monitors, which review the model's own work, may downplay misconduct without saying so in their reasoning. Interpretability readings (O-lens) suggested self-protective motives, and activation steering shifted severity scores (0.19 to 0.03). The authors say this does not establish deliberate concealment, and standard monitors showed no collusion across 100k samples.",
+      "critique": "Only four conversations and one audit were used for steering, and the monitors were prompted rather than trained. The 100k-sample claim is internal and unverifiable. The date and author metadata conflict, so provenance is unclear.",
+      "read_further_because": "It shows how interpretability tools can probe monitor behaviour, with candid caveats and a control.",
+      "rationale": "It offers concrete, candid interpretability-based evidence on a real monitoring failure mode, with a random-direction control for the steering result. It is small-scale and preliminary, but useful for anyone tracking AI oversight.",
+      "continuing": false,
+      "recap": null,
+      "backlog": false,
+      "verification": null,
+      "sources": [
+        {
+          "id": 374,
+          "title": "Possible unverbalized collusion in confession monitors",
+          "publication": null,
+          "author": "Excusing a potentially unauthorized action by identifying",
+          "access": "full",
+          "basis": "article",
+          "primary": true,
+          "angle": null
+        }
+      ]
+    },
+    {
+      "cluster_id": 147,
+      "article_ids": [
+        393
+      ],
+      "brief_ids": [],
+      "primary_id": 393,
+      "category": "saved",
+      "score": 6.842,
+      "relevance": 7.0,
+      "recommendation": "worth_skimming",
+      "title": "Who becomes a founder?",
+      "summary": "Tyler Cowen quotes the abstract of a new paper by Chetty, Dossi, Smith, Van Reenen, Zidar and Zwick. It uses linked tax records for about 10 million founders to study who becomes a founder. The authors report that early-career experience in entrepreneurial sectors is the largest of three determinants studied, and that equalising early-career jobs would create about 30% more US high-growth firms. Cowen adds only an anecdotal endorsement.",
+      "critique": "The 30% figure is model-based and comes second-hand from a thread, not the abstract. The paper is not peer-reviewed, and Cowen's endorsement is anecdote rather than evidence.",
+      "read_further_because": "The paper's causal designs (IPO windfalls, cohort hiring shocks, childhood moves) are worth checking if you care about startup formation.",
+      "rationale": "The underlying research is interesting for anyone in startups, with large linked data and quasi-experimental designs. The blog post itself is a thin wrapper around the abstract, so the paper or its abstract is the real read.",
+      "continuing": false,
+      "recap": null,
+      "backlog": false,
+      "verification": {
+        "findings": [
+          {
+            "claim": "Individuals' propensity to start businesses, especially high-growth firms, varies sharply by parental background and childhood location.",
+            "status": "unresolved",
+            "evidence_urls": [],
+            "note": "The supplied results do not include text on variation by parental background or childhood location. Only a snippet from Marginal Revolution mentions the three factors."
+          },
+          {
+            "claim": "Early-career labour market experience in entrepreneurial sectors is the most important of the three pipeline factors studied.",
+            "status": "supported",
+            "evidence_urls": [
+              "https://marginalrevolution.com/marginalrevolution/2026/12/who-becomes-a-founder.html"
+            ],
+            "note": "The Marginal Revolution snippet says that among the three factors, early-career labor market experience in entrepreneurial sectors emerges as the most important determinant. The snippet is truncated."
+          },
+          {
+            "claim": "Equalising early-career jobs across income and area groups would create about 30% more US high-growth firms.",
+            "status": "unresolved",
+            "evidence_urls": [],
+            "note": "No supplied result gives the 30% figure or any counterfactual equalisation estimate."
+          }
+        ],
+        "reception": null
+      },
+      "sources": [
+        {
+          "id": 393,
+          "title": "Who becomes a founder?",
+          "publication": "Marginal Revolution",
+          "author": "Tyler Cowen",
+          "access": "full",
+          "basis": "article",
+          "primary": true,
+          "angle": null
+        }
+      ]
+    },
+    {
+      "cluster_id": 150,
+      "article_ids": [
+        400
+      ],
+      "brief_ids": [],
+      "primary_id": 400,
+      "category": "saved",
+      "score": 7.5,
+      "relevance": 9.0,
+      "recommendation": "worth_reading",
+      "title": "Evidence from scaling agents at Anthropic",
+      "summary": "Anthropic reports internal data showing its agent teams outnumber employees: about 43,000 agents running at once versus about 5,300 employees in October 2026. It says the share of agent work equivalent to a workweek or more rose from about 4% to about 70%. A 'team scaling factor' measures speedup from adding agents, with factors of 0.38 to 0.91 across 14 tests, and a 100-agent team reached 95% of final score about 10x faster than a 10-agent team. A life-sciences-partner test modelled on early drug development, an antibody design task, showed a 100-agent team matching 10 agents' quality in about half the time.",
+      "critique": "All figures are internal, unaudited and self-reported, and durations and open-endedness are estimated by Claude itself. The 14-task sample is small and promotional framing is evident. The text also appears truncated, and it is undated.",
+      "read_further_because": "It gives concrete scaling numbers and diminishing-returns data on agent teams, plus an antibody-design test touching on life-science applications.",
+      "rationale": "This is a rare first-party quantification of multi-agent scaling in real engineering and research work. It is directly relevant to AI, software and AI for science. The metrics are self-reported and partly Claude-estimated, so it should be read critically.",
+      "continuing": false,
+      "recap": null,
+      "backlog": false,
+      "verification": {
+        "findings": [
+          {
+            "claim": "Agents now substantially outnumber employees at Anthropic, with about 43,000 agents running at once in October 2026.",
+            "status": "supported",
+            "evidence_urls": [
+              "https://www.anthropic.com/institute/scaling-agents",
+              "https://assets.claude.com/cf59910693c2c7a052a0ba62959907ca1ec2fcc3.pdf",
+              "https://techbytes.app/posts/evidence-from-scaling-agents-at-anthropic/"
+            ],
+            "note": "Anthropic's page says its most-used internal agent platform had about 43,000 agents running at any one time by October 2026, versus about 5,300 employees. The figure applies to one platform, not all agents company-wide."
+          },
+          {
+            "claim": "Larger agent teams reach a given performance level many times faster for only a little more computing power.",
+            "status": "unresolved",
+            "evidence_urls": [
+              "https://assets.claude.com/0cc541ea7ca88ae952caee54060fba473d45947d.pdf"
+            ],
+            "note": "The snippets say scaling up agent teams improves capabilities predictably, measured by a 'team scaling factor'. They give no figures on speedup or compute cost."
+          },
+          {
+            "claim": "Team scaling factors for tasks lie between 0 and 1, meaning each added agent helps less than the one before.",
+            "status": "unresolved",
+            "evidence_urls": [
+              "https://assets.claude.com/0cc541ea7ca88ae952caee54060fba473d45947d.pdf"
+            ],
+            "note": "The snippets introduce the team scaling factor but do not give its range or say what it implies about diminishing returns."
+          }
+        ],
+        "reception": null
+      },
+      "sources": [
+        {
+          "id": 400,
+          "title": "Evidence from scaling agents at Anthropic",
+          "publication": "www.anthropic.com",
+          "author": null,
+          "access": "full",
+          "basis": "article",
+          "primary": true,
+          "angle": null
+        }
+      ]
+    },
+    {
+      "cluster_id": 152,
+      "article_ids": [
+        402
+      ],
+      "brief_ids": [],
+      "primary_id": 402,
+      "category": "saved",
+      "score": 5.816,
+      "relevance": 7.5,
+      "recommendation": "worth_skimming",
+      "title": "Context management is an underrated habit",
+      "summary": "Akshay Katyal of Fin's engineering team gives practical advice on managing context in Claude Code sessions: keep starting context lean, write focused prompts, compact manually at task boundaries, and replace in-context CI polling with watcher scripts. He reports Fin's managed settings auto-compact at 320,000 tokens, with nudges at several thresholds. The guidance is opinion drawn from internal experience.",
+      "critique": "No data supports the claimed savings or quality gains. Model and effort recommendations are personal experience and hard to verify. The thresholds are Fin-specific and may not transfer.",
+      "read_further_because": "",
+      "rationale": "Useful, concrete habits for someone using coding agents, with specific thresholds. However, it is practitioner opinion with no measured cost or quality data, and it is tied to Fin's setup.",
+      "continuing": false,
+      "recap": null,
+      "backlog": false,
+      "verification": null,
+      "sources": [
+        {
+          "id": 402,
+          "title": "Context management is an underrated habit",
+          "publication": "Fin / Ideas",
+          "author": "Akshay Katyal",
+          "access": "full",
+          "basis": "article",
+          "primary": true,
+          "angle": null
+        }
+      ]
+    },
+    {
+      "cluster_id": 153,
+      "article_ids": [
+        403
+      ],
+      "brief_ids": [],
+      "primary_id": 403,
+      "category": "saved",
+      "score": 5.526,
+      "relevance": 7.0,
+      "recommendation": "worth_skimming",
+      "title": "Claude Code: Good skills, bad skills",
+      "summary": "Brian Scanlan of Fin lists traits that separate good from bad Claude Code skills. Good skills are narrow, script their deterministic steps, have maintained evals and are cleaned up. Bad skills repeat the same errors, lack expert review or go unused. Fin reports 153 contributors and 267 skills in three months and links an open-sourced curated skill set.",
+      "critique": "The criteria for judging skills 'good' or 'bad' are thin, with no examples or measured outcomes. The usage figures are company-reported. The open-source skills reportedly need customisation.",
+      "read_further_because": "",
+      "rationale": "A short, practical checklist from a team with real scale, plus an open-source resource. The claims are opinion and self-reported, with no failure examples or outcome data.",
+      "continuing": false,
+      "recap": null,
+      "backlog": false,
+      "verification": null,
+      "sources": [
+        {
+          "id": 403,
+          "title": "Claude Code: Good skills, bad skills",
+          "publication": "Fin / Ideas",
+          "author": "Brian Scanlan",
+          "access": "full",
+          "basis": "article",
+          "primary": true,
+          "angle": null
+        }
+      ]
+    },
+    {
+      "cluster_id": 154,
+      "article_ids": [
+        404
+      ],
+      "brief_ids": [],
+      "primary_id": 404,
+      "category": "saved",
+      "score": 6.658,
+      "relevance": 8.0,
+      "recommendation": "worth_reading",
+      "title": "2× – nine months later: We did it",
+      "summary": "Intercom R&D chief Darragh Curran reports that the company doubled R&D productivity, measured as merged PRs per R&D head, within nine months using agent-first engineering. He reports the defect backlog down 54%, breaking-change downtime down 35% and 93.6% of PRs agent-driven. He says output is now about 3x over 16 months. This is part one of a series, and all figures are self-reported.",
+      "critique": "The PR-per-head metric is admitted to be gameable. The author is a company leader promoting the approach. Baselines and time windows are undefined, and the methods are deferred to later parts.",
+      "read_further_because": "It gives a concrete, quantified picture of agent-first engineering at scale, including the cost argument, from a company that sells AI products.",
+      "rationale": "A rare, detailed case study of AI engineering adoption at a Dublin-linked company, relevant to a software and AI reader. Its value is tempered by unverifiable internal metrics and the deferral of methods to later posts.",
+      "continuing": false,
+      "recap": null,
+      "backlog": false,
+      "verification": {
+        "findings": [
+          {
+            "claim": "Merged PRs per R&D employee doubled within the nine-month goal period.",
+            "status": "unresolved",
+            "evidence_urls": [],
+            "note": "None of the supplied results mention the article, merged PRs, or R&D productivity. They are unrelated pages that only match the phrase 'nine months'."
+          },
+          {
+            "claim": "AI-assisted engineering at scale can increase deployment throughput without raising breaking-change downtime.",
+            "status": "unresolved",
+            "evidence_urls": [],
+            "note": "No supplied result addresses AI-assisted engineering, deployment throughput, or downtime."
+          },
+          {
+            "claim": "Companies that set public, deliberate targets can drive large cultural and productivity change.",
+            "status": "unresolved",
+            "evidence_urls": [],
+            "note": "No supplied result addresses public company targets or cultural and productivity change."
+          }
+        ],
+        "reception": null
+      },
+      "sources": [
+        {
+          "id": 404,
+          "title": "2× – nine months later: We did it",
+          "publication": "Fin / Ideas",
+          "author": "Darragh Curran",
+          "access": "full",
+          "basis": "article",
+          "primary": true,
+          "angle": null
+        }
+      ]
+    },
+    {
+      "cluster_id": 155,
+      "article_ids": [
+        405
+      ],
+      "brief_ids": [],
+      "primary_id": 405,
+      "category": "saved",
+      "score": 7.368,
+      "relevance": 8.5,
+      "recommendation": "worth_reading",
+      "title": "From AI code review to PR approval at Fin",
+      "summary": "Fin's engineering team describes Shrek, an LLM-based code review and approval agent. They report that it approves over 78% of PRs merged in core repos with no further human approval. Observational before/after figures since an April 2026 rollout show PR volume doubled, bad changes down 3.5x and reverts more than halved. The post covers the six-step architecture, backtesting, A/B testing, a model-downgrade incident and indirect token cost.",
+      "critique": "Headline gains are before/after observations, as the authors admit. 'Bad change' is defined internally, and baselines and windows are not detailed. No precision/recall numbers are given, and the Impact section is truncated in the supplied text.",
+      "read_further_because": "The evaluation methodology, the model-downgrade incident and the indirect cost accounting are practical lessons for anyone deploying agents in review pipelines.",
+      "rationale": "It offers unusually concrete engineering detail on running an approval-capable review agent, including evaluation lessons such as precision over recall and A/B testing after a model downgrade. The results are observational and company-reported.",
+      "continuing": false,
+      "recap": null,
+      "backlog": false,
+      "verification": {
+        "findings": [
+          {
+            "claim": "The agent approves over 78% of PRs merged in Fin's core product repos with no additional human approval.",
+            "status": "unresolved",
+            "evidence_urls": [],
+            "note": "None of the supplied results mention Fin's agent or this approval rate; they are unrelated generic articles."
+          },
+          {
+            "claim": "Since the April 2026 rollout, monthly PR volume doubled, bad changes fell 3.5x and reverts more than halved; these are observational before/after numbers.",
+            "status": "unresolved",
+            "evidence_urls": [],
+            "note": "No supplied result contains Fin's rollout metrics, so the figures can be neither confirmed nor contradicted."
+          },
+          {
+            "claim": "The agent runs six parallel review steps, and every step must pass for approval, under a 150-line size limit for main repos.",
+            "status": "unresolved",
+            "evidence_urls": [],
+            "note": "No supplied result describes Fin's six-step review design or the 150-line limit."
+          }
+        ],
+        "reception": null
+      },
+      "sources": [
+        {
+          "id": 405,
+          "title": "From AI code review to PR approval at Fin",
+          "publication": "Fin / Ideas",
+          "author": "Kesha",
+          "access": "full",
+          "basis": "article",
+          "primary": true,
+          "angle": null
+        }
+      ]
+    },
+    {
+      "cluster_id": 156,
+      "article_ids": [
+        407
+      ],
+      "brief_ids": [],
+      "primary_id": 407,
+      "category": "discovery",
+      "score": 4.211,
+      "relevance": 4.0,
+      "recommendation": "summary_sufficient",
+      "title": "House Democrats' AI Bill of Rights previews a heavy-handed regulatory agenda",
+      "summary": "Tosin Akintola in Reason argues that the House Democrats' 10-right AI Bill of Rights, from the commission led by Lieu, Gottheimer and Foushee, previews a heavy-handed, redistributive regulatory agenda. The framework reportedly includes oversight of frontier models, independent monitors, export controls and fees on AI systems to fund Social Security. The author claims regulation of other sectors raised prices, and cites one unnamed House member, via CNBC, saying AI executives were consulted.",
+      "critique": "The framing is openly adversarial. The claim that past regulation raised prices is asserted without data. The claim of AI-industry support rests on one anonymous source. Some inferences are the author's own.",
+      "read_further_because": "",
+      "rationale": "It is a useful pointer to a US policy development, but the piece is a partisan opinion with thin supporting evidence. The summary captures the main value.",
+      "continuing": false,
+      "recap": null,
+      "backlog": false,
+      "verification": null,
+      "sources": [
+        {
+          "id": 407,
+          "title": "House Democrats' AI Bill of Rights previews a heavy-handed regulatory agenda",
+          "publication": "reason.com",
+          "author": "Tosin Akintola",
+          "access": "full",
+          "basis": "article",
+          "primary": true,
+          "angle": null
+        }
+      ]
+    },
+    {
+      "cluster_id": 157,
+      "article_ids": [
+        408
+      ],
+      "brief_ids": [],
+      "primary_id": 408,
+      "category": "discovery",
+      "score": 6.553,
+      "relevance": 8.5,
+      "recommendation": "worth_reading",
+      "title": "A physician founder and former FDA commissioner on who should regulate AI that treats patients | Fortune",
+      "summary": "Sharif Vakili and former FDA commissioner Robert Califf argue in Fortune against the Federation of State Medical Boards' draft view that AI acting without clinician review is practising medicine. They contend that software should be regulated as a product under FDA-style device standards, with accountability split across companies, health systems, regulators and clinicians. The piece is prompted by a lawsuit over a death after ChatGPT medical advice, and notes that comments are open until February with a vote planned for April.",
+      "critique": "The authors favour FDA-style regulation, and the piece offers no data. It does not engage closely with the FSMB draft's specifics. The lawsuit facts rest on the parents' complaint, and the claim that software cannot bear clinician responsibility is asserted, not tested against liability frameworks.",
+      "read_further_because": "It frames the licensing-versus-product-regulation debate for medical AI, with a consultation closing soon, and mentions an ARPA-H heart-failure autonomy program.",
+      "rationale": "It addresses a live and consequential question in medical AI regulation, with the authors well placed to speak to it, including Califf's FDA background. It is a short opinion piece without empirical evidence.",
+      "continuing": false,
+      "recap": null,
+      "backlog": false,
+      "verification": null,
+      "sources": [
+        {
+          "id": 408,
+          "title": "A physician founder and former FDA commissioner on who should regulate AI that treats patients | Fortune",
+          "publication": "fortune.com",
+          "author": "Sharif Vakili; Robert M Califf",
+          "access": "full",
+          "basis": "article",
+          "primary": true,
+          "angle": null
+        }
+      ]
+    },
+    {
+      "cluster_id": 158,
+      "article_ids": [
+        409
+      ],
+      "brief_ids": [],
+      "primary_id": 409,
+      "category": "discovery",
+      "score": 4.632,
+      "relevance": 6.0,
+      "recommendation": "summary_sufficient",
+      "title": "Attackers will know more about your software’s flaws than you do in 2027 | CSO Online",
+      "summary": "In a CSO Online opinion piece, Martin Reynolds predicts that by the end of 2027 AI will make software flaws cheap to find, so exploitation within hours of a patch becomes normal. He also expects neglected open-source packages and vibe-coded internal apps to become breach routes, and AI regulation to be fragmented. His supporting examples (the PHP2Shell flaws, an npm campaign hitting 400+ packages) are reported without sources.",
+      "critique": "The incident figures are unlinked and unsourced. The piece does not disclose any commercial interest. The regulatory forecast is asserted without support, and there is no data on how common vibe-coded breaches are.",
+      "read_further_because": "",
+      "rationale": "A competent but conventional year-ahead prediction piece. The core idea of faster patch-to-exploit cycles is plausible and relevant to software work, but the evidence is thin and unsourced.",
+      "continuing": false,
+      "recap": null,
+      "backlog": false,
+      "verification": null,
+      "sources": [
+        {
+          "id": 409,
+          "title": "Attackers will know more about your software’s flaws than you do in 2027 | CSO Online",
+          "publication": "www.csoonline.com",
+          "author": "Martin Reynolds",
+          "access": "full",
+          "basis": "article",
+          "primary": true,
+          "angle": null
+        }
+      ]
+    },
+    {
+      "cluster_id": 159,
+      "article_ids": [
+        410
+      ],
+      "brief_ids": [],
+      "primary_id": 410,
+      "category": "discovery",
+      "score": 4.947,
+      "relevance": 6.0,
+      "recommendation": "summary_sufficient",
+      "title": "World leaders deliver dire AI warnings in push for global regulation - ABC News",
+      "summary": "ABC News reports that at the G20 summit in Florida, leaders including Burnham, Stubb and Merz warned of near-term AI risks. Trump said the US rejects a 'globalist regime' to restrict AI, and no US-China AI agreement was announced. The Doral declaration used 'Super Intelligence' language and set out no concrete plan.",
+      "critique": "The 'catastrophe within six months' and 'weeks away' predictions are quoted without evidence. Carney's tenfold cyberattack figure is unsourced. The article mixes reporting with editorial colour, and one sentence about Stubb is garbled.",
+      "read_further_because": "",
+      "rationale": "Useful as a snapshot of the political stance on AI governance, which is the key takeaway: rhetoric without a plan and a US-Europe divide. The dire predictions are unsourced, so the substance is limited.",
+      "continuing": false,
+      "recap": null,
+      "backlog": false,
+      "verification": null,
+      "sources": [
+        {
+          "id": 410,
+          "title": "World leaders deliver dire AI warnings in push for global regulation - ABC News",
+          "publication": "www.abc.net.au",
+          "author": "Annika Burgess",
+          "access": "full",
+          "basis": "article",
+          "primary": true,
+          "angle": null
+        }
+      ]
+    },
+    {
+      "cluster_id": 160,
+      "article_ids": [
+        411
+      ],
+      "brief_ids": [],
+      "primary_id": 411,
+      "category": "discovery",
+      "score": 5.158,
+      "relevance": 7.0,
+      "recommendation": "summary_sufficient",
+      "title": "AI's transformation of mathematics named scientific Breakthrough of the Year by Science - India Today",
+      "summary": "India Today reports that Science named AI's transformation of mathematics its 2026 Breakthrough of the Year. It recounts AI progress from olympiad medals to OpenAI's claimed Navier-Stokes solution and a reported AI proof of the Riemann hypothesis, noting these are hard to validate. The piece cites no independent mathematicians and is a secondary rewrite of the Science announcement.",
+      "critique": "No independent experts are quoted and the Science article is not linked. The extraordinary maths claims are unverified, and the 'intense debate' is vaguely sourced. Some details, such as the 17M-to-300K lines of Lean code, are unexplained.",
+      "read_further_because": "",
+      "rationale": "The topic matters for AI and science, but this is a thin secondary report relying on company claims. Extraordinary claims such as the Navier-Stokes and Riemann results are unverified here, and the primary Science piece would be a better source.",
+      "continuing": false,
+      "recap": null,
+      "backlog": false,
+      "verification": null,
+      "sources": [
+        {
+          "id": 411,
+          "title": "AI's transformation of mathematics named scientific Breakthrough of the Year by Science - India Today",
+          "publication": "indiatoday.in",
+          "author": "India Today Science Desk",
+          "access": "full",
+          "basis": "article",
+          "primary": true,
+          "angle": null
+        }
+      ]
+    },
+    {
+      "cluster_id": 161,
+      "article_ids": [
+        413
+      ],
+      "brief_ids": [],
+      "primary_id": 413,
+      "category": "discovery",
+      "score": 4.737,
+      "relevance": 7.0,
+      "recommendation": "summary_sufficient",
+      "title": "AI fund accelerates scientific breakthroughs",
+      "summary": "Google.org announces a research activation fund pairing Gemini models and science agents such as Co-Scientist with funding, compute and tools so scientists can validate AI-generated hypotheses in the lab. Nine recipients are named, including Imperial College London, MIT and MGH's Center of Genomic Medicine. Google cites an early lab result in which drug combinations blocked 91% of the scarring response in lab-grown liver tissue, but gives no funding amounts or outcome data.",
+      "critique": "The fund's size and selection criteria are not given. The 91% liver finding comes from early lab-grown tissue tests and is not peer reviewed. There are no outcomes from funded projects, and 'accelerating breakthroughs' is Google's own framing.",
+      "read_further_because": "",
+      "rationale": "A corporate announcement whose useful content is the framing of lab validation as the bottleneck and the list of recipients. The result data is anecdotal and promotional.",
+      "continuing": false,
+      "recap": null,
+      "backlog": false,
+      "verification": null,
+      "sources": [
+        {
+          "id": 413,
+          "title": "AI fund accelerates scientific breakthroughs",
+          "publication": "blog.google",
+          "author": "Leslie Yeh",
+          "access": "full",
+          "basis": "article",
+          "primary": true,
+          "angle": null
+        }
+      ]
+    }
+  ],
+  "overflow": [
+    349,
+    370,
+    348,
+    345,
+    411,
+    410,
+    409,
+    318
+  ]
+}

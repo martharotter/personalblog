@@ -1,7 +1,12 @@
 # Recommended reading
 
-## Unread (12)
+## Unread (17)
 
+- 2026-12-18 · [Evidence from scaling agents at Anthropic](<https://www.anthropic.com/institute/scaling-agents>) — Worth reading · www.anthropic.com
+- 2026-12-18 · [From AI code review to PR approval at Fin](<https://ideas.fin.ai/p/from-ai-code-review-to-pr-approval>) — Worth reading · Fin / Ideas
+- 2026-12-18 · [2× – nine months later: We did it](<https://ideas.fin.ai/p/2x-nine-months-later>) — Worth reading · Fin / Ideas
+- 2026-12-18 · [A physician founder and former FDA commissioner on who should regulate AI that treats patients \| Fortune](<https://fortune.com/2026/12/17/ai-doctor-fallacy-medical-boards-fda-califf-vakili/>) — Worth reading · fortune.com
+- 2026-12-18 · [Possible unverbalized collusion in confession monitors](<https://openai.com/safety-alignment/misalignment-reports/possible-unverbalized-collusion-in-confession-monitors/?utm_source=Generative_AI&utm_medium=Newsletter&utm_campaign=chatgpt-broke-the-rules-after-bedtime&_bhlid=202a3d074c0199c9b68ab73e3c7df89d27fa680b>) — Worth reading
 - 2026-12-17 · [AI finds errors in Nobel winner David Baker's Nature paper, flags fraud in over 500 other research - India Today](<https://www.indiatoday.in/science/story/ai-finds-errors-in-nobel-winner-david-bakers-nature-paper-flags-fraud-in-over-500-other-research-3062268-2026-12-16>) — Worth reading · indiatoday.in
 - 2026-12-17 · [AI in science: early insights](<https://marginalrevolution.com/marginalrevolution/2026/12/ai-in-science-early-insights.html>) — Worth skimming · Marginal Revolution
 - 2026-12-17 · [Evidence from scaling agents at Anthropic](<https://www.anthropic.com/institute/scaling-agents?utm_source=Generative_AI&utm_medium=Newsletter&utm_campaign=ai-just-infiltrated-a-major-war&_bhlid=a4b411cc0889de199a0e60e474a6afd675706492>) — Worth reading
